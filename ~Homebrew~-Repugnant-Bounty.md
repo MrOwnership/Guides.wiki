@@ -20,7 +20,7 @@ Items
 
 **Polar Shot** - Opens orange doors
 
-**Save Stations** - Saves and recovers all your health
+**Saving Pods** - Saves and recovers all your health
 
 defeating all monsters is required to beat the game, life jars are not, map is not. All other powerups are required
 
@@ -56,7 +56,7 @@ Make you way down the verticle sharft to the right of the Polar Edge pickup. At 
 Polar Shot [1 Points]
 Collect the Polar Shot.
 ```
-Continue to the left until you reach a large room with several blocked off paths and disabled doors. Make your way to the bottom and follow the path on the left. In the next room you will find the Polar Shot, collect it to unlock this achievement. The Polar Shot can be used to attack enemies and unlock orange doors. The Polar Shot and Polar Edge can be swapped with the Select button. Upon leaving, the lights will turn on, opening up several paths, awekening all the monsters, and enabling the save stations.
+Continue to the left until you reach a large room with several blocked off paths and disabled doors. Make your way to the bottom and follow the path on the left. In the next room you will find the Polar Shot, collect it to unlock this achievement. The Polar Shot can be used to attack enemies and unlock orange doors. The Polar Shot and Polar Edge can be swapped with the Select button. Upon leaving, the lights will turn on, opening up several paths, awekening all the monsters, and enabling the Saving Pods.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334989.png">
 
@@ -72,7 +72,7 @@ After collecting the Polar Shot, several paths open up leading to monsters, temp
 Super Jump [2 Points]
 Collect the Super Jump.
 ```
-From the Polar Shot room, make your way back up to the elevator you took to enter Irulia. Take the elevator up to the surface and open the room to the right with the Polar Shot to grab a quick Life Jar. Head back left, saving if you choose to, until you reach the verticle chaft. Take it all the up and the head left over all the spikes until you reach another elevator. There is another save station in the room to the left if you need to recover some health. Take the elevator down to Treton.
+From the Polar Shot room, make your way back up to the elevator you took to enter Irulia. Take the elevator up to the surface and open the room to the right with the Polar Shot to grab a quick Life Jar. Head back left, saving if you choose to, until you reach the verticle chaft. Take it all the up and the head left over all the spikes until you reach another elevator. There is another Saving Pod in the room to the left if you need to recover some health. Take the elevator down to Treton.
 
 If you want, you can go all the way to the right past all the spikes to pick up a another Life Jar and then come back to the elevator. Otherwise start heading to the left one screen transition. In this room you can jump along the blocks towards the the left of the entrance until you reach a path leading to another Life Jar. Or you can get this later after we get the Super Jump pickup. Continue going down and left for a few more rooms until you reach and narrow shaft with four wooden ledges. Take that shaft down and left into the next room. From the lantern, jump all the way left over the gap (falling will result in having to loop back around and jump over the gap again) and continue going left and down, collecting another Life Jar on the way down. When you reach the bottom head right until you see a a one tile opening in the fllor under three wooden ledges. The the path down and defeat the monster to unlock the door to the Super Jump room. Enter the next room and to pickup Super Jump and unlock this achievements. Super Jump allows you to jump much higher than before. While there is no visual in the pause menu showing if the power up is enabled or not, selting it and pressing A will make a sound when enabling the powerup or no sound when diabling the powerup. Keep it enabled, there is no reason to ever disable it.
 ***
@@ -82,7 +82,17 @@ If you want, you can go all the way to the right past all the spikes to pick up 
 Interface Unit [2 Points]
 Collect the Interface Unit.
 ```
-You get this at some point, after getting this you can do more stuff
+Now that we can jump to the heavens, we need to make our way back to our ship where we first landed on this planet so that we can explore Engine area of the planet. Leave the Super Jump room and head to the right. In the next screen we ultimately need to follow the bottom right path, however in this room there is another Life Jar and the upper path leads to another monster fight. Take care of those two items and the continue to follow the bottom right path. Follow it all the way up and back left, saving along the way if needed, until you reach a gap in the floor. Jump up a level to where the torch is, this is where we initially started, and loop back way if you would have fallen into the pit initially. Make you way back to the right flooing the same path all the way back to the ship, I'm not going to go into detail here as you have already been through this entire path.
+
+There are a few things to grab along the way now that you can jump higher:
+- In the next room, you can jump up to the ice ledge to the left and follow the path to another Life Jar as well as a new monster type to defeat.
+- To the right of the elevator, just before entering the surface door, there is a Life Jar that you can jump up to.
+- The monster corpse that had the Polar Edge is now alive, defeat it along your way.
+- Upper Surface:
+  - sdfsdf
+
+You've made it back to the ship, if you are in need of health jump into the ship for a full heal, otherwise make your way to the left and enter the Engine area. Continue left until reach a verticle shaft and mack your way to the bottom of it and then start heading right. Follow the path until you reach the Saving Pod. Jump on topn of it and through the small gap in the ceiling to get another Life Jar. Continue going left, past the crashed ship, to the room with the Interface Unit. Pickup the Interface Unit to unlock this achievement. The Interface Unit allows you to travel across Zipline Terminals.
+
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334983.png">
 
@@ -90,7 +100,7 @@ You get this at some point, after getting this you can do more stuff
 Power Up the Machine [2 Points]
 Enable the Engine Power.
 ```
-Power on ther machien to do more stuff
+With Interface Unit collected, the Engine area has now become hostile. This is where the difficulty of the game takes a step up, with harder enemies doing more damage. Leafe the room to the right and jump straight up to get another Life Jar. Continue right and jump into the monster that appears over the crashed ship, this counts as a monster deeated towards the overall count.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334984.png">
 
