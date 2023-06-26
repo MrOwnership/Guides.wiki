@@ -1,180 +1,293 @@
-<img align="left" src="https://media.retroachievements.org/Badge/334967.png">
+# 1) Synopsis
 
-```
-Surface Jar Collector [5 Points]
-Collect all the Life Jars in the Surface.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334968.png">
+|                                        |                                                        |
+| :------------------------------------- | :----------------------------------------------------- |
+| Set Difficulty                         | Number between 1 to 10                                 |
+| Approximate time to master             | Time needed in hours)                                  |
+| Minimum numbers of playthroughs needed | If more than one, specify the reason (like difficulty) |
+| Number of missable achievements        | If the number is <5, specify what achievements         |
+| Does difficulty affect achievements?   | Yes/No/Not applicable                                  |
+| Hardest achievement of the set         | Achievement name here                                  |
 
-```
-Treton Jar Collector [5 Points]
-Collect all the Life Jars in Treton.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334969.png">
 
-```
-Irulia Jar Collector [5 Points]
-Collect all the Life Jars in Irulia.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334970.png">
+# 2) Introduction
 
-```
-Engine Jar Collector [5 Points]
-Collect all the Life Jars in the Engine.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334971.png">
+In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
 
-```
-Lochiru Jar Collector [5 Points]
-Collect all the Life Jars in Lochiru.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334972.png">
+Items
 
-```
-Core Jar Collector [5 Points]
-Collect all the Life Jars in the Core.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334973.png">
+**Polar Edge** - Opens blue doors
 
-```
-Surface Monster Hunter [5 Points]
-Defeat all the monsters in the Surface.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334974.png">
+**Polar Shot** - Opens orange doors
 
-```
-Treton Monster Hunter [5 Points]
-Defeat all the monsters in Treton.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334975.png">
+**Save Stations** - Saves and recovers all your health
 
-```
-Irulia Monster Hunter [5 Points]
-Defeat all the monsters in Irulia.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334976.png">
+defeating all monsters is required to beat the game, life jars are not, map is not. All other powerups are required
 
-```
-Engine Monster Hunter [5 Points]
-Defeat all the monsters in Engine.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334977.png">
+# 3) Walkthrough
 
-```
-Lochiru Monster Hunter [5 Points]
-Defeat all the monsters in Lochiru.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334978.png">
+World Map
 
-```
-Core Monster Hunter [5 Points]
-Defeat all the monsters in the Core.
-```
+<!-- <a href="https://i.imgur.com/ldyJX32.png"><img align="center" src="https://i.imgur.com/ldyJX32.png"></a> -->
+This image is quite large. Sections of the map will be displayed throughout this guide.
+
+## Progression, in order of gameplay
+
 <img align="left" src="https://media.retroachievements.org/Badge/334979.png">
 
 ```
 Polar Edge [1 Points]
 Collect the Polar Edge.
 ```
-<img align="left" src="https://media.retroachievements.org/Badge/334980.png">
+Head to the right away from your ship after starting the game until you reach the monster corpse with the Polar Edge in it. If you reached the verticle sharft then you've gone too far. Press the A button to pick up the Polar Edge and unlock this achievement. You can now swing the polar edge with the B button to attack enemies and open blue doors.
 
-```
-Polar Shot [1 Points]
-Collect the Polar Shot.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334981.png">
-
-```
-Super Jump [2 Points]
-Collect the Super Jump.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334982.png">
-
-```
-Interface Unit [2 Points]
-Collect the Interface Unit.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334983.png">
-
-```
-Power Up the Machine [2 Points]
-Enable the Engine Power.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334984.png">
-
-```
-Core Polar Shot Upgrade [3 Points]
-Collect the Polar Shot Core Upgrade.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334985.png">
-
-```
-Irulia Polar Shot Upgrade [3 Points]
-Collect the Polar Shot Irulia Upgrade.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334986.png">
-
-```
-Water Ring [3 Points]
-Collect the Water Ring.
-```
-<img align="left" src="https://media.retroachievements.org/Badge/334987.png">
-
-```
-Cool Off the Core [2 Points]
-Enable the Frost System.
-```
+***
 <img align="left" src="https://media.retroachievements.org/Badge/334988.png">
 
 ```
 Rejuvenated [1 Points]
 Collect your first Life Jar.
 ```
+Make you way down the verticle sharft to the right of the Polar Edge pickup. At the bottom head left until you readh another verticle shaft, again heading all the way down this one as well. Follow the only path you are given to the right until you reach an elevator. Take the elevator down to Irulia and head left until you find a Life Jar pickup. Pickup the Life Jar to unlock this achievements. Life Jars increase your max health by one point, a total of 28 Life Jars are scattered around the map. The number of Life Jars collected can be seen on the pause menu.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334980.png">
+
+```
+Polar Shot [1 Points]
+Collect the Polar Shot.
+```
+Continue to the left until you reach a large room with several blocked off paths and disabled doors. Make your way to the bottom and follow the path on the left. In the next room you will find the Polar Shot, collect it to unlock this achievement. The Polar Shot can be used to attack enemies and unlock orange doors. The Polar Shot and Polar Edge can be swapped with the Select button. Upon leaving, the lights will turn on, opening up several paths, awekening all the monsters, and enabling the save stations.
+***
 <img align="left" src="https://media.retroachievements.org/Badge/334989.png">
 
 ```
 1 Down, 27 Left [1 Points]
 Defeat your first monster.
 ```
+After collecting the Polar Shot, several paths open up leading to monsters, temporary dead ends and different areas of the planet. Feel free to explore the new paths to see what they offer, you will inevitable end up finding a monster to fight. The same general strategy can be used on almost all of the monsters: jump over them when they charge and the turn around and attack with the Polar Edge or Polar Shot. The Polar Edge will do more damage than the Polar Shot, but is more dangerous as it requires being fairly close to the monster for it to hit.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334981.png">
+
+```
+Super Jump [2 Points]
+Collect the Super Jump.
+```
+From the Polar Shot room, make your way back up to the elevator you took to enter Irulia. Take the elevator up to the surface and open the room to the right with the Polar Shot to grab a quick Life Jar. Head back left, saving if you choose to, until you reach the verticle chaft. Take it all the up and the head left over all the spikes until you reach another elevator. There is another save station in the room to the left if you need to recover some health. Take the elevator down to Treton.
+
+If you want, you can go all the way to the right past all the spikes to pick up a another Life Jar and then come back to the elevator. Otherwise start heading to the left one screen transition. In this room you can jump along the blocks towards the the left of the entrance until you reach a path leading to another Life Jar. Or you can get this later after we get the Super Jump pickup. Continue going down and left for a few more rooms until you reach and narrow shaft with four wooden ledges. Take that shaft down and left into the next room. From the lantern, jump all the way left over the gap (falling will result in having to loop back around and jump over the gap again) and continue going left and down, collecting another Life Jar on the way down. When you reach the bottom head right until you see a a one tile opening in the fllor under three wooden ledges. The the path down and defeat the monster to unlock the door to the Super Jump room. Enter the next room and to pickup Super Jump and unlock this achievements. Super Jump allows you to jump much higher than before. While there is no visual in the pause menu showing if the power up is enabled or not, selting it and pressing A will make a sound when enabling the powerup or no sound when diabling the powerup. Keep it enabled, there is no reason to ever disable it.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334982.png">
+
+```
+Interface Unit [2 Points]
+Collect the Interface Unit.
+```
+You get this at some point, after getting this you can do more stuff
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334983.png">
+
+```
+Power Up the Machine [2 Points]
+Enable the Engine Power.
+```
+Power on ther machien to do more stuff
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334984.png">
+
+```
+Core Polar Shot Upgrade [3 Points]
+Collect the Polar Shot Core Upgrade.
+```
+More power to the shot, you can kill the big guys now
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334985.png">
+
+```
+Irulia Polar Shot Upgrade [3 Points]
+Collect the Polar Shot Irulia Upgrade.
+```
+Even ore power to the shot, you can open the poink doors
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334986.png">
+
+```
+Water Ring [3 Points]
+Collect the Water Ring.
+```
+You can now traverse through the water as if it wasn't there
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334987.png">
+
+```
+Cool Off the Core [2 Points]
+Enable the Frost System.
+```
+Time to go to the lava
+***
 <img align="left" src="https://media.retroachievements.org/Badge/334990.png">
 
 ```
 Cartographer [3 Points]
 Collect the Map.
 ```
-<img align="left" src="https://media.retroachievements.org/Badge/334991.png">
+The map can be got from the bunny thing
+***
+
+### Monster Cleanup
+At this point you have all the items in the game, all that's left to do is defeat any remaining monsters and take on the final boss. Here you'll see where all the onsters are and such.
+
+<img align="left" src="https://media.retroachievements.org/Badge/334973.png">
 
 ```
-End The Suffering [10 Points]
-Complete the game.
+Surface Monster Hunter [5 Points]
+Defeat all the monsters in the Surface.
 ```
-<img align="left" src="https://media.retroachievements.org/Badge/334992.png">
+Here is a map of the monster locations. with their hidden entrances if any as well as any item dependencies
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334974.png">
 
 ```
-The Reality [1 Points]
-Reach "The End" screen after completing the game.
+Treton Monster Hunter [5 Points]
+Defeat all the monsters in Treton.
 ```
-<img align="left" src="https://media.retroachievements.org/Badge/334993.png">
+Here is a map of the monster locations.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334976.png">
 
 ```
-Irulia Completionist [10 Points]
-Complete the game with 100% completion.
+Engine Monster Hunter [5 Points]
+Defeat all the monsters in Engine.
 ```
-<img align="left" src="https://media.retroachievements.org/Badge/334994.png">
+Here is a map of the monster locations.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334977.png">
 
 ```
-Rapid Repugnant Bounty [25 Points]
-Complete the game with 100% completion within 1 hour and 15 minutes.
+Lochiru Monster Hunter [5 Points]
+Defeat all the monsters in Lochiru.
 ```
-<img align="left" src="https://media.retroachievements.org/Badge/334995.png">
+Here is a map of the monster locations. Here are the hidden ones
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334978.png">
 
 ```
-No Room for Jars [25 Points]
-Complete the game without collecting any Life Jars.
+Core Monster Hunter [5 Points]
+Defeat all the monsters in the Core.
 ```
+Here is a map of the monster locations.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334975.png">
+
+```
+Irulia Monster Hunter [5 Points]
+Defeat all the monsters in Irulia.
+```
+Here is a map of the monster locations. This has the last monster
+***
+
 <img align="left" src="https://media.retroachievements.org/Badge/334996.png">
 
 ```
 Quick Escape [5 Points]
 Reach the ship with at least 20 seconds remaining.
 ```
+metroid escape, you have 100 seconds, get it with 20 left to get this achievement.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334991.png">
+
+```
+End The Suffering [10 Points]
+Complete the game.
+```
+Defeate the last couple boss phases to unlick these
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334992.png">
+
+```
+The Reality [1 Points]
+Reach "The End" screen after completing the game.
+```
+After beating the game, reload the rom to see this scene
+
+## Health Jar Collection
+
+
+<img align="left" src="https://media.retroachievements.org/Badge/334967.png">
+
+```
+Surface Jar Collector [5 Points]
+Collect all the Life Jars in the Surface.
+```
+Map on how to get these
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334968.png">
+
+```
+Treton Jar Collector [5 Points]
+Collect all the Life Jars in Treton.
+```
+Map on how to get these
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334969.png">
+
+```
+Irulia Jar Collector [5 Points]
+Collect all the Life Jars in Irulia.
+```
+Map on how to get these
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334970.png">
+
+```
+Engine Jar Collector [5 Points]
+Collect all the Life Jars in the Engine.
+```
+Map on how to get these
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334971.png">
+
+```
+Lochiru Jar Collector [5 Points]
+Collect all the Life Jars in Lochiru.
+```
+Map on how to get these
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334972.png">
+
+```
+Core Jar Collector [5 Points]
+Collect all the Life Jars in the Core.
+```
+Map on how to get these
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334993.png">
+
+```
+Irulia Completionist [10 Points]
+Complete the game with 100% completion.
+```
+This one is can be unlocked easily after rebeating the game collecting eveyrthing
+***
+
+## The hard ones
+Now for the two hardest one
+
+<img align="left" src="https://media.retroachievements.org/Badge/334994.png">
+
+```
+Rapid Repugnant Bounty [25 Points]
+Complete the game with 100% completion within 1 hour and 15 minutes.
+```
+THis one is more about obtimixing the path you take to get all items. Overall not too difficult, my best time was about 58 minutes
+Here is the path I recommend
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334995.png">
+
+```
+No Room for Jars [25 Points]
+Complete the game without collecting any Life Jars.
+```
+This one is diffucult, getting though the bulk of the game it's too tab, you just need to save often as it's very easy to die to pretty much any enemy type. The final boss phases are where the real challenge is here is how tohandle them.
+***
+
+Congratulations, you just mastered the set.
