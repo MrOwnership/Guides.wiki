@@ -19,6 +19,8 @@ Items
 **Polar Edge** - Opens blue doors
 
 **Polar Shot** - Opens orange doors
+**Polar Shot v2** - Shots travel a longer distance
+**Polar Shot v3** - Show open pink doors and also damage tank enemy in engine area
 
 **Saving Pods** - Saves and recovers all your health
 
@@ -32,6 +34,8 @@ World Map
 This image is quite large. Sections of the map will be displayed throughout this guide.
 
 ## Progression, in order of gameplay
+
+We'll cover getting all the achievement needed for progression as well as defeating all the monsters along the way. For the achievements for defeating all mmonsters in a given area, I'll show an image of where they all are and what is needed to defeat them
 
 <img align="left" src="https://media.retroachievements.org/Badge/334979.png">
 
@@ -89,7 +93,7 @@ There are a few things to grab along the way now that you can jump higher:
 - To the right of the elevator, just before entering the surface door, there is a Life Jar that you can jump up to.
 - The monster corpse that had the Polar Edge is now alive, defeat it along your way.
 - Upper Surface:
-  - sdfsdf
+  - INSERT MORE INFORMATION HERE
 
 You've made it back to the ship, if you are in need of health jump into the ship for a full heal, otherwise make your way to the left and enter the Engine area. Continue left until reach a verticle shaft and mack your way to the bottom of it and then start heading right. Follow the path until you reach the Saving Pod. Jump on topn of it and through the small gap in the ceiling to get another Life Jar. Continue going left, past the crashed ship, to the room with the Interface Unit. Pickup the Interface Unit to unlock this achievement. The Interface Unit allows you to travel across Zipline Terminals.
 
@@ -100,15 +104,24 @@ You've made it back to the ship, if you are in need of health jump into the ship
 Power Up the Machine [2 Points]
 Enable the Engine Power.
 ```
-With Interface Unit collected, the Engine area has now become hostile. This is where the difficulty of the game takes a step up, with harder enemies doing more damage. Leafe the room to the right and jump straight up to get another Life Jar. Continue right and jump into the monster that appears over the crashed ship, this counts as a monster deeated towards the overall count.
+With the Interface Unit collected, leave the room and jump straight up to get another Life Jar. Continue right and jump into the monster that appears over the crashed ship, this counts towards the number of monsters defeated. Continue right, saving as go, until you reach the following section, and then tage the hidden path through the ceiling.
+
+INSERT GIF HERE
+
+Take the left path and follow it all the way to the Engine Power room, taking the Zipline Terminal along the way. Walk past the computer terminal to enable the engine power and unlock this achievement. With the the engine power enabled, the area has now become hostile. This is where the difficulty of the game takes a step up, with harder enemies doing more damage.
+
 ***
+These two Polar Shot upgrade achievement can be done in either order. For the sake of this guide we'll grab the Core powerup first to reduce the overall amount of backtracking.
+
 <img align="left" src="https://media.retroachievements.org/Badge/334984.png">
 
 ```
 Core Polar Shot Upgrade [3 Points]
 Collect the Polar Shot Core Upgrade.
 ```
-More power to the shot, you can kill the big guys now
+Exit the engine power room and get ready to finght a new monster type. This one is a bit harder than previous ones, it can fly and dones more damage. The hardest part is manuevering around the room with the three pillars in the way. Make your way back to where you entered through the hidden ceiling path. In the long corridor on your way back you will run into another new monster type. This guy cannot be defeated with your current weapons and hits like a truck. Hide behind the pillars and sneak by it. If you need save, you can go down and left to the Saving Pod we passed earlier, otherwise take the right path using the Zipline Terminal and follow it until you use a second Zipline Terminal. Go up and to the right until you reach the bottom of the verticle shaft we initial decended after first entering the Engine area.
+
+Navigate your way up the shaft and take the first path on the left. Folow the path all the way to the end, grabbing the Life Jar along the ceiling line on the way, You can ignore the second Life Jar you see, we'll grab that later. You'll eventually find yourself in a romm with anohter flying monster, take care of it and make your way back to the verticle shaft. Climb to the very top of the shart and enter the room to find yet another flying monster that needs vanquishing. Defeat it and make your way back down the shaft, taking the path on the right side and following it out of the engine area back to the Surface.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334985.png">
 
@@ -298,6 +311,8 @@ No Room for Jars [25 Points]
 Complete the game without collecting any Life Jars.
 ```
 This one is diffucult, getting though the bulk of the game it's too tab, you just need to save often as it's very easy to die to pretty much any enemy type. The final boss phases are where the real challenge is here is how tohandle them.
+
+here are ways to cheese some of the harder monsters and parts of the final bosses.
 ***
 
 Congratulations, you just mastered the set.
