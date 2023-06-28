@@ -26,6 +26,9 @@ Items
 
 defeating all monsters is required to beat the game, life jars are not, map is not. All other powerups are required
 
+Enemy Types
+show enemy types and a gif on general strat to defeat them
+
 # 3) Walkthrough
 
 World Map
@@ -68,7 +71,7 @@ Continue to the left until you reach a large room with several blocked off paths
 1 Down, 27 Left [1 Points]
 Defeat your first monster.
 ```
-After collecting the Polar Shot, several paths open up leading to monsters, temporary dead ends and different areas of the planet. Feel free to explore the new paths to see what they offer, you will inevitable end up finding a monster to fight. The same general strategy can be used on almost all of the monsters: jump over them when they charge and the turn around and attack with the Polar Edge or Polar Shot. The Polar Edge will do more damage than the Polar Shot, but is more dangerous as it requires being fairly close to the monster for it to hit.
+After collecting the Polar Shot, several paths open up leading to monsters, temporary dead ends and different areas of the planet. Leave the Polar Shot room and enter the top left room to fight your first monster. The same general strategy can be used on almost all of the monsters: jump over them when they charge and the turn around and attack with the Polar Edge or Polar Shot. The Polar Edge will do more damage than the Polar Shot, but is more dangerous as it requires being fairly close to the monster for it to hit. Defeat the monster to unlock this achievement.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334981.png">
 
@@ -76,7 +79,7 @@ After collecting the Polar Shot, several paths open up leading to monsters, temp
 Super Jump [2 Points]
 Collect the Super Jump.
 ```
-From the Polar Shot room, make your way back up to the elevator you took to enter Irulia. Take the elevator up to the surface and open the room to the right with the Polar Shot to grab a quick Life Jar. Head back left, saving if you choose to, until you reach the verticle chaft. Take it all the up and the head left over all the spikes until you reach another elevator. There is another Saving Pod in the room to the left if you need to recover some health. Take the elevator down to Treton.
+Make your way back up to the elevator you took to enter Irulia. Take the elevator up to the surface and open the room to the right with the Polar Shot to grab a quick Life Jar. Head back left, saving if you choose to, until you reach the verticle chaft. Take it all the up and the head left over all the spikes until you reach another elevator. There is another Saving Pod in the room to the left if you need to recover some health. Take the elevator down to Treton.
 
 If you want, you can go all the way to the right past all the spikes to pick up a another Life Jar and then come back to the elevator. Otherwise start heading to the left one screen transition. In this room you can jump along the blocks towards the the left of the entrance until you reach a path leading to another Life Jar. Or you can get this later after we get the Super Jump pickup. Continue going down and left for a few more rooms until you reach and narrow shaft with four wooden ledges. Take that shaft down and left into the next room. From the lantern, jump all the way left over the gap (falling will result in having to loop back around and jump over the gap again) and continue going left and down, collecting another Life Jar on the way down. When you reach the bottom head right until you see a a one tile opening in the fllor under three wooden ledges. The the path down and defeat the monster to unlock the door to the Super Jump room. Enter the next room and to pickup Super Jump and unlock this achievements. Super Jump allows you to jump much higher than before. While there is no visual in the pause menu showing if the power up is enabled or not, selting it and pressing A will make a sound when enabling the powerup or no sound when diabling the powerup. Keep it enabled, there is no reason to ever disable it.
 ***
@@ -86,7 +89,7 @@ If you want, you can go all the way to the right past all the spikes to pick up 
 Interface Unit [2 Points]
 Collect the Interface Unit.
 ```
-Now that we can jump to the heavens, we need to make our way back to our ship where we first landed on this planet so that we can explore Engine area of the planet. Leave the Super Jump room and head to the right. In the next screen we ultimately need to follow the bottom right path, however in this room there is another Life Jar and the upper path leads to another monster fight. Take care of those two items and the continue to follow the bottom right path. Follow it all the way up and back left, saving along the way if needed, until you reach a gap in the floor. Jump up a level to where the torch is, this is where we initially started, and loop back way if you would have fallen into the pit initially. Make you way back to the right flooing the same path all the way back to the ship, I'm not going to go into detail here as you have already been through this entire path.
+Now that we can jump to the heavens, we need to make our way back to our ship where we first landed on this planet so that we can explore Engine area of the planet. Leave the Super Jump room and head to the right. In the next screen we ultimately need to follow the bottom right path, however in this room there is another Life Jar and the upper path leads to another monster fight. Take care of those two items and the continue to follow the bottom right path. Follow it all the way up and back left, saving along the way if needed, until you reach a gap in the floor. Jump up a level to where the torch is, this is where we initially started, and loop back way if you would have fallen into the pit initially. Make you way back to the right following the same path all the way back to the ship, I'm not going to go into detail here as you have already been through this entire path.
 
 There are a few things to grab along the way now that you can jump higher:
 - In the next room, you can jump up to the ice ledge to the left and follow the path to another Life Jar as well as a new monster type to defeat.
@@ -121,7 +124,9 @@ Collect the Polar Shot Core Upgrade.
 ```
 Exit the engine power room and get ready to finght a new monster type. This one is a bit harder than previous ones, it can fly and dones more damage. The hardest part is manuevering around the room with the three pillars in the way. Make your way back to where you entered through the hidden ceiling path. In the long corridor on your way back you will run into another new monster type. This guy cannot be defeated with your current weapons and hits like a truck. Hide behind the pillars and sneak by it. If you need save, you can go down and left to the Saving Pod we passed earlier, otherwise take the right path using the Zipline Terminal and follow it until you use a second Zipline Terminal. Go up and to the right until you reach the bottom of the verticle shaft we initial decended after first entering the Engine area.
 
-Navigate your way up the shaft and take the first path on the left. Folow the path all the way to the end, grabbing the Life Jar along the ceiling line on the way, You can ignore the second Life Jar you see, we'll grab that later. You'll eventually find yourself in a romm with anohter flying monster, take care of it and make your way back to the verticle shaft. Climb to the very top of the shart and enter the room to find yet another flying monster that needs vanquishing. Defeat it and make your way back down the shaft, taking the path on the right side and following it out of the engine area back to the Surface.
+Navigate your way up the shaft and take the first path on the left. Folow the path all the way to the end, grabbing the Life Jar along the ceiling line on the way, You can ignore the second Life Jar you see, we'll grab that later. You'll eventually find yourself in a romm with anohter flying monster, take care of it and make your way back to the verticle shaft. Climb to the very top of the shart and enter the room to find yet another flying monster that needs vanquishing. Defeat it and make your way back down the shaft, taking the path on the right side and following it out of the engine area back to the Surface. Refil your health at the ship and make your way back down to Irula.
+
+From the elevator, head right, jump up the ledge and grab the Life Jar. Continue heading right and take the elevator down to the Core. Continue right, drop down the large hole, and make your way left until you reacha  fork in the path. Take the upper path and defeat the wall monster at the end of the path. Enter the room behing it and collect the Core Polar Shot upgrade to unlock this achievement. With this upgrade your shots will travel faster and further.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334985.png">
 
@@ -129,7 +134,7 @@ Navigate your way up the shaft and take the first path on the left. Folow the pa
 Irulia Polar Shot Upgrade [3 Points]
 Collect the Polar Shot Irulia Upgrade.
 ```
-Even ore power to the shot, you can open the poink doors
+Make your way back to the fork and take the lower left path. Jump across the gap, enter the secret path and defeate the monsther. Make your way back to the right until you see a Life Jar in the floor. Use the secret passage stright to the right to get the it. Continue following the path right and up the verticle shafts. Take the first path left which leads the a Life Jar sitting on a mushroom. Grab the Life Jar and head right through the secret path, follow it and defeat the mosnter at the end. Follow the path back to the verticle shaft and continue heading up. Follow the path all the way left back to the elevator to Irulia. Make your way back to the room prior to the Polar Shot room, and head down the bottom right path. WHen you come across the fork take the top path leading to another monster. Take care of it, then cycle back, and take the bottom path in the fork. Follow the path all the way to the final Polar Shot upgrade to unlock this achievement. With this you can now defeat the large monsters in the Engine as well as open pink doors.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334986.png">
 
