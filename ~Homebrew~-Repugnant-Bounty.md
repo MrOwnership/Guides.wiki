@@ -134,7 +134,7 @@ From the elevator, head right, jump up the ledge and grab the Life Jar. Continue
 Irulia Polar Shot Upgrade [3 Points]
 Collect the Polar Shot Irulia Upgrade.
 ```
-Make your way back to the fork and take the lower left path. Jump across the gap, enter the secret path and defeate the monsther. Make your way back to the right until you see a Life Jar in the floor. Use the secret passage stright to the right to get the it. Continue following the path right and up the verticle shafts. Take the first path left which leads the a Life Jar sitting on a mushroom. Grab the Life Jar and head right through the secret path, follow it and defeat the mosnter at the end. Follow the path back to the verticle shaft and continue heading up. Follow the path all the way left back to the elevator to Irulia. Make your way back to the room prior to the Polar Shot room, and head down the bottom right path. WHen you come across the fork take the top path leading to another monster. Take care of it, then cycle back, and take the bottom path in the fork. Follow the path all the way to the final Polar Shot upgrade to unlock this achievement. With this you can now defeat the large monsters in the Engine as well as open pink doors.
+Make your way back to the fork and take the lower left path. Jump across the gap, enter the secret path and defeate the monsther. Make your way back to the right until you see a Life Jar in the floor. Use the secret passage stright to the right to get the it. Continue following the path right and up the verticle shafts. Take the first path left which leads the a Life Jar sitting on a mushroom. Grab the Life Jar and head right through the secret path, follow it and defeat the mosnter at the end. Follow the path back to the verticle shaft and continue heading up. Follow the path all the way left back to the elevator to Irulia. Make your way back to the room prior to the Polar Shot room, and head down the bottom right path. When you come across the fork take the top path leading to another monster. Take care of it, then cycle back, and take the bottom path in the fork. Follow the path all the way to the final Polar Shot upgrade to unlock this achievement. With this you can now defeat the large monsters in the Engine as well as open pink doors.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334986.png">
 
@@ -142,7 +142,11 @@ Make your way back to the fork and take the lower left path. Jump across the gap
 Water Ring [3 Points]
 Collect the Water Ring.
 ```
-You can now traverse through the water as if it wasn't there
+Continue right through the pink door into Treton and save if you need to. In the next room take the top path and defeat the monster in the next room. Leave the room and continue on to the right. Make your way up the ext screen until you reach the following spot and take the secret path to get a Life Jar:
+
+GIF HERE ON SECRET PATH
+
+Take tha path back and continue going up. Enter the room on the left right above the healing pod and defeat the monsther in there. Leave and follow the right path until you reacha  large pit at the end. Jump down the pit and take the right path, following it all the way up to top and take the elevator leading to Lochiru. This is the water area of the game, this area is essentially just a circule and you will have limited mobility in the water until the Water Ring is collected. Take the left hidden path in the elevator room for another Life Jar. Headback and up a screen then follow the right path all the way around and up until you reach a split in the path, jumping on the small jellyfish to get another Life Jar as you go. The right path leads to the Engine, we'll get there soon, for now head left. Follow the path around until you reach reach the first fish type monster, you can defeat it now or drop down and go right to get the Water Ring to unlock this achievement and then defeat without water physics.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334987.png">
 
@@ -150,7 +154,7 @@ You can now traverse through the water as if it wasn't there
 Cool Off the Core [2 Points]
 Enable the Frost System.
 ```
-Time to go to the lava
+After collecting the Water Ring, head left and then up through the large hole. Head rigth, picking up the Life Jar on the way. Save if you need toa nd head right some more, you should recognize this room, you were just here a few minutes ago. Take the path up, now that you can jump up there, and follow it to the next room. Climb up the next room and walk path the computer terminal to enable the frost system and unlock this achievement. We can now enter get the map and enter the remaining areas of the Core.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334990.png">
 
@@ -158,10 +162,50 @@ Time to go to the lava
 Cartographer [3 Points]
 Collect the Map.
 ```
-The map can be got from the bunny thing
-***
+We have some celanup to do in Lochiru and the Engine before getting the map. Loop back round Lochiru to the fork where you previously took the left path. This time we want to take the right path. Follow it into the Engine, there is a small path through the ceiling int this first room leading to a Life Jar. THere bottom left of the room has another Life Jar. Grab both of them and continue to the right, we need to take care of the two big monsters in this area. Take the path right until you reach the bing monster and defeat it by hiding behind the pillars and shooting it when clear. You cannot hit the monster with a shot while behind the pillar and when the monster is defeature it leaves a small explosion that can damage you. Follow the path right, down the elevator, and take the path through the ceiling towards the engine power room. There is a save pod down here if you need a life refill, otherwise go left and defeat the last monster of this area.
 
-### Monster Cleanup
+Make your way back to Lochiru afterwards. Follow the same loop path as before going counter clockwise. In the first large room you can jump on top of the jellyfish and grab a Life Jar on the top right of the room. Keep on the same path until you reach the narrow path in the floor. Before dropping in there you want to go into the left room and defeat another fish monster. Afterwards you can take the path down and get the last Life Jar of this area.
+
+Cleanup in Lochiru is complete, now lets get the map. Make your way back to the Treton elevator. Take the elevator down and then follow the path until you reach a split in the path. Take the right path, following it down and right until you reach the first room past the save pod. Enter the room on the top left and head left until you reach Ashter ice fishing. Talk to him a few times to receive the map and unlock this achievment. You can view the Map from the pause menu, viewing individual areas of the planet and the status of collection for each one as well as location where all the monsters and Life Jars are located.
+
+GIF OF BUNNY FISHING HERE
+***
+At this point you should have 5 Life Jars left to collect and 6 monsters left to defeat, so lets get to it. Retrack back to the way you came until you reach the fork after the pink door, this time taking the lower path. Follow it until you reach the second fork and take the lower path again. Defeat the monster and the continue your way back to the left. Collect the Life Jar in the next room over before continuing further up. Take the pink door to the left and follow it back to Irulia. Continue through Irulia to ther core elevator, defeating the monster in the hallway as you go. When you get to the room just before the where the Power Shot was located. There is a room to the left and a room to the right, both containing Life Jars that you can now get with the Water Ring upgrade. Do so then make your way to the Core elevator
+
+Once in the Core, drop down into the heated area using the path 
+
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334996.png">
+
+```
+Quick Escape [5 Points]
+Reach the ship with at least 20 seconds remaining.
+```
+metroid escape, you have 100 seconds, get it with 20 left to get this achievement.
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334991.png">
+
+```
+End The Suffering [10 Points]
+Complete the game.
+```
+<img align="left" src="https://media.retroachievements.org/Badge/334993.png">
+
+```
+Irulia Completionist [10 Points]
+Complete the game with 100% completion.
+```
+If you have followed the guid up to this point you have collected all the items for 100% completion
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334992.png">
+
+```
+The Reality [1 Points]
+Reach "The End" screen after completing the game.
+```
+After beating the game, reload the rom to see this scene
+
+## Monster Cleanup
 At this point you have all the items in the game, all that's left to do is defeat any remaining monsters and take on the final boss. Here you'll see where all the onsters are and such.
 
 <img align="left" src="https://media.retroachievements.org/Badge/334973.png">
@@ -213,32 +257,7 @@ Defeat all the monsters in Irulia.
 Here is a map of the monster locations. This has the last monster
 ***
 
-<img align="left" src="https://media.retroachievements.org/Badge/334996.png">
-
-```
-Quick Escape [5 Points]
-Reach the ship with at least 20 seconds remaining.
-```
-metroid escape, you have 100 seconds, get it with 20 left to get this achievement.
-***
-<img align="left" src="https://media.retroachievements.org/Badge/334991.png">
-
-```
-End The Suffering [10 Points]
-Complete the game.
-```
-Defeate the last couple boss phases to unlick these
-***
-<img align="left" src="https://media.retroachievements.org/Badge/334992.png">
-
-```
-The Reality [1 Points]
-Reach "The End" screen after completing the game.
-```
-After beating the game, reload the rom to see this scene
-
 ## Health Jar Collection
-
 
 <img align="left" src="https://media.retroachievements.org/Badge/334967.png">
 
@@ -288,14 +307,6 @@ Collect all the Life Jars in the Core.
 ```
 Map on how to get these
 ***
-<img align="left" src="https://media.retroachievements.org/Badge/334993.png">
-
-```
-Irulia Completionist [10 Points]
-Complete the game with 100% completion.
-```
-This one is can be unlocked easily after rebeating the game collecting eveyrthing
-***
 
 ## The hard ones
 Now for the two hardest one
@@ -308,6 +319,8 @@ Complete the game with 100% completion within 1 hour and 15 minutes.
 ```
 THis one is more about obtimixing the path you take to get all items. Overall not too difficult, my best time was about 58 minutes
 Here is the path I recommend
+
+get the last two life jars on the countdown, will save a minute or so
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334995.png">
 
