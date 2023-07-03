@@ -38,7 +38,7 @@ This image is quite large. Sections of the map will be displayed throughout this
 
 ## Progression, in order of gameplay
 
-We'll cover getting all the achievement needed for progression as well as defeating all the monsters along the way. For the achievements for defeating all mmonsters in a given area, I'll show an image of where they all are and what is needed to defeat them
+We'll cover getting all the achievement needed for progression as well as defeating all the monsters along the way. For the achievements for defeating all monsters in a given area, I'll show an image of where they all are and what is needed to defeat them
 
 <img align="left" src="https://media.retroachievements.org/Badge/334979.png">
 
@@ -96,7 +96,7 @@ There are a few things to grab along the way now that you can jump higher:
 - To the right of the elevator, just before entering the surface door, there is a Life Jar that you can jump up to.
 - The monster corpse that had the Polar Edge is now alive, defeat it along your way.
 - Upper Surface:
-  - INSERT MORE INFORMATION HERE
+  - TODO: INSERT MORE INFORMATION HERE
 
 You've made it back to the ship, if you are in need of health jump into the ship for a full heal, otherwise make your way to the left and enter the Engine area. Continue left until reach a verticle shaft and mack your way to the bottom of it and then start heading right. Follow the path until you reach the Saving Pod. Jump on topn of it and through the small gap in the ceiling to get another Life Jar. Continue going left, past the crashed ship, to the room with the Interface Unit. Pickup the Interface Unit to unlock this achievement. The Interface Unit allows you to travel across Zipline Terminals.
 
@@ -107,7 +107,7 @@ You've made it back to the ship, if you are in need of health jump into the ship
 Power Up the Machine [2 Points]
 Enable the Engine Power.
 ```
-With the Interface Unit collected, leave the room and jump straight up to get another Life Jar. Continue right and jump into the monster that appears over the crashed ship, this counts towards the number of monsters defeated. Continue right, saving as go, until you reach the following section, and then tage the hidden path through the ceiling.
+With the Interface Unit collected, leave the room and jump straight up to get another Life Jar. Continue right and jump into the monster that appears over the crashed ship, this counts towards the number of monsters defeated. Continue right, saving as go, until you reach the following section, and then take the hidden path through the ceiling.
 
 INSERT GIF HERE
 
@@ -170,9 +170,11 @@ Cleanup in Lochiru is complete, now lets get the map. Make your way back to the 
 
 GIF OF BUNNY FISHING HERE
 ***
-At this point you should have 5 Life Jars left to collect and 6 monsters left to defeat, so lets get to it. Retrack back to the way you came until you reach the fork after the pink door, this time taking the lower path. Follow it until you reach the second fork and take the lower path again. Defeat the monster and the continue your way back to the left. Collect the Life Jar in the next room over before continuing further up. Take the pink door to the left and follow it back to Irulia. Continue through Irulia to ther core elevator, defeating the monster in the hallway as you go. When you get to the room just before the where the Power Shot was located. There is a room to the left and a room to the right, both containing Life Jars that you can now get with the Water Ring upgrade. Do so then make your way to the Core elevator
+At this point you should have 5 Life Jars left to collect and 6 monsters left to defeat, so lets get to it. Retrack back to the way you came until you reach the fork after the pink door, this time taking the lower path. Follow it until you reach the second fork and take the lower path again. Defeat the monster and the continue your way back to the left. Collect the Life Jar in the next room over before continuing further up. Take the pink door to the left and follow it back to Irulia. Continue through Irulia to ther core elevator, defeating the monster in the hallway as you go. When you get to the room just before the where the Power Shot was located. There is a room to the left and a room to the right, both containing Life Jars. Grab the Life Jar in the room on the left, we'll grab the one on the right on our way back here. Make your way to the Core elevator for now.
 
-Once in the Core, drop down into the heated area using the path 
+Once in the Core, drop down into the heated area using the middle path and defeat the flying monster. Take the right path and then drop down in the next room. This will drop you down a very long shaft. Grap the Life Jar in the next room and follow the path to the left. Enter the monster path and defeat the flying monster in there. Leave the room and continue left into the next room, there is a Saving Pod you can use, otherwise jump up the waterfall and proceed through this room. In the next room take the first path upwards and continue to follow it up. You've been here before, from here we just want to go back to Irulia to the room prior to the Polar Shot. Now we want to take the middle right room to grab Life Jar we skipped just a few minutes ago. Jump through the water path right next to the Life Jar for a quick shortcut and head leaft until you fall down a small path in the room past the healing pod. Follow it until you hit a fork and take the bottom passage. Follow it ot the final Life Jar and then come back and follow the path left.
+
+At this point you should have all Life Jars and 2 monsters remaining. Continue through the left path, past the monster passage until you reach a Saving Pod, make sure you save here. Make you way up and into the next room to fight the final monster of Irula. In this fight you need to break both the tentacles that are attached to the ceiling and the monster. After doing so the monster will fall onto the bottom platform allowing you to do damage to it. During this fight there will be small flying monsters respawning and chasing you. You have full health, so this should be a pretty easy fight.
 
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334996.png">
@@ -181,7 +183,7 @@ Once in the Core, drop down into the heated area using the path
 Quick Escape [5 Points]
 Reach the ship with at least 20 seconds remaining.
 ```
-metroid escape, you have 100 seconds, get it with 20 left to get this achievement.
+The escape sequence will begin after entering the next room.You have 100 seconds to reach the ship, otherwise you will die. Take the path left, jumping over all the spikes and then take the Zipline Terminal. This takes you to Treton, follow the path up towards the Surface elevator. When you get there it will be destroyed, keep following the path to the right, through the Surface, again jumping over the spike sections. Follow the path upward and towards the ship. Reach the ship with at least 20 seconds left ot unlock this achievements. If you fail, you can reload the save prior to the last monster and try again.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334991.png">
 
@@ -196,6 +198,36 @@ Irulia Completionist [10 Points]
 Complete the game with 100% completion.
 ```
 If you have followed the guid up to this point you have collected all the items for 100% completion
+
+After Escaping, Asther will thank you for helping him live peacefully on the new planet with his animals. Congratulations, you beat the game...right...nope, there is still more. Make you way through this next section until you reach a bed. Save here, enter the next room to pick up the Polar Edge again and the head into the next room to take on the final fights of the game. The final boss has three phases, none of them are too particularly difficult, but losing on any of them will bring you back to your last save. Here are the three phases laid out and some tips to beating them.
+
+### Phase 1
+This phase is the easy,
+
+Her lightning attach does 4 health
+running into her does 1
+
+<img align="center" src="https://i.imgur.com/NUSMF2l.gif">
+
+### Phase 2
+This one is annoying
+
+hands and her do 2 health
+
+<img align="center" src="https://i.imgur.com/QP08QP9.gif">
+
+### Phase 3
+This one is the hardest, but not too bad after you learn the pattersn
+
+mouth shots do 1 damage
+thing on ground does 3
+
+your attache sto 2 (shot) or 3 (edge). Though attacking with the edge is much more dangerous
+
+<img align="center" src="https://i.imgur.com/xjO3CUN.gif">
+
+
+Congratulations, now you've beat the game and you should have unlocked both of these achievements, assuming you have been following this guide fully to get the 100% achievement. After the ending credits you will be taked to a screen shoing your time and completion percentage.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334992.png">
 
@@ -204,6 +236,8 @@ The Reality [1 Points]
 Reach "The End" screen after completing the game.
 ```
 After beating the game, reload the rom to see this scene
+
+you will be in Asthers lab that was referenced suring the final boss dialog
 
 ## Monster Cleanup
 At this point you have all the items in the game, all that's left to do is defeat any remaining monsters and take on the final boss. Here you'll see where all the onsters are and such.
@@ -321,6 +355,8 @@ THis one is more about obtimixing the path you take to get all items. Overall no
 Here is the path I recommend
 
 get the last two life jars on the countdown, will save a minute or so
+
+https://www.youtube.com/watch?v=MXOUbCibsEU
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334995.png">
 
@@ -331,6 +367,18 @@ Complete the game without collecting any Life Jars.
 This one is diffucult, getting though the bulk of the game it's too tab, you just need to save often as it's very easy to die to pretty much any enemy type. The final boss phases are where the real challenge is here is how tohandle them.
 
 here are ways to cheese some of the harder monsters and parts of the final bosses.
+
+
+phase 1
+alternate sides polar edging her. easy peasy
+
+gif here
+
+pahse 2
+rin right and tank a hit, then stay close to here and polar shoit here. If she goes into the ground stop where you are and turn to the side you wnat up to pop out of, she will pop out right next to you in the direction you are facing
+
+phase 3
+stand in this location, here you can jump to avaios gettign hit by any attach, you won't need to move laterally
 ***
 
 Congratulations, you just mastered the set.
