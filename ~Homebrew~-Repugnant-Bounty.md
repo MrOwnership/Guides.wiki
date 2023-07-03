@@ -207,21 +207,21 @@ After Escaping, Asther will thank you for helping him live peacefully on the new
 In the first phase, she will hover in the same area and lightning bolts will strike down doing 4 damage if they hit you. The lightning bolts will follow where you are but will have a delay when they strike. You can see on the floor an indicator of where they will strike. Alternate back and forth jumping up to attack, either with the Polar Edge or Polar Shot, both will do the same amount of damage. After cutting phase 1 to half health the lightning strikes will happen twice as fast. In this part I recommend only attacking on one side, allowing time to dodge the lightning strikes. If you lose your rhythm just run to the side and resync with the frequency of the strikes.
 
 <p align="center">
-  <img src="https://i.imgur.com/yUBpc5R.gif">
+  <img src="https://github.com/MrOwnership/Guides/assets/16140035/29220c77-cd94-4cbb-bf47-a0039043c99b">
 </p>
 
 ### Phase 2
 In this phase, the corpse on the blade in the background will reanimate and chase after you, slowly. Hands will also rise from the ground to attack you. Getting hit by either will do 2 damage. Nothing too difficult about this phase, you need to attack with the Polar Shot to do damage. Just avoid the boss and attack when you have distance, eventually, the phase will be complete.
 
 <p align="center">
-  <img src="https://i.imgur.com/bPa1ldV.gif">
+  <img src="https://github.com/MrOwnership/Guides/assets/16140035/29380b27-b0d6-4282-a8c9-d65a1462804f">
 </p>
 
 ### Phase 3
 This phase is the hardest of the three as it required learning the attacks of the enemy and reacting to them fast enough to avoid taking damage. I recommend taking some time and learning the moves before trying to deal damage. If you stand just over the 'O' in Nimola, you can avoid the need to move left and right to dodge the attacks. The scythe attacks from the mouth do 1 damage and the ground attacks do 3 damage. After a few attacks, a heart will appear at the base of the boss, this is your time to attack. You can do damage by either using the Polar Egde (3 damage) or the Polar Shot (2 damage), though I recommend using the Polar Shot as it's much safer and removes the need to reposition yourself for dodging the next attacks. This phase is just rinse and repeat, dodge the attacks, and attach when the opening is there until the boss is defeated
 
 <p align="center">
-  <img src="https://i.imgur.com/xjO3CUN.gif">
+  <img src="https://github.com/MrOwnership/Guides/assets/16140035/ceb3e40a-be35-44ec-b3d9-bf404af36bf0">
 </p>
 
 Congratulations, now you've beaten the game and you should have unlocked both of these achievements, assuming you have been following this guide fully to get the 100% achievement. After the ending credits, you will be taken to a screen showing your time and completion percentage.
