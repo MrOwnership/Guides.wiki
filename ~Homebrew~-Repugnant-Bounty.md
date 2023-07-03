@@ -1,19 +1,16 @@
-# Synopsis
-
-|                                        |                                                        |
-| :------------------------------------- | :----------------------------------------------------- |
-| Set Difficulty                         | Number between 1 to 10                                 |
-| Approximate time to master             | Time needed in hours)                                  |
-| Minimum numbers of playthroughs needed | If more than one, specify the reason (like difficulty) |
-| Number of missable achievements        | If the number is <5, specify what achievements         |
-| Does difficulty affect achievements?   | Yes/No/Not applicable                                  |
-| Hardest achievement of the set         | Achievement name here                                  |
+![image](https://github.com/MrOwnership/Guides/assets/16140035/084274c4-de77-4d41-95c7-4717da8b3752)
+<p align="center">
+Guide and Set Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a> | <a href="https://skittlesfiddles.itch.io/repugnant-bounty">itch.io</a>
+</p>
 
 
 # Introduction
 One million years ago a certain star was the climax of its life. The radiation produced by the star changed the people who relied on it... Finding a new place to call home was their only option. One thousand ships left in search of new worlds...but none returned. The people who remained on the planet changed as their environment became increasingly hostile. They even became nearly immortal... Despite that, an unforeseen threat wiped them all out...all expect...one.
 
-Take the role of Rosemarie, an alien princess from the planet Nimola, as she seels genocide on the evil monsters who killed her mother and people.
+In this Metroid II inspired homebrew, you take the role of Rosemarie, an alien princess from the planet Nimola, as she seeks genocide on the evil monsters who killed her mother and people. Your goal is to eradicate all 28 monsters on Nimola, by traveling through multiple areas, collecting powerups and health upgrades to help you along the way. In standard Metroidvania fashion, as you collect upgrades now paths will open allowing you to explore more of the planet until you reach your goal.
+
+This guide assumes you have never played the game before and walks you through the different areas of the game, though I highly recommend playing first without the guide. You can check the end of the guide for the locations of the Monster and Life Jars in each of the areas using the in-game map.
+
 
 # Walkthrough
 
@@ -23,7 +20,7 @@ Here you'll find the world map I made (before realizing there was an in-game map
 
 ## Progression
 
-We'll cover getting all the achievements needed for progression as well as defeating all the monsters and collecting all the Life Jars. This guide assumes you have never played the game before and walks you through the different areas of the game, though I highly recommend playing first without the guide. You can check the end of the guide for the locations of the Monster and Life Jars in each of the areas using the in-game map.
+This section will outline the routes to take to collect all items and defeat all monsters, ending in a 100% completion run. Let's get started.
 
 <img align="left" src="https://media.retroachievements.org/Badge/334979.png">
 
@@ -31,7 +28,7 @@ We'll cover getting all the achievements needed for progression as well as defea
 Polar Edge [1 Point]
 Collect the Polar Edge.
 ```
-Head right away from your ship after starting the game until you reach the monster corpse with the Polar Edge in it. If you reached the verticle shaft then you've gone too far. Press the A button to pick up the Polar Edge and unlock this achievement. You can now swing the polar edge with the B button to attack enemies and open blue doors.
+Upon landing, head to the right game until you reach the monster corpse with the Polar Edge in it. If you reached the verticle shaft then you've gone too far. Press the A button to pick up the Polar Edge and unlock this achievement. You can now swing the polar edge with the B button to attack enemies and open blue doors.
 
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334988.png">
@@ -81,7 +78,10 @@ There are a few things to grab along the way now that you can jump higher:
 - To the right of the elevator, just before entering the surface door, there is a Life Jar that you can jump up to.
 - The monster corpse that had the Polar Edge is now alive, defeat it along your way.
 - Upper Surface:
-  - TODO: INSERT MORE INFORMATION HERE
+  - After entering the outside you can jump up to the right to enter the upper section of the surface. This area has 1 Saving Pod, 1 Life Jar, and 3 monsters, though you only fight 2 of them.
+  - The Saving Pod is on the top left of the area.
+  - The Life Jar is at the left end of the first long corridor.
+  - The monsters are all on the top right of the map. This is the first time you will see the wall monster, it has a hand that will target you and tries to grab you every couple of seconds. Just move back and forth and Polar Edge the monster until it's defeated.
 
 You've made it back to the ship, if you need health jump into the ship for a full heal, otherwise, make your way to the left and enter the Engine area. Continue left until reach a verticle shaft and mack your way to the bottom of it and then start heading right. Follow the path until you reach the Saving Pod. Jump on top of it and through the small gap in the ceiling to get another Life Jar. Continue going left, past the crashed ship, to the room with the Interface Unit. Pickup the Interface Unit to unlock this achievement. The Interface Unit allows you to travel across Zipline Terminals.
 
@@ -213,7 +213,7 @@ After beating the game, reload the ROM to see an additional cutscene and unlock 
 
 ***
 
-## The Difficult Achievements
+## Challenge Runs
 These two are the harder achievements of the set and require knowing the map of the game and the enemy attack patterns fairly well to unlock.
 
 <img align="left" src="https://media.retroachievements.org/Badge/334994.png">
@@ -252,12 +252,13 @@ The strategy for this phase is the same as I mentioned above as well. Learn the 
 ***
 
 ## Monsters & Life Jars
-
-The guide above covers defeating all the monsters and collecting all the Life Jars, 
+You can reference the images below to determine and learn the locations of all the monsters, Life Jars, and Saving pods throughout the planet. The images below are from the in-game map.
 
 <p align="center">
   <img src="https://i.imgur.com/Qb4NnlG.png">
 </p>
+
+***
 
 <img align="left" src="https://media.retroachievements.org/Badge/334973.png">
 
@@ -369,3 +370,6 @@ Collect all the Life Jars in Irulia.
 <p align="center">
   <img src="https://i.imgur.com/3EsRnlp.png">
 </p>
+
+***
+Thank you for reading this achievement guide. Wishing you the best of luck in mastering this awesome homebrew game.
