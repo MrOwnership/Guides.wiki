@@ -207,7 +207,7 @@ After Escaping, Asther will thank you for helping him live peacefully on the new
 In the first phase, she will hover in the same area and lightning bolts will strike down doing 4 damage if they hit you. The lightning bolts will follow where you are but will have a delay when they strike. You can see on the floor an indicator of where they will strike. Alternate back and forth jumping up to attack, either with the Polar Edge or Polar Shot, both will do the same amount of damage. After cutting phase 1 to half health the lightning strikes will happen twice as fast. In this part I recommend only attacking on one side, allowing time to dodge the lightning strikes. If you lose your rhythm just run to the side and resync with the frequency of the strikes.
 
 <p align="center">
-  <img src="https://i.imgur.com/O5tHFpy.gif">
+  <img src="https://i.imgur.com/yUBpc5R.gif">
 </p>
 
 ### Phase 2
