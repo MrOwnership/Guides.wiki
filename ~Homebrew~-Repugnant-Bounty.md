@@ -198,14 +198,14 @@ After Escaping, Asther will thank you for helping him live peacefully on the new
 In the first phase, she will hover in the same area and lightning bolts will strike down doing 4 damage if they hit you. The lightning bolts will follow where you are but will have a delay when they strike. You can see on the floor an indicator of where they will strike. Alternate back and forth jumping up to attack, either with the Polar Edge or Polar Shot, both will do the same amount of damage. After cutting phase 1 to half health the lightning strikes will happen twice as fast. In this part I recommend only attacking on one side, allowing time to dodge the lightning strikes. If you lose your rhythm just run to the side and resync with the frequency of the strikes.
 
 <p align="center">
-  <img src="https://i.imgur.com/0AGpVl0.gif">
+  <img src="https://github.com/MrOwnership/Guides/assets/16140035/7fe306d3-7de0-463d-9fd5-787b4261b225">
 </p>
 
 ### Phase 2
 In this phase, the corpse on the blade in the background will reanimate and chase after you, slowly. Hands will also rise from the ground to attack you. Getting hit by either will do 2 damage. Nothing too difficult about this phase, you need to attack with the Polar Shot to do damage. Just avoid the boss and attack when you have distance, eventually, the phase will be complete.
 
 <p align="center">
-  <img src="https://i.imgur.com/XfduGUl.gif">
+  <img src="https://github.com/MrOwnership/Guides/assets/16140035/f5a0cbb8-6ca9-4e44-be1c-76c773c9c6ef">
 </p>
 
 ### Phase 3
