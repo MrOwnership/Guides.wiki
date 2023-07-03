@@ -38,7 +38,7 @@ This image is quite large. Sections of the map will be displayed throughout this
 
 ## Progression, in order of gameplay
 
-We'll cover getting all the achievements needed for progression as well as defeating all the monsters along the way. For the achievements for defeating all monsters in a given area, I'll show an image of where they all are and what is needed to defeat them
+We'll cover getting all the achievements needed for progression as well as defeating all the monsters and collecting all the Life Jars. Check out the end of the guide for the locations of the Monster and Life Jars in each of the areas.
 
 <img align="left" src="https://media.retroachievements.org/Badge/334979.png">
 
@@ -192,7 +192,7 @@ If you have followed the guide up to this point you have collected all the items
 
 After Escaping, Asther will thank you for helping him live peacefully on the new planet with his animals. Congratulations, you beat the game...right...nope, there is still more. Make your way through this next section until you reach a bed. Save here, enter the next room to pick up the Polar Edge again, and then head into the next room to take on the final fights of the game. The final boss has three phases, none of them are too particularly difficult, but losing on any of them will bring you back to your last save. Here are the three phases laid out and some tips for beating them.
 
-### Phase 1
+**Phase 1**  
 **WARNING**: This phase contains flashing lights which may not be suitable for photosensitive epilepsy.
 
 In the first phase, she will hover in the same area and lightning bolts will strike down doing 4 damage if they hit you. The lightning bolts will follow where you are but will have a delay when they strike. You can see on the floor an indicator of where they will strike. Alternate back and forth jumping up to attack, either with the Polar Edge or Polar Shot, both will do the same amount of damage. After cutting phase 1 to half health the lightning strikes will happen twice as fast. In this part I recommend only attacking on one side, allowing time to dodge the lightning strikes. If you lose your rhythm just run to the side and resync with the frequency of the strikes.
@@ -201,14 +201,14 @@ In the first phase, she will hover in the same area and lightning bolts will str
   <img src="https://github.com/MrOwnership/Guides/assets/16140035/7fe306d3-7de0-463d-9fd5-787b4261b225">
 </p>
 
-### Phase 2
+**Phase 2**  
 In this phase, the corpse on the blade in the background will reanimate and chase after you, slowly. Hands will also rise from the ground to attack you. Getting hit by either will do 2 damage. Nothing too difficult about this phase, you need to attack with the Polar Shot to do damage. Just avoid the boss and attack when you have distance, eventually, the phase will be complete.
 
 <p align="center">
   <img src="https://github.com/MrOwnership/Guides/assets/16140035/f5a0cbb8-6ca9-4e44-be1c-76c773c9c6ef">
 </p>
 
-### Phase 3
+**Phase 3**  
 This phase is the hardest of the three as it required learning the attacks of the enemy and reacting to them fast enough to avoid taking damage. I recommend taking some time and learning the moves before trying to deal damage. If you stand just over the 'O' in Nimola, you can avoid the need to move left and right to dodge the attacks. The scythe attacks from the mouth do 1 damage and the ground attacks do 3 damage. After a few attacks, a heart will appear at the base of the boss, this is your time to attack. You can do damage by either using the Polar Egde (3 damage) or the Polar Shot (2 damage), though I recommend using the Polar Shot as it's much safer and removes the need to reposition yourself for dodging the next attacks. This phase is just rinse and repeat, dodge the attacks, and attach when the opening is there until the boss is defeated
 
 <p align="center">
@@ -250,19 +250,20 @@ Complete the game without collecting any Life Jars.
 ```
 This one is going to be the hardest one in the set, though not particularily difficult in general. With no Life Jar upgrades you have 4 health throughout the game, so even the small enemies are serious threat. The biggest tip I can give is to go out of your way to save as often as you can. Other than that it's just a matter of learning the enemy attack patterns. The final boss will be the hardest part of the achievement, with only 4 health you are very limited to what hits you can take if any at all. Here are some tips for the three phases.
 
-### Phase 1
+**Phase 1**  
 Nothing here is any different from what I mentioned above. Alternate back and forth dodging the lightning strikes and hitting the boss when you can. Getting hit by the lightning will take all your healt away, and running into the boss will take 1 health away, though ideally you don't get hit on this phase to allow for more hits in the next two.
 
 
-pahse 2
-This phase is pretty annoying because of the hands and how randomly they reach up to grab you, taking away 2 health. From what I'm see, if you immediately head left the hands are more likely continue to appear throught the fight. However, if you head right immediately I've noticed that more often than not the hands don't show up at all during the fight. You can jump over the boss to avaiod tanking a hit by running immediately to the right. From there just stay close and deal damage when you can. If she goes into the ground you can stand still and face the direction you want her to popuout of she will pop out right next to you in that directory.
+**Phase 2**  
+This phase is pretty annoying because of the hands and how randomly they reach up to grab you, taking away 2 health. From what I've seen, if you immediately head left the hands are more likely continue to appear throught the fight. However, if you head right immediately I've noticed that more often than not the hands don't show up at all during the fight. You can jump over the boss to avaiod tanking a hit by running immediately to the right, see gif video below. From there just stay close and deal damage when you can. If she goes into the ground you can stand still and face the direction you want her to popuout of she will pop out right next to you in that directory.
 
 <p align="center">
   <img src="https://i.imgur.com/tgRXBRP.gif">
 </p> 
 
-phase 3
-stand in this location, here you can jump to avaios gettign hit by any attach, you won't need to move laterally
+**Phase 3**  
+The strategy for this phase is the same as I mentioned above as well. Learn the patters and learn how to dodge them, attack when there is an opening and don't try to rush anything here. Depending on how many hits you took in the previous two phases, you may be able to get hit as many as three times. Each one of the attacks does 1 damage execpt for the floor attack, that does 3, avoid that one at all costs.
+
 ***
 
 ## Monsters & Life Jars
