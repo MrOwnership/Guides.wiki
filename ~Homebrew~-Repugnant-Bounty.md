@@ -33,7 +33,7 @@ show enemy types and a gif on general strat to defeat them
 
 World Map
 
-<!-- <a href="https://i.imgur.com/ldyJX32.png"><img align="center" src="https://i.imgur.com/ldyJX32.png"></a> -->
+<a href="https://i.imgur.com/ldyJX32.png"><img align="center" src="https://i.imgur.com/ldyJX32.png"></a>
 This image is quite large. Sections of the map will be displayed throughout this guide.
 
 ## Progression, in order of gameplay
@@ -107,11 +107,7 @@ You've made it back to the ship, if you need health jump into the ship for a ful
 Power Up the Machine [2 Points]
 Enable the Engine Power.
 ```
-With the Interface Unit collected, leave the room and jump straight up to get another Life Jar. Continue right and jump into the monster that appears over the crashed ship, this counts towards the number of monsters defeated. Continue right, saving as go, until you reach the following section, and then take the hidden path through the ceiling.
-
-INSERT GIF HERE
-
-Take the left path and follow it to the Engine Power room, taking the Zipline Terminal along the way. Walk past the computer terminal to enable the engine power and unlock this achievement. With the engine power enabled, the area has now become hostile. This is where the difficulty of the game takes a step up, with harder enemies doing more damage.
+With the Interface Unit collected, leave the room and jump straight up to get another Life Jar. Continue right and jump into the monster that appears over the crashed ship, this counts towards the number of monsters defeated. Continue right, saving as go, until you reach the following section, and then take the hidden path through the ceiling. Take the left path and follow it to the Engine Power room, taking the Zipline Terminal along the way. Walk past the computer terminal to enable the engine power and unlock this achievement. With the engine power enabled, the area has now become hostile. This is where the difficulty of the game takes a step up, with harder enemies doing more damage.
 
 ***
 These two Polar Shot upgrade achievements can be done in either order. For the sake of this guide, we'll grab the Core powerup first to reduce the overall amount of backtracking.
@@ -142,11 +138,7 @@ Make your way back to the fork and take the lower left path. Jump across the gap
 Water Ring [3 Points]
 Collect the Water Ring.
 ```
-Continue right through the pink door into Treton and save if you need to. In the next room take the top path and defeat the monster in the next room. Leave the room and continue to the right. Make your way up the next screen until you reach the following spot and take the secret path to get a Life Jar:
-
-GIF HERE ON SECRET PATH
-
-Take the path back and continue going up. Enter the room on the left right above the healing pod and defeat the monster in there. Leave and follow the right path until you reach a large pit at the end. Jump down the pit and take the right path, following it up to the top and taking the elevator leading to Lochiru. This is the water area of the game, this area is essentially just a circle and you will have limited mobility in the water until the Water Ring is collected. Take the left path in the elevator room for another Life Jar. Head back and up a screen then follow the right path all the way around and up until you reach a split in the path, jumping on the small jellyfish to get another Life Jar as you go. The right path leads to the Engine, we'll get there soon, but for now, head left. Follow the path around until you reach the first fish type monster, you can defeat it now or drop down and go right to get the Water Ring to unlock this achievement and then defeat without water physics.
+Continue right through the pink door into Treton and save if you need to. In the next room take the top path and defeat the monster in the next room. Leave the room and continue to the right. Make your way up the next screen until you reach the following spot and take the secret path to get a Life Jar. Take the path back and continue going up. Enter the room on the left right above the healing pod and defeat the monster in there. Leave and follow the right path until you reach a large pit at the end. Jump down the pit and take the right path, following it up to the top and taking the elevator leading to Lochiru. This is the water area of the game, this area is essentially just a circle and you will have limited mobility in the water until the Water Ring is collected. Take the left path in the elevator room for another Life Jar. Head back and up a screen then follow the right path all the way around and up until you reach a split in the path, jumping on the small jellyfish to get another Life Jar as you go. The right path leads to the Engine, we'll get there soon, but for now, head left. Follow the path around until you reach the first fish type monster, you can defeat it now or drop down and go right to get the Water Ring to unlock this achievement and then defeat without water physics.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334987.png">
 
@@ -168,7 +160,6 @@ Make your way back to Lochiru afterwards. Follow the same loop path as before go
 
 Cleanup in Lochiru is complete, now let's get the map. Make your way back to the Treton elevator. Take the elevator down and then follow the path until you reach a split in the path. Take the right path, following it down and right until you reach the first room past the save pod. Enter the room on the top left and head left until you reach Ashter ice fishing. Talk to him a few times to receive the map and unlock this achievement. You can view the Map from the pause menu, viewing individual areas of the planet and the status of collection for each one as well as the location where all the monsters and Life Jars are located.
 
-GIF OF BUNNY FISHING HERE
 ***
 At this point you should have 5 Life Jars left to collect and 6 monsters left to defeat, so let's get to it. Retrack back to the way you came until you reach the fork after the pink door, this time taking the lower path. Follow it until you reach the second fork and take the lower path again. Defeat the monster and then continue your way back to the left. Collect the Life Jar in the next room over before continuing further up. Take the pink door to the left and follow it back to Irulia. Continue through Irulia to the core elevator, defeating the monster in the hallway as you go. When you get to the room just before where the Power Shot was located. There is a room to the left and a room to the right, both containing Life Jars. Grab the Life Jar in the room on the left, we'll grab the one on the right on our way back here. Make your way to the Core elevator for now.
 
@@ -206,23 +197,23 @@ After Escaping, Asther will thank you for helping him live peacefully on the new
 
 In the first phase, she will hover in the same area and lightning bolts will strike down doing 4 damage if they hit you. The lightning bolts will follow where you are but will have a delay when they strike. You can see on the floor an indicator of where they will strike. Alternate back and forth jumping up to attack, either with the Polar Edge or Polar Shot, both will do the same amount of damage. After cutting phase 1 to half health the lightning strikes will happen twice as fast. In this part I recommend only attacking on one side, allowing time to dodge the lightning strikes. If you lose your rhythm just run to the side and resync with the frequency of the strikes.
 
-<!-- <p align="center">
-  <img src="https://i.imgur.com/O5tHFpy.gif">
-</p> -->
+<p align="center">
+  <img src="https://i.imgur.com/0AGpVl0.gif">
+</p>
 
 ### Phase 2
 In this phase, the corpse on the blade in the background will reanimate and chase after you, slowly. Hands will also rise from the ground to attack you. Getting hit by either will do 2 damage. Nothing too difficult about this phase, you need to attack with the Polar Shot to do damage. Just avoid the boss and attack when you have distance, eventually, the phase will be complete.
 
-<!-- <p align="center">
-  <img src="https://i.imgur.com/bPa1ldV.gif">
-</p> -->
+<p align="center">
+  <img src="https://i.imgur.com/XfduGUl.gif">
+</p>
 
 ### Phase 3
 This phase is the hardest of the three as it required learning the attacks of the enemy and reacting to them fast enough to avoid taking damage. I recommend taking some time and learning the moves before trying to deal damage. If you stand just over the 'O' in Nimola, you can avoid the need to move left and right to dodge the attacks. The scythe attacks from the mouth do 1 damage and the ground attacks do 3 damage. After a few attacks, a heart will appear at the base of the boss, this is your time to attack. You can do damage by either using the Polar Egde (3 damage) or the Polar Shot (2 damage), though I recommend using the Polar Shot as it's much safer and removes the need to reposition yourself for dodging the next attacks. This phase is just rinse and repeat, dodge the attacks, and attach when the opening is there until the boss is defeated
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://i.imgur.com/xjO3CUN.gif">
-</p> -->
+</p>
 
 Congratulations, now you've beaten the game and you should have unlocked both of these achievements, assuming you have been following this guide fully to get the 100% achievement. After the ending credits, you will be taken to a screen showing your time and completion percentage.
 ***
@@ -232,11 +223,51 @@ Congratulations, now you've beaten the game and you should have unlocked both of
 The Reality [1 Point]
 Reach "The End" screen after completing the game.
 ```
+
 After beating the game, reload the ROM to see an additional cutscene and unlock this achievement. The cutscene shows Rosemary breaking out of a lab pob. This is a reference to waking up from Asther's lab that was referenced during the final boss dialog.
 
 ***
 
+## The Difficult Achievements
+These two are the harder achievements of the set and require knowing the map of the game and the enemy attacke patters fairly well to unlock.
+
+<img align="left" src="https://media.retroachievements.org/Badge/334994.png">
+
+```
+Rapid Repugnant Bounty [25 Points]
+Complete the game with 100% completion within 1 hour and 15 minutes.
+```
+The difficulty in this achievement is more of just knowing where the items are and the quickest way to get them. If you followed this guide then you took a path through the game that allows for completing it within an hour. Not much else to say here other than play through the game now that you've beat it already and see where you land on the completion time.
+
+Here is a video compleing the game in 55 minutes to help out. This uses the same path as the guide, with a couple minor differences.
+https://www.youtube.com/watch?v=MXOUbCibsEU
+***
+<img align="left" src="https://media.retroachievements.org/Badge/334995.png">
+
+```
+No Room for Jars [25 Points]
+Complete the game without collecting any Life Jars.
+```
+This one is going to be the hardest one in the set, though not particularily difficult in general. With no Life Jar upgrades you have 4 health throughout the game, so even the small enemies are serious threat. The biggest tip I can give is to go out of your way to save as often as you can. Other than that it's just a matter of learning the enemy attack patterns. The final boss will be the hardest part of the achievement, with only 4 health you are very limited to what hits you can take if any at all. Here are some tips for the three phases.
+
+### Phase 1
+Nothing here is any different from what I mentioned above. Alternate back and forth dodging the lightning strikes and hitting the boss when you can. Getting hit by the lightning will take all your healt away, and running into the boss will take 1 health away, though ideally you don't get hit on this phase to allow for more hits in the next two.
+
+
+pahse 2
+This phase is pretty annoying because of the hands and how randomly they reach up to grab you, taking away 2 health. From what I'm see, if you immediately head left the hands are more likely continue to appear throught the fight. However, if you head right immediately I've noticed that more often than not the hands don't show up at all during the fight. You can jump over the boss to avaiod tanking a hit by running immediately to the right. From there just stay close and deal damage when you can. If she goes into the ground you can stand still and face the direction you want her to popuout of she will pop out right next to you in that directory.
+
+<p align="center">
+  <img src="https://i.imgur.com/tgRXBRP.gif">
+</p> 
+
+phase 3
+stand in this location, here you can jump to avaios gettign hit by any attach, you won't need to move laterally
+***
+
 ## Monsters & Life Jars
+
+The guide above covers defeating all the monsters and collecting all the Life Jars, 
 
 <p align="center">
   <img src="https://i.imgur.com/Qb4NnlG.png">
@@ -352,46 +383,3 @@ Collect all the Life Jars in Irulia.
 <p align="center">
   <img src="https://i.imgur.com/3EsRnlp.png">
 </p>
-
-***
-
-## The hard ones
-Now for the two hardest one
-
-<img align="left" src="https://media.retroachievements.org/Badge/334994.png">
-
-```
-Rapid Repugnant Bounty [25 Points]
-Complete the game with 100% completion within 1 hour and 15 minutes.
-```
-THis one is more about obtimixing the path you take to get all items. Overall not too difficult, my best time was about 58 minutes
-Here is the path I recommend
-
-get the last two life jars on the countdown, will save a minute or so
-
-https://www.youtube.com/watch?v=MXOUbCibsEU
-***
-<img align="left" src="https://media.retroachievements.org/Badge/334995.png">
-
-```
-No Room for Jars [25 Points]
-Complete the game without collecting any Life Jars.
-```
-This one is diffucult, getting though the bulk of the game it's too tab, you just need to save often as it's very easy to die to pretty much any enemy type. The final boss phases are where the real challenge is here is how tohandle them.
-
-here are ways to cheese some of the harder monsters and parts of the final bosses.
-
-
-phase 1
-alternate sides polar edging her. easy peasy
-
-gif here
-
-pahse 2
-rin right and tank a hit, then stay close to here and polar shoit here. If she goes into the ground stop where you are and turn to the side you wnat up to pop out of, she will pop out right next to you in the direction you are facing
-
-phase 3
-stand in this location, here you can jump to avaios gettign hit by any attach, you won't need to move laterally
-***
-
-Congratulations, you just mastered the set.
