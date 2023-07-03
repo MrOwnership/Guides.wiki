@@ -1,4 +1,4 @@
-# 1) Synopsis
+# Synopsis
 
 |                                        |                                                        |
 | :------------------------------------- | :----------------------------------------------------- |
@@ -10,33 +10,18 @@
 | Hardest achievement of the set         | Achievement name here                                  |
 
 
-# 2) Introduction
+# Introduction
+One million years ago a certain star was the climax of its life.The radiation produced bey the star changed the people who relied on it... Finding a new place to call home was their only option. One thousand ships left in search of new worlds...but none returned. The people who remained on the planet changed as their environment became increasingly hostile. They even becamemnearly imortal... Despite that, an unforseen threat wiped them all out...all expect...one.
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+Take the role of Rosemarie, an alien princess from the planet Nimola, as she seels genocide on the evil monsters who killed her mother and people.
 
-Items
+# Walkthrough
 
-**Polar Edge** - Opens blue doors
-
-**Polar Shot** - Opens orange doors
-**Polar Shot v2** - Shots travel a longer distance
-**Polar Shot v3** - Show open pink doors and also damage tank enemy in engine area
-
-**Saving Pods** - Saves and recovers all your health
-
-defeating all monsters is required to beat the game, life jars are not, map is not. All other powerups are required
-
-Enemy Types
-show enemy types and a gif on general strat to defeat them
-
-# 3) Walkthrough
-
-World Map
-
+## World Map
+Here you'll find the world map I made (before realizing there was an in-game map) that you can reference as you make your way through the game. This image is quite large and recommended to open in a differnt tab. The in-game map of the areas can be found at the end of this guide.
 <a href="https://i.imgur.com/ldyJX32.png"><img align="center" src="https://i.imgur.com/ldyJX32.png"></a>
-This image is quite large. Sections of the map will be displayed throughout this guide.
 
-## Progression, in order of gameplay
+## Progression
 
 We'll cover getting all the achievements needed for progression as well as defeating all the monsters and collecting all the Life Jars. Check out the end of the guide for the locations of the Monster and Life Jars in each of the areas.
 
