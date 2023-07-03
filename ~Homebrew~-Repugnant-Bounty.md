@@ -206,23 +206,23 @@ After Escaping, Asther will thank you for helping him live peacefully on the new
 
 In the first phase, she will hover in the same area and lightning bolts will strike down doing 4 damage if they hit you. The lightning bolts will follow where you are but will have a delay when they strike. You can see on the floor an indicator of where they will strike. Alternate back and forth jumping up to attack, either with the Polar Edge or Polar Shot, both will do the same amount of damage. After cutting phase 1 to half health the lightning strikes will happen twice as fast. In this part I recommend only attacking on one side, allowing time to dodge the lightning strikes. If you lose your rhythm just run to the side and resync with the frequency of the strikes.
 
-<p align="center">
-  <img src="https://github.com/MrOwnership/Guides/assets/16140035/29220c77-cd94-4cbb-bf47-a0039043c99b">
-</p>
+<!-- <p align="center">
+  <img src="https://i.imgur.com/O5tHFpy.gif">
+</p> -->
 
 ### Phase 2
 In this phase, the corpse on the blade in the background will reanimate and chase after you, slowly. Hands will also rise from the ground to attack you. Getting hit by either will do 2 damage. Nothing too difficult about this phase, you need to attack with the Polar Shot to do damage. Just avoid the boss and attack when you have distance, eventually, the phase will be complete.
 
-<p align="center">
-  <img src="https://github.com/MrOwnership/Guides/assets/16140035/29380b27-b0d6-4282-a8c9-d65a1462804f">
-</p>
+<!-- <p align="center">
+  <img src="https://i.imgur.com/bPa1ldV.gif">
+</p> -->
 
 ### Phase 3
 This phase is the hardest of the three as it required learning the attacks of the enemy and reacting to them fast enough to avoid taking damage. I recommend taking some time and learning the moves before trying to deal damage. If you stand just over the 'O' in Nimola, you can avoid the need to move left and right to dodge the attacks. The scythe attacks from the mouth do 1 damage and the ground attacks do 3 damage. After a few attacks, a heart will appear at the base of the boss, this is your time to attack. You can do damage by either using the Polar Egde (3 damage) or the Polar Shot (2 damage), though I recommend using the Polar Shot as it's much safer and removes the need to reposition yourself for dodging the next attacks. This phase is just rinse and repeat, dodge the attacks, and attach when the opening is there until the boss is defeated
 
-<p align="center">
-  <img src="https://github.com/MrOwnership/Guides/assets/16140035/ceb3e40a-be35-44ec-b3d9-bf404af36bf0">
-</p>
+<!-- <p align="center">
+  <img src="https://i.imgur.com/xjO3CUN.gif">
+</p> -->
 
 Congratulations, now you've beaten the game and you should have unlocked both of these achievements, assuming you have been following this guide fully to get the 100% achievement. After the ending credits, you will be taken to a screen showing your time and completion percentage.
 ***
@@ -234,8 +234,13 @@ Reach "The End" screen after completing the game.
 ```
 After beating the game, reload the ROM to see an additional cutscene and unlock this achievement. The cutscene shows Rosemary breaking out of a lab pob. This is a reference to waking up from Asther's lab that was referenced during the final boss dialog.
 
-## Monster Cleanup
-At this point you have all the items in the game, all that's left to do is defeat any remaining monsters and take on the final boss. Here you'll see where all the monsters are and such.
+***
+
+## Monsters & Life Jars
+
+<p align="center">
+  <img src="https://i.imgur.com/Qb4NnlG.png">
+</p>
 
 <img align="left" src="https://media.retroachievements.org/Badge/334973.png">
 
@@ -243,15 +248,37 @@ At this point you have all the items in the game, all that's left to do is defea
 Surface Monster Hunter [5 Points]
 Defeat all the monsters in the Surface.
 ```
-Here is a map of the monster locations. with their hidden entrances if any as well as any item dependencies
+<img align="left" src="https://media.retroachievements.org/Badge/334967.png">
+
+```
+Surface Jar Collector [5 Points]
+Collect all the Life Jars in the Surface.
+```
+
+<p align="center">
+  <img src="https://i.imgur.com/RJfhN3o.png">
+</p>
+
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334974.png">
+
 
 ```
 Treton Monster Hunter [5 Points]
 Defeat all the monsters in Treton.
 ```
-Here is a map of the monster locations.
+
+<img align="left" src="https://media.retroachievements.org/Badge/334968.png">
+
+```
+Treton Jar Collector [5 Points]
+Collect all the Life Jars in Treton.
+```
+
+<p align="center">
+  <img src="https://i.imgur.com/IUXVRO9.png">
+</p>
+
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334976.png">
 
@@ -259,7 +286,16 @@ Here is a map of the monster locations.
 Engine Monster Hunter [5 Points]
 Defeat all the monsters in Engine.
 ```
-Here is a map of the monster locations.
+<img align="left" src="https://media.retroachievements.org/Badge/334970.png">
+
+```
+Engine Jar Collector [5 Points]
+Collect all the Life Jars in the Engine.
+```
+<p align="center">
+  <img src="https://i.imgur.com/5dANC5O.png">
+</p>
+
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334977.png">
 
@@ -267,7 +303,18 @@ Here is a map of the monster locations.
 Lochiru Monster Hunter [5 Points]
 Defeat all the monsters in Lochiru.
 ```
-Here is a map of the monster locations. Here are the hidden ones
+
+<img align="left" src="https://media.retroachievements.org/Badge/334971.png">
+
+```
+Lochiru Jar Collector [5 Points]
+Collect all the Life Jars in Lochiru.
+```
+
+<p align="center">
+  <img src="https://i.imgur.com/xWl6EDU.png">
+</p>
+
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334978.png">
 
@@ -275,7 +322,18 @@ Here is a map of the monster locations. Here are the hidden ones
 Core Monster Hunter [5 Points]
 Defeat all the monsters in the Core.
 ```
-Here is a map of the monster locations.
+
+<img align="left" src="https://media.retroachievements.org/Badge/334972.png">
+
+```
+Core Jar Collector [5 Points]
+Collect all the Life Jars in the Core.
+```
+
+<p align="center">
+  <img src="https://i.imgur.com/E9anhoF.png">
+</p>
+
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334975.png">
 
@@ -283,58 +341,18 @@ Here is a map of the monster locations.
 Irulia Monster Hunter [5 Points]
 Defeat all the monsters in Irulia.
 ```
-Here is a map of the monster locations. This has the last monster
-***
 
-## Health Jar Collection
-
-<img align="left" src="https://media.retroachievements.org/Badge/334967.png">
-
-```
-Surface Jar Collector [5 Points]
-Collect all the Life Jars in the Surface.
-```
-Map on how to get these
-***
-<img align="left" src="https://media.retroachievements.org/Badge/334968.png">
-
-```
-Treton Jar Collector [5 Points]
-Collect all the Life Jars in Treton.
-```
-Map on how to get these
-***
 <img align="left" src="https://media.retroachievements.org/Badge/334969.png">
 
 ```
 Irulia Jar Collector [5 Points]
 Collect all the Life Jars in Irulia.
 ```
-Map on how to get these
-***
-<img align="left" src="https://media.retroachievements.org/Badge/334970.png">
 
-```
-Engine Jar Collector [5 Points]
-Collect all the Life Jars in the Engine.
-```
-Map on how to get these
-***
-<img align="left" src="https://media.retroachievements.org/Badge/334971.png">
+<p align="center">
+  <img src="https://i.imgur.com/3EsRnlp.png">
+</p>
 
-```
-Lochiru Jar Collector [5 Points]
-Collect all the Life Jars in Lochiru.
-```
-Map on how to get these
-***
-<img align="left" src="https://media.retroachievements.org/Badge/334972.png">
-
-```
-Core Jar Collector [5 Points]
-Collect all the Life Jars in the Core.
-```
-Map on how to get these
 ***
 
 ## The hard ones
