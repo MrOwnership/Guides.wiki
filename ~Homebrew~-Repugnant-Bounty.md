@@ -11,19 +11,19 @@
 
 
 # Introduction
-One million years ago a certain star was the climax of its life.The radiation produced bey the star changed the people who relied on it... Finding a new place to call home was their only option. One thousand ships left in search of new worlds...but none returned. The people who remained on the planet changed as their environment became increasingly hostile. They even becamemnearly imortal... Despite that, an unforseen threat wiped them all out...all expect...one.
+One million years ago a certain star was the climax of its life. The radiation produced by the star changed the people who relied on it... Finding a new place to call home was their only option. One thousand ships left in search of new worlds...but none returned. The people who remained on the planet changed as their environment became increasingly hostile. They even became nearly immortal... Despite that, an unforeseen threat wiped them all out...all expect...one.
 
 Take the role of Rosemarie, an alien princess from the planet Nimola, as she seels genocide on the evil monsters who killed her mother and people.
 
 # Walkthrough
 
 ## World Map
-Here you'll find the world map I made (before realizing there was an in-game map) that you can reference as you make your way through the game. This image is quite large and recommended to open in a differnt tab. The in-game map of the areas can be found at the end of this guide.
+Here you'll find the world map I made (before realizing there was an in-game map) that you can reference as you make your way through the game. This image is quite large and recommended to open in a different tab. The in-game map images of the areas can be found at the end of this guide.
 <a href="https://i.imgur.com/ldyJX32.png"><img align="center" src="https://i.imgur.com/ldyJX32.png"></a>
 
 ## Progression
 
-We'll cover getting all the achievements needed for progression as well as defeating all the monsters and collecting all the Life Jars. Check out the end of the guide for the locations of the Monster and Life Jars in each of the areas.
+We'll cover getting all the achievements needed for progression as well as defeating all the monsters and collecting all the Life Jars. This guide assumes you have never played the game before and walks you through the different areas of the game, though I highly recommend playing first without the guide. You can check the end of the guide for the locations of the Monster and Life Jars in each of the areas using the in-game map.
 
 <img align="left" src="https://media.retroachievements.org/Badge/334979.png">
 
@@ -66,7 +66,7 @@ Collect the Super Jump.
 ```
 Make your way back up to the elevator you took to enter Irulia. Take the elevator up to the surface and open the room to the right with the Polar Shot to grab a quick Life Jar. Head back left, saving if you choose to, until you reach the verticle shaft. Take it all up and the head left over all the spikes until you reach another elevator. There is another Saving Pod in the room to the left if you need to recover some health. Take the elevator down to Treton.
 
-Go all the way to the right past all the spikes to pick up another Life Jar and then come back to the elevator. Start heading to the left one screen transition. In this room, you can jump along the blocks towards the left of the entrance until you reach a path leading to another Life Jar. Or you can get this later after we get the Super Jump pickup. Continue going down and left for a few more rooms until you reach and narrow shaft with four wooden ledges. Take that shaft down and left into the next room. From the lantern, jump all the way left over the gap (falling will result in having to loop back around and jump over the gap again) and continue going left and down, collecting another Life Jar on the way down. When you reach the bottom head right until you see a one tile opening in the floor under three wooden ledges. The path down and defeat the monster to unlock the door to the Super Jump room. Enter the next room to pick up Super Jump and unlock this achievement. Super Jump allows you to jump much higher than before. While there is no visual in the pause menu showing if the power-up is enabled or not, selecting it and pressing A will make a sound when enabling the power-up or no sound when disabling the power-up. Keep it enabled, there is no reason to ever disable it.
+Go all the way to the right past all the spikes to pick up another Life Jar and then come back to the elevator. Start heading to the left one screen transition. In this room, you can jump along the blocks towards the left of the entrance until you reach a path leading to another Life Jar. Or you can get this later after we get the Super Jump pickup. Continue going down and left for a few more rooms until you reach and narrow shaft with four wooden ledges. Take that shaft down and left into the next room. From the lantern, jump all the way left over the gap (falling will result in having to loop back around and jump over the gap again) and continue going left and down, collecting another Life Jar on the way down. When you reach the bottom head right until you see a one-tile opening in the floor under three wooden ledges. The path down and defeat the monster to unlock the door to the Super Jump room. Enter the next room to pick up Super Jump and unlock this achievement. Super Jump allows you to jump much higher than before. While there is no visual in the pause menu showing if the power-up is enabled or not, selecting it and pressing A will make a sound when enabling the power-up or no sound when disabling the power-up. Keep it enabled, there is no reason to ever disable it.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334982.png">
 
@@ -123,7 +123,7 @@ Make your way back to the fork and take the lower left path. Jump across the gap
 Water Ring [3 Points]
 Collect the Water Ring.
 ```
-Continue right through the pink door into Treton and save if you need to. In the next room take the top path and defeat the monster in the next room. Leave the room and continue to the right. Make your way up the next screen until you reach the following spot and take the secret path to get a Life Jar. Take the path back and continue going up. Enter the room on the left right above the healing pod and defeat the monster in there. Leave and follow the right path until you reach a large pit at the end. Jump down the pit and take the right path, following it up to the top and taking the elevator leading to Lochiru. This is the water area of the game, this area is essentially just a circle and you will have limited mobility in the water until the Water Ring is collected. Take the left path in the elevator room for another Life Jar. Head back and up a screen then follow the right path all the way around and up until you reach a split in the path, jumping on the small jellyfish to get another Life Jar as you go. The right path leads to the Engine, we'll get there soon, but for now, head left. Follow the path around until you reach the first fish type monster, you can defeat it now or drop down and go right to get the Water Ring to unlock this achievement and then defeat without water physics.
+Continue right through the pink door into Treton and save if you need to. In the next room take the top path and defeat the monster in the next room. Leave the room and continue to the right. Make your way up the next screen until you reach the following spot and take the secret path to get a Life Jar. Take the path back and continue going up. Enter the room on the left right above the healing pod and defeat the monster in there. Leave and follow the right path until you reach a large pit at the end. Jump down the pit and take the right path, following it up to the top and taking the elevator leading to Lochiru. This is the water area of the game, this area is essentially just a circle and you will have limited mobility in the water until the Water Ring is collected. Take the left path in the elevator room for another Life Jar. Head back and up a screen then follow the right path all the way around and up until you reach a split in the path, jumping on the small jellyfish to get another Life Jar as you go. The right path leads to the Engine, we'll get there soon, but for now, head left. Follow the path around until you reach the first fish-type monster, you can defeat it now or drop down and go right to get the Water Ring to unlock this achievement and then defeat without water physics.
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334987.png">
 
@@ -214,7 +214,7 @@ After beating the game, reload the ROM to see an additional cutscene and unlock 
 ***
 
 ## The Difficult Achievements
-These two are the harder achievements of the set and require knowing the map of the game and the enemy attacke patters fairly well to unlock.
+These two are the harder achievements of the set and require knowing the map of the game and the enemy attack patterns fairly well to unlock.
 
 <img align="left" src="https://media.retroachievements.org/Badge/334994.png">
 
@@ -222,9 +222,9 @@ These two are the harder achievements of the set and require knowing the map of 
 Rapid Repugnant Bounty [25 Points]
 Complete the game with 100% completion within 1 hour and 15 minutes.
 ```
-The difficulty in this achievement is more of just knowing where the items are and the quickest way to get them. If you followed this guide then you took a path through the game that allows for completing it within an hour. Not much else to say here other than play through the game now that you've beat it already and see where you land on the completion time.
+The difficulty in this achievement is more of just knowing where the items are and the quickest way to get them. If you followed this guide then you took a path through the game that allows for completing it within an hour. Not much else to say here other than play through the game now that you've beaten it already and see where you land on the completion time.
 
-Here is a video compleing the game in 55 minutes to help out. This uses the same path as the guide, with a couple minor differences.
+Here is a video completing the game in 55 minutes to help out. This uses the same path as the guide, with a couple of minor differences.
 https://www.youtube.com/watch?v=MXOUbCibsEU
 ***
 <img align="left" src="https://media.retroachievements.org/Badge/334995.png">
@@ -233,21 +233,21 @@ https://www.youtube.com/watch?v=MXOUbCibsEU
 No Room for Jars [25 Points]
 Complete the game without collecting any Life Jars.
 ```
-This one is going to be the hardest one in the set, though not particularily difficult in general. With no Life Jar upgrades you have 4 health throughout the game, so even the small enemies are serious threat. The biggest tip I can give is to go out of your way to save as often as you can. Other than that it's just a matter of learning the enemy attack patterns. The final boss will be the hardest part of the achievement, with only 4 health you are very limited to what hits you can take if any at all. Here are some tips for the three phases.
+This one is going to be the hardest in the set, though not particularly difficult in general. With no Life Jar upgrades, you have 4 health throughout the entire game, so even the small enemies are serious threats. The biggest tip I can give is to go out of your way to save as often as you can. Other than that it's just a matter of learning the enemy attack patterns and progressing through the game the same way as before. The final boss will be the hardest part of the achievement, with only 4 health you are very limited to what hits you can take, if any at all. Here are some tips for the three phases.
 
 **Phase 1**  
-Nothing here is any different from what I mentioned above. Alternate back and forth dodging the lightning strikes and hitting the boss when you can. Getting hit by the lightning will take all your healt away, and running into the boss will take 1 health away, though ideally you don't get hit on this phase to allow for more hits in the next two.
+Nothing here is any different from what I mentioned above. Alternate back and forth dodging the lightning strikes and hitting the boss when you can. Getting hit by the lightning will take all your health away, and running into the boss will take 1 health away, though ideally you don't get hit on this phase to allow for more hits in the next two.
 
 
 **Phase 2**  
-This phase is pretty annoying because of the hands and how randomly they reach up to grab you, taking away 2 health. From what I've seen, if you immediately head left the hands are more likely continue to appear throught the fight. However, if you head right immediately I've noticed that more often than not the hands don't show up at all during the fight. You can jump over the boss to avaiod tanking a hit by running immediately to the right, see gif video below. From there just stay close and deal damage when you can. If she goes into the ground you can stand still and face the direction you want her to popuout of she will pop out right next to you in that directory.
+This phase is pretty annoying because of the hands and how randomly they reach up to grab you, taking away 2 health. From what I've seen, if you immediately head left the hands are more likely to continue to appear throughout the fight. However, if you head right immediately I've noticed that more often than not the hands don't show up at all during the fight. You can jump over the boss to avoid tanking a hit by running immediately to the right, see the video below. From there just stay close and deal damage when you can. If she goes into the ground you can stand still and face the direction you want her to pop out of she will pop out right next to you in that directory.
 
 <p align="center">
   <img src="https://i.imgur.com/tgRXBRP.gif">
 </p> 
 
 **Phase 3**  
-The strategy for this phase is the same as I mentioned above as well. Learn the patters and learn how to dodge them, attack when there is an opening and don't try to rush anything here. Depending on how many hits you took in the previous two phases, you may be able to get hit as many as three times. Each one of the attacks does 1 damage execpt for the floor attack, that does 3, avoid that one at all costs.
+The strategy for this phase is the same as I mentioned above as well. Learn the patterns and learn how to dodge them, attack when there is an opening, and don't try to rush anything here. Depending on how many hits you took in the previous two phases, you may be able to get hit as many as three times. Each one of the attacks does 1 damage except for the floor attack, which does 3, avoid that one at all costs. It will probably take a few tries, but overall this achievement is not too bad to get.
 
 ***
 
