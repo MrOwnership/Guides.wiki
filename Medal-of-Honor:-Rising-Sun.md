@@ -47,45 +47,96 @@ This section will cover the single player achievements going mission by mission.
 Day of Infamy, the beginning of the US' entry into World War II, is a quick and easy mission. 
 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280529.png">
+
+<big><pre>
+[Day of Infamy (5)](https://retroachievements.org/achievement/252989)
+_Complete Day of Infamy on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280529.png">
+
+<big><pre>
+[Day of Infamy [Hard] (10)](https://retroachievements.org/achievement/252990)
+_Complete Day of Infamy on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280547.png">
+
+<big><pre>
+[American Defense Service (10)](https://retroachievements.org/achievement/253016)
+_Receive the American Defense Service medal in Day of Infamy._
+</pre></big>
+
+
 **Bonus Objectives**
+
 - Bonus Objective One: Assist Engineer
     - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
-    - ![image](https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c)
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c">
+
 - Bonus Objective Two: Save Crewman
     - After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewman screaming for help. Put out the flames in the doorway and as well as the flames inside the room to complete bonus objective 2.
-    - ![image](https://github.com/user-attachments/assets/9e2867eb-82e1-4678-b37a-399665541a08)
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/9e2867eb-82e1-4678-b37a-399665541a08">
 
 
 **Film Canisters**
+
 Film Canister 1 - Valor In History: Found in the post office. You need the machete to get it.
-![image](https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959) 
-![image](https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b)
 
-
+<img align="center" width="400" src="https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b">
 
 Film Canister 2 - Story Board: Found in the mess. If you come out of the kitchen, you'll find it on a table on your left.
-![image](https://github.com/user-attachments/assets/efb774a2-8bf7-4397-b32f-11fd57e77a04)
 
-
+<img align="center" width="400" src="https://github.com/user-attachments/assets/efb774a2-8bf7-4397-b32f-11fd57e77a04">
 
 **Cheat**: Unlimited Ammo
 Press action of Sailor who gets sprayed in the eyes.
-![image](https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab)
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab">
 
 
 **Multiplayer Skin**: Navy Engineer
 The first skin can be found in the barber shop, right across the bathroom.
-![image](https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8)
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8">
 
 
 
 The video below plays through the mission on hard mode completing all bonus objectives and collecting all collectables.
+
 [![MO1](https://i9.ytimg.com/vi/zC-0_JLly50/mqdefault.jpg?sqp=CNDLmLsG-oaymwEmCMACELQB8quKqQMa8AEB-AGuB4AC0AWKAgwIABABGHIgWig_MA8=&rs=AOn4CLA0CBYNtsMm9WgwoIU8K3erd3IGOQ)](https://www.youtube.com/watch?v=zC-0_JLly50)
 
 
 ---
 
 ### Mission 2: Pearl Harbor
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280530.png">
+
+<big><pre>
+[Pearl Harbor (5)](https://retroachievements.org/achievement/252991)
+_Complete Pearl Harbor on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280530.png">
+
+<big><pre>
+[Pearl Harbor [Hard] (10)](https://retroachievements.org/achievement/252992)
+_Complete Pearl Harbor on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280548.png">
+
+<big><pre>
+[Navy Distinguished Service (10)](https://retroachievements.org/achievement/253017)
+_Receive the Navy Distinguished Service medal in Pearl Harbor._
+</pre></big>
 
 **Bonus Objectives**
     Bonus Objective one: Shoot down 20 planes
@@ -100,6 +151,28 @@ The video below plays through the mission on hard mode completing all bonus obje
 ---
 
 ### Mission 3: Fall of the Philippines
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280531.png">
+
+<big><pre>
+[Fall of the Philippines (5)](https://retroachievements.org/achievement/252993)
+_Complete Fall of the Philippines on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280531.png">
+
+<big><pre>
+[Fall of the Philippines [Hard] (10)](https://retroachievements.org/achievement/252994)
+_Complete Fall of the Philippines on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280538.png">
+
+<big><pre>
+[Fall of the Philippines - Ammo Saver (10)](https://retroachievements.org/achievement/253007)
+_Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 **Bonus Objectives**
     Bonus Objective one: Find the gold Buddha
@@ -125,6 +198,28 @@ You'll find a skin on the second floor of the building with the locked iron gate
 ---
 
 ### Mission 4: Midnight Raid on Guadalcanal
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280532.png">
+
+<big><pre>
+[Midnight Raid on Guadalcanal (5)](https://retroachievements.org/achievement/252995)
+_Complete Midnight Raid on Guadalcanal on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280532.png">
+
+<big><pre>
+[Midnight Raid on Guadalcanal [Hard] (10)](https://retroachievements.org/achievement/252996)
+_Complete Midnight Raid on Guadalcanal on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280539.png">
+
+<big><pre>
+[Midnight Raid on Guadalcanal - Ammo Saver (10)](https://retroachievements.org/achievement/253008)
+_Complete Midnight Raid on Guadalcanal on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 **Bonus Objectives**
     Bonus Objective one: Destroy the generator
@@ -155,6 +250,35 @@ You can find a skin in that huge last building before the ammo depot.
 
 ### Mission 5: Pistol Pete Showdown
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280533.png">
+
+<big><pre>
+[Pistol Pete Showdown (5)](https://retroachievements.org/achievement/252997)
+_Complete Pistol Pete Showdown on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280533.png">
+
+<big><pre>
+[Pistol Pete Showdown [Hard] (10)](https://retroachievements.org/achievement/252998)
+_Complete Pistol Pete Showdown on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280540.png">
+
+<big><pre>
+[Pistol Pete Showdown - Ammo Saver (10)](https://retroachievements.org/achievement/253009)
+_Complete Pistol Pete Showdown on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280545.png">
+
+<big><pre>
+[It's Chopping Time (5)](https://retroachievements.org/achievement/253014)
+_Find the Machete in Pistol Pete Showdown._
+</pre></big>
+
 **Machete**
     Kind of the same thing as above, although go around the back of the hut, 
     and you will see a little crawl space. Crawl under, and you will see the 
@@ -179,6 +303,28 @@ You'll find the skin in the POW camp. It's in the biggest hut.
 ---
 
 ### Mission 6: Singapore Sling
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280534.png">
+
+<big><pre>
+[Singapore Sling (5)](https://retroachievements.org/achievement/252999)
+_Complete Singapore Sling on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280534.png">
+
+<big><pre>
+[Singapore Sling [Hard] (10)](https://retroachievements.org/achievement/253000)
+_Complete Singapore Sling on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280541.png">
+
+<big><pre>
+[Singapore Sling - Ammo Saver (10)](https://retroachievements.org/achievement/253010)
+_Complete Singapore Sling on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 **Bonus Objectives**
     Bonus objective one: Save 3 P.O.W
@@ -206,6 +352,35 @@ This one can be found in the room after the kitchen in the hotel.
 
 ### Mission 7: In Search of Yamashita's Gold
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280535.png">
+
+<big><pre>
+[In Search of Yamashita's Gold (5)](https://retroachievements.org/achievement/253001)
+_Complete In Search of Yamashita's Gold on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280535.png">
+
+<big><pre>
+[In Search of Yamashita's Gold [Hard] (10)](https://retroachievements.org/achievement/253002)
+_Complete In Search of Yamashita's Gold on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280542.png">
+
+<big><pre>
+[In Search of Yamashita's Gold - Ammo Saver (10)](https://retroachievements.org/achievement/253011)
+_Complete In Search of Yamashita's Gold on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280546.png">
+
+<big><pre>
+[Digging Up Some Cheats (5)](https://retroachievements.org/achievement/253015)
+_Find the Entrenching Tool in In Search of Yamashita's Gold._
+</pre></big>
+
 Entrenching tool is here as well
 
 **Bonus Objectives**
@@ -232,6 +407,28 @@ In the prison area. After it's one of the side rooms on your right. You'll need 
 
 ### Mission 8: A Bridge on the River Kwai
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280536.png">
+
+<big><pre>
+[A Bridge on the River Kwai (5)](https://retroachievements.org/achievement/253003)
+_Complete A Bridge on the River Kwai on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280536.png">
+
+<big><pre>
+[A Bridge on the River Kwai [Hard] (10)](https://retroachievements.org/achievement/253004)
+_Complete A Bridge on the River Kwai on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280543.png">
+
+<big><pre>
+[A Bridge on the River Kwai - Ammo Saver (10)](https://retroachievements.org/achievement/253012)
+_Complete A Bridge on the River Kwai on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
+
 **Bonus Objectives**
     Bonus Objective one: Eliminate 10 guards at the blockade
     Bonus objective two: Destroy the dock
@@ -255,6 +452,28 @@ Once you have met up with the Chindits, you'll find it in the first cave.
 
 ### Mission 9: Supercarrier Sabotage
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280537.png">
+
+<big><pre>
+[Supercarrier Sabotage (5)](https://retroachievements.org/achievement/253005)
+_Complete Supercarrier Sabotage on normal or greater difficulty._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280537.png">
+
+<big><pre>
+[Supercarrier Sabotage [Hard] (10)](https://retroachievements.org/achievement/253006)
+_Complete Supercarrier Sabotage on hard difficulty._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280544.png">
+
+<big><pre>
+[Supercarrier Sabotage - Ammo Saver (10)](https://retroachievements.org/achievement/253013)
+_Complete Supercarrier Sabotage on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
+
 **Bonus Objectives**
     Bonus Objective 2 - 3 Imperial Orders
 
@@ -273,3 +492,513 @@ This last skin can be found be in the strategy room. (After being held captive)
 ---
 
 ## Multiplayer
+
+
+---
+
+
+---
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280549.png">
+
+<big><pre>
+[Philippine Defense (10)](https://retroachievements.org/achievement/253018)
+_Receive the Philippine Defense medal in Fall of the Philippines._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280550.png">
+
+<big><pre>
+[Guadalcanal Patch (10)](https://retroachievements.org/achievement/253019)
+_Receive the Guadalcanal Patch medal in Midnight Raid on Guadalcanal._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280551.png">
+
+<big><pre>
+[American Campaign (10)](https://retroachievements.org/achievement/253020)
+_Receive the American Campaign medal in Pistol Pete Showdown._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280552.png">
+
+<big><pre>
+[Marine Corps Expeditionary (10)](https://retroachievements.org/achievement/253021)
+_Receive the Marine Corps Expeditionary medal in Singapore Sling._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280553.png">
+
+<big><pre>
+[Asiatic Pacific Campaign (10)](https://retroachievements.org/achievement/253022)
+_Receive the Asiatic Pacific Campaign medal in In Search of Yamashita's Gold._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280554.png">
+
+<big><pre>
+[Bronze Star (10)](https://retroachievements.org/achievement/253023)
+_Receive the Bronze Star medal in A Bridge on the River Kwai._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280555.png">
+
+<big><pre>
+[Silver Star (10)](https://retroachievements.org/achievement/253024)
+_Receive the Silver Star medal in Supercarrier Sabotage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280556.png">
+
+<big><pre>
+[Navy Cross (25)](https://retroachievements.org/achievement/253025)
+_Receive the Navy Cross medal for receiving all other medals._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280557.png">
+
+<big><pre>
+[Reward For A Good Deed (3)](https://retroachievements.org/achievement/253026)
+_Find the Film Canister to unlock the Valor In History for Day of Infamy._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280558.png">
+
+<big><pre>
+[Rubble Yields Reward (3)](https://retroachievements.org/achievement/253027)
+_Find the Film Canister to unlock the Valor In History for Fall of the Philippines._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280559.png">
+
+<big><pre>
+[Great View From Up Here (3)](https://retroachievements.org/achievement/253028)
+_Find the Film Canister to unlock the Valor In History for Midnight Raid on Guadalcanal._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280560.png">
+
+<big><pre>
+[Mortar Breaks Everything (3)](https://retroachievements.org/achievement/253029)
+_Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280561.png">
+
+<big><pre>
+[A Hidden Path Leads to Riches (3)](https://retroachievements.org/achievement/253030)
+_Find the Film Canister to unlock the Valor In History for Singapore Sling._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280562.png">
+
+<big><pre>
+[No Sake For You (3)](https://retroachievements.org/achievement/253031)
+_Find the Film Canister to unlock the Valor In History for In Search of Yamashita's Gold._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280563.png">
+
+<big><pre>
+[Just A Quick Swing Away (3)](https://retroachievements.org/achievement/253032)
+_Find the Film Canister to unlock the Valor In History for A Bridge on the River Kwai._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280564.png">
+
+<big><pre>
+[Important Planning Material (3)](https://retroachievements.org/achievement/253033)
+_Find the Film Canister to unlock the Valor In History for Supercarrier Sabotage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280565.png">
+
+<big><pre>
+[Mail Time (3)](https://retroachievements.org/achievement/253034)
+_Find the Film Canister to unlock the Storyboard for Day of Infamy._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280566.png">
+
+<big><pre>
+[A Walk Around the Church (3)](https://retroachievements.org/achievement/253035)
+_Find the Film Canister to unlock the Storyboard for Fall of the Philippines._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280567.png">
+
+<big><pre>
+[Second Story Hideout (3)](https://retroachievements.org/achievement/253036)
+_Find the Film Canister to unlock the Storyboard for Midnight Raid on Guadalcanal._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280568.png">
+
+<big><pre>
+[Secret Within the Caves (3)](https://retroachievements.org/achievement/253037)
+_Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280569.png">
+
+<big><pre>
+[Darkness Reveals A Prize (3)](https://retroachievements.org/achievement/253038)
+_Find the Film Canister to unlock the Storyboard for Singapore Sling._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280570.png">
+
+<big><pre>
+[Forgot To Box It Up (3)](https://retroachievements.org/achievement/253039)
+_Find the Film Canister to unlock the Storyboard for In Search of Yamashita's Gold._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280571.png">
+
+<big><pre>
+[One Last Pickup Before the Final Jump (3)](https://retroachievements.org/achievement/253040)
+_Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280572.png">
+
+<big><pre>
+[Stick It Back in the Lockers (3)](https://retroachievements.org/achievement/253041)
+_Find the Film Canister to unlock the Storyboard for Supercarrier Sabotage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280573.png">
+
+<big><pre>
+[Navy Engineer (5)](https://retroachievements.org/achievement/253042)
+_Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280574.png">
+
+<big><pre>
+["Gunnie" Lauton (5)](https://retroachievements.org/achievement/253043)
+_Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280575.png">
+
+<big><pre>
+[Guad Native (5)](https://retroachievements.org/achievement/253044)
+_Use the Skeleton Key to unlock the Guad Native multiplayer skin in Midnight Raid on Guadalcanal._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280576.png">
+
+<big><pre>
+[Lt. Harrison (5)](https://retroachievements.org/achievement/253045)
+_Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280577.png">
+
+<big><pre>
+[Colonel Kandler (5)](https://retroachievements.org/achievement/253046)
+_Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280578.png">
+
+<big><pre>
+[Flying Tiger Pilot (5)](https://retroachievements.org/achievement/253047)
+_Use the Skeleton Key to unlock the Flying Tiger Pilot multiplayer skin in In Search of Yamashita's Gold._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280579.png">
+
+<big><pre>
+[Chindit (5)](https://retroachievements.org/achievement/253048)
+_Use the Skeleton Key to unlock the Chindit multiplayer skin in A Bridge on the River Kwai._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280580.png">
+
+<big><pre>
+[Commander Shima (5)](https://retroachievements.org/achievement/253049)
+_Use the Skeleton Key to unlock the Commander Shima multiplayer skin in Supercarrier Sabotage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280581.png">
+
+<big><pre>
+[Unlimited Ammo (5)](https://retroachievements.org/achievement/253050)
+_Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280582.png">
+
+<big><pre>
+[Silver Bullets (5)](https://retroachievements.org/achievement/253051)
+_Use the Entrenching Tool to unlock the Silver Bullets cheat code in Fall of the Philippines._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280583.png">
+
+<big><pre>
+[Bullet Shield (5)](https://retroachievements.org/achievement/253052)
+_Use the Entrenching Tool to unlock the Bullet Shield cheat code in Midnight Raid on Guadalcanal._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280584.png">
+
+<big><pre>
+[Men With Hats (5)](https://retroachievements.org/achievement/253053)
+_Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete Showdown._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280585.png">
+
+<big><pre>
+[Achilles Head (5)](https://retroachievements.org/achievement/253054)
+_Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sling._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280586.png">
+
+<big><pre>
+[Invisible Soldiers (5)](https://retroachievements.org/achievement/253055)
+_Use the Entrenching Tool to unlock the Invisible Soldiers cheat code in In Search of Yamashita's Gold._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280587.png">
+
+<big><pre>
+[Perfectionist Mode (5)](https://retroachievements.org/achievement/253056)
+_Use the Entrenching Tool to unlock the Perfectionist Mode cheat code in A Bridge on the River Kwai._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280588.png">
+
+<big><pre>
+[Immortality (5)](https://retroachievements.org/achievement/253057)
+_Use the Entrenching Tool to unlock the Immortality cheat code in Supercarrier Sabotage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280589.png">
+
+<big><pre>
+[Battleship Raiders [Team Deathmatch] (5)](https://retroachievements.org/achievement/253058)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Battleship Raiders. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280589.png">
+
+<big><pre>
+[Battleship Raiders [Free For All] (5)](https://retroachievements.org/achievement/253059)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Battleship Raiders. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280590.png">
+
+<big><pre>
+[Shima Field [Team Deathmatch] (5)](https://retroachievements.org/achievement/253060)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Shima Field. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280590.png">
+
+<big><pre>
+[Shima Field [Free For All] (5)](https://retroachievements.org/achievement/253061)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Shima Field. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280591.png">
+
+<big><pre>
+[Marauders at Midnight [Team Deathmatch] (5)](https://retroachievements.org/achievement/253062)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Marauders at Midnight. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280591.png">
+
+<big><pre>
+[Marauders at Midnight [Free For All] (5)](https://retroachievements.org/achievement/253063)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Marauders at Midnight. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280592.png">
+
+<big><pre>
+[Solomon Showdown [Team Deathmatch] (5)](https://retroachievements.org/achievement/253064)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Solomon Showdown. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280592.png">
+
+<big><pre>
+[Solomon Showdown [Free For All] (5)](https://retroachievements.org/achievement/253065)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Solomon Showdown. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280593.png">
+
+<big><pre>
+[Death in the Orient [Team Deathmatch] (5)](https://retroachievements.org/achievement/253066)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Death in the Orient. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280593.png">
+
+<big><pre>
+[Death in the Orient [Free For All] (5)](https://retroachievements.org/achievement/253067)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Death in the Orient. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280594.png">
+
+<big><pre>
+[Calumpit Chaos [Team Deathmatch] (5)](https://retroachievements.org/achievement/253068)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Calumpit Chaos. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280594.png">
+
+<big><pre>
+[Calumpit Chaos [Free For All] (5)](https://retroachievements.org/achievement/253069)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Calumpit Chaos. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280595.png">
+
+<big><pre>
+[Idol Assault [Team Deathmatch] (5)](https://retroachievements.org/achievement/253070)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Idol Assault. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280595.png">
+
+<big><pre>
+[Idol Assault [Free For All] (5)](https://retroachievements.org/achievement/253071)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Idol Assault. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280596.png">
+
+<big><pre>
+[Boxcar Brawl [Team Deathmatch] (5)](https://retroachievements.org/achievement/253072)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Boxcar Brawl. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280596.png">
+
+<big><pre>
+[Boxcar Brawl [Free For All] (5)](https://retroachievements.org/achievement/253073)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Boxcar Brawl. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280597.png">
+
+<big><pre>
+[Hanger Havoc [Team Deathmatch] (5)](https://retroachievements.org/achievement/253074)
+_With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Hanger Havoc. [Unlimited Kill Limit & Friendly Fire on]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280597.png">
+
+<big><pre>
+[Hanger Havoc [Free For All] (5)](https://retroachievements.org/achievement/253075)
+_Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Hanger Havoc. [Unlimited Kill Limit]_
+</pre></big>
+
+    
+
