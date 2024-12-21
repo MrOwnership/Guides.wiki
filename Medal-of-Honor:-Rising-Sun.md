@@ -85,6 +85,19 @@ _Receive the American Defense Service medal in Day of Infamy._
 
 **Film Canisters**
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280557.png">
+
+<big><pre>
+[Reward For A Good Deed (3)](https://retroachievements.org/achievement/253026)
+_Find the Film Canister to unlock the Valor In History for Day of Infamy._
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280565.png">
+
+<big><pre>
+[Mail Time (3)](https://retroachievements.org/achievement/253034)
+_Find the Film Canister to unlock the Storyboard for Day of Infamy._
+</pre></big>
+
 Film Canister 1 - Valor In History: Found in the post office. You need the machete to get it.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959">
@@ -95,12 +108,24 @@ Film Canister 2 - Story Board: Found in the mess. If you come out of the kitchen
 <img align="center" width="400" src="https://github.com/user-attachments/assets/efb774a2-8bf7-4397-b32f-11fd57e77a04">
 
 **Cheat**: Unlimited Ammo
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280581.png">
+
+<big><pre>
+[Unlimited Ammo (5)](https://retroachievements.org/achievement/253050)
+_Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._
+</pre></big>
 Press action of Sailor who gets sprayed in the eyes.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab">
 
 
 **Multiplayer Skin**: Navy Engineer
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280573.png">
+
+<big><pre>
+[Navy Engineer (5)](https://retroachievements.org/achievement/253042)
+_Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._
+</pre></big>
 The first skin can be found in the barber shop, right across the bathroom.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8">
@@ -173,12 +198,30 @@ _Complete Fall of the Philippines on hard difficulty._
 [Fall of the Philippines - Ammo Saver (10)](https://retroachievements.org/achievement/253007)
 _Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280549.png">
+
+<big><pre>
+[Philippine Defense (10)](https://retroachievements.org/achievement/253018)
+_Receive the Philippine Defense medal in Fall of the Philippines._
+</pre></big>
 
 **Bonus Objectives**
     Bonus Objective one: Find the gold Buddha
     Bonus Objective two: Find Commander Shima's photograph
 
 **Film Canister Locations**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280558.png">
+
+<big><pre>
+[Rubble Yields Reward (3)](https://retroachievements.org/achievement/253027)
+_Find the Film Canister to unlock the Valor In History for Fall of the Philippines._
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280566.png">
+
+<big><pre>
+[A Walk Around the Church (3)](https://retroachievements.org/achievement/253035)
+_Find the Film Canister to unlock the Storyboard for Fall of the Philippines._
+</pre></big>
            Film canister 1: This is actually the first film can as the mission 
                             progresses. you can find it on a second floor of
                             the building just past the first roadblock (when 
@@ -189,10 +232,22 @@ _Complete Fall of the Philippines on normal or greater difficulty without taking
            Film canister 2: On the corner back of the church close to the 
                             explosives truck.
 
-**Cheat Location**
+**Cheat Location**: Silver Bullets
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280582.png">
+
+<big><pre>
+[Silver Bullets (5)](https://retroachievements.org/achievement/253051)
+_Use the Entrenching Tool to unlock the Silver Bullets cheat code in Fall of the Philippines._
+</pre></big>
 Next to the Sewer Entrance on the Baseball Field to the far left of the Machine Gun nest above the bleachers.
 
-**Multiplayer Skin Location**: "GUNNIE" LAUTON
+**Multiplayer Skin Location**: "Gunnie" Lauton
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280574.png">
+
+<big><pre>
+["Gunnie" Lauton (5)](https://retroachievements.org/achievement/253043)
+_Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._
+</pre></big>
 You'll find a skin on the second floor of the building with the locked iron gate to the town center and the machine gun on the roof
 
 ---
@@ -221,11 +276,30 @@ _Complete Midnight Raid on Guadalcanal on hard difficulty._
 _Complete Midnight Raid on Guadalcanal on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280550.png">
+
+<big><pre>
+[Guadalcanal Patch (10)](https://retroachievements.org/achievement/253019)
+_Receive the Guadalcanal Patch medal in Midnight Raid on Guadalcanal._
+</pre></big>
+
 **Bonus Objectives**
     Bonus Objective one: Destroy the generator
     Bonus Objective two: Collect 5 intelligence documents
 
 **Film Canister Locations**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280559.png">
+
+<big><pre>
+[Great View From Up Here (3)](https://retroachievements.org/achievement/253028)
+_Find the Film Canister to unlock the Valor In History for Midnight Raid on Guadalcanal._
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280567.png">
+
+<big><pre>
+[Second Story Hideout (3)](https://retroachievements.org/achievement/253036)
+_Find the Film Canister to unlock the Storyboard for Midnight Raid on Guadalcanal._
+</pre></big>
            Film canister 1: In the outpost, you will find a crane. The film
                             canister is right on top of it. Make your way
                             to the back of the crane via the left side. Then,
@@ -240,10 +314,22 @@ _Complete Midnight Raid on Guadalcanal on normal or greater difficulty without t
                             now see a small path between some boxes and
                             barrels. Jump to it to find the film canister.
 
-**Cheat Location**
+**Cheat Location**: Bullet Shield
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280583.png">
+
+<big><pre>
+[Bullet Shield (5)](https://retroachievements.org/achievement/253052)
+_Use the Entrenching Tool to unlock the Bullet Shield cheat code in Midnight Raid on Guadalcanal._
+</pre></big>
 In a dirt patch on the side of a building/hut, Once the dirt is removed you can follow the newly opened route as a shortcut through a cave.
 
-**Multiplayer Skin Location**: GUAD NATIVE
+**Multiplayer Skin Location**: Guad Native
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280575.png">
+
+<big><pre>
+[Guad Native (5)](https://retroachievements.org/achievement/253044)
+_Use the Skeleton Key to unlock the Guad Native multiplayer skin in Midnight Raid on Guadalcanal._
+</pre></big>
 You can find a skin in that huge last building before the ammo depot.
 
 ---
@@ -279,6 +365,13 @@ _Complete Pistol Pete Showdown on normal or greater difficulty without taking an
 _Find the Machete in Pistol Pete Showdown._
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280551.png">
+
+<big><pre>
+[American Campaign (10)](https://retroachievements.org/achievement/253020)
+_Receive the American Campaign medal in Pistol Pete Showdown._
+</pre></big>
+
 **Machete**
     Kind of the same thing as above, although go around the back of the hut, 
     and you will see a little crawl space. Crawl under, and you will see the 
@@ -289,15 +382,39 @@ _Find the Machete in Pistol Pete Showdown._
     Bonus objective two: Save Harrison
 
 **Film Canister Locations**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280560.png">
+
+<big><pre>
+[Mortar Breaks Everything (3)](https://retroachievements.org/achievement/253029)
+_Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280568.png">
+
+<big><pre>
+[Secret Within the Caves (3)](https://retroachievements.org/achievement/253037)
+_Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._
+</pre></big>
            Film canister 1: In the area with the howitzer, use it to blow up
                             the big rock in front of you. If will explode, and
                             leave you only the film canister to pick up.
            Film canister 2: Find this one next to the second Pistol Pete gun.
 
-**Cheat Location**
+**Cheat Location**: Men With Hats
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280584.png">
+
+<big><pre>
+[Men With Hats (5)](https://retroachievements.org/achievement/253053)
+_Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete Showdown._
+</pre></big>
 The entrenching tool is used very near the save point after the river with the 2 Machine gun nest. There's a pile of dirt in that small passage leading to the save point.
 
-**Multiplayer Skin Location**: Lt HARRISON
+**Multiplayer Skin Location**: Lt. Harrison
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280576.png">
+
+<big><pre>
+[Lt. Harrison (5)](https://retroachievements.org/achievement/253045)
+_Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._
+</pre></big>
 You'll find the skin in the POW camp. It's in the biggest hut.
 
 ---
@@ -326,11 +443,31 @@ _Complete Singapore Sling on hard difficulty._
 _Complete Singapore Sling on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280552.png">
+
+<big><pre>
+[Marine Corps Expeditionary (10)](https://retroachievements.org/achievement/253021)
+_Receive the Marine Corps Expeditionary medal in Singapore Sling._
+</pre></big>
+
 **Bonus Objectives**
     Bonus objective one: Save 3 P.O.W
     Bonus Objective 2 - 3 pieces of Evidence
 
 **Film Canister Locations**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280561.png">
+
+<big><pre>
+[A Hidden Path Leads to Riches (3)](https://retroachievements.org/achievement/253030)
+_Find the Film Canister to unlock the Valor In History for Singapore Sling._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280569.png">
+
+<big><pre>
+[Darkness Reveals A Prize (3)](https://retroachievements.org/achievement/253038)
+_Find the Film Canister to unlock the Storyboard for Singapore Sling._
+</pre></big>
            Film canister 1: Once you are on your own in the city, you should
                             find a small house on a 4 street intersection. 
                             It's the last intersection before you meet Bromley.
@@ -342,10 +479,22 @@ _Complete Singapore Sling on normal or greater difficulty without taking any sho
                             downstairs, into a cellar or something. The film
                             canister is on the table right under the stairs.
 
-**Cheat Location**
+**Cheat Location**: Achilles Head
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280585.png">
+
+<big><pre>
+[Achilles Head (5)](https://retroachievements.org/achievement/253054)
+_Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sling._
+</pre></big>
 After your buggy crashes and your in the city, Let Tanaka talk to the soldiers and continue straight until to the hotel gates where a jap jumps out the door of a noodle restaurant on the left, Go through the restaurant, to the street on the other side, follow the path to a door where a staircase is and an Air vent at the foot of the stair case is, Use the entrenching tool on the Air vent. Alternate: Depends which way you do this but there's a small bridge on the top floor between the building where the first prisoner is being held and another building. In that other building is a flight of stairs leading down to a street with a big pile of crates. At the bottom of the stairs is a broken 'air' vent - that's what you're looking for.
 
-**Multiplayer Skin Location**: COLONEL KANDLER
+**Multiplayer Skin Location**: Colonel Kandler
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280577.png">
+
+<big><pre>
+[Colonel Kandler (5)](https://retroachievements.org/achievement/253046)
+_Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._
+</pre></big>
 This one can be found in the room after the kitchen in the hotel.
 
 ---
@@ -381,12 +530,32 @@ _Complete In Search of Yamashita's Gold on normal or greater difficulty without 
 _Find the Entrenching Tool in In Search of Yamashita's Gold._
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280553.png">
+
+<big><pre>
+[Asiatic Pacific Campaign (10)](https://retroachievements.org/achievement/253022)
+_Receive the Asiatic Pacific Campaign medal in In Search of Yamashita's Gold._
+</pre></big>
+
 Entrenching tool is here as well
 
 **Bonus Objectives**
     Bonus objective one: Destroy the sake barrels
 
 **Film Canister Locations**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280562.png">
+
+<big><pre>
+[No Sake For You (3)](https://retroachievements.org/achievement/253031)
+_Find the Film Canister to unlock the Valor In History for In Search of Yamashita's Gold._
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280570.png">
+
+<big><pre>
+[Forgot To Box It Up (3)](https://retroachievements.org/achievement/253039)
+_Find the Film Canister to unlock the Storyboard for In Search of Yamashita's Gold._
+</pre></big>
+
            Film canister 1: It's near a machine gun at the back of a whole
                             area full of machine guns. This is the area where
                             one of the machine guns is in a ruin on a small
@@ -397,10 +566,22 @@ Entrenching tool is here as well
                             find a room on your left with SAKE barrel 3 in it.
                             The film canister is here to.
 
-**Cheat Location**
+**Cheat Location**: Invisible Soldiers
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280586.png">
+
+<big><pre>
+[Invisible Soldiers (5)](https://retroachievements.org/achievement/253055)
+_Use the Entrenching Tool to unlock the Invisible Soldiers cheat code in In Search of Yamashita's Gold._
+</pre></big>
 When you find the crashed aircraft on the right of it is a very small cul-de-sac of jungle with an obvious pile of dirt just asking for it
 
-**Multiplayer Skin Location**: FLYING TIGER PILOT
+**Multiplayer Skin Location**: Flying Tiger Pilot
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280578.png">
+
+<big><pre>
+[Flying Tiger Pilot (5)](https://retroachievements.org/achievement/253047)
+_Use the Skeleton Key to unlock the Flying Tiger Pilot multiplayer skin in In Search of Yamashita's Gold._
+</pre></big>
 In the prison area. After it's one of the side rooms on your right. You'll need the skeleton key to access this room.
 
 ---
@@ -429,11 +610,32 @@ _Complete A Bridge on the River Kwai on hard difficulty._
 _Complete A Bridge on the River Kwai on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280554.png">
+
+<big><pre>
+[Bronze Star (10)](https://retroachievements.org/achievement/253023)
+_Receive the Bronze Star medal in A Bridge on the River Kwai._
+</pre></big>
+
+
 **Bonus Objectives**
     Bonus Objective one: Eliminate 10 guards at the blockade
     Bonus objective two: Destroy the dock
 
 **Film Canister Locations**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280571.png">
+
+<big><pre>
+[One Last Pickup Before the Final Jump (3)](https://retroachievements.org/achievement/253040)
+_Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai._
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280563.png">
+
+<big><pre>
+[Just A Quick Swing Away (3)](https://retroachievements.org/achievement/253032)
+_Find the Film Canister to unlock the Valor In History for A Bridge on the River Kwai._
+</pre></big>
+
            Film canister 1: After the mission start, instead of moving ahead,  
                             turn around. Use the machete to open a secret 
                             passage. Kill some enemies and use action 
@@ -442,10 +644,22 @@ _Complete A Bridge on the River Kwai on normal or greater difficulty without tak
            Film canister 2: On top of the train. You need to go back up on top
                             of the train before the 3rd tanker.
 
-**Cheat Location**
+**Cheat Location**: Perfectionist Mode
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280587.png">
+
+<big><pre>
+[Perfectionist Mode (5)](https://retroachievements.org/achievement/253056)
+_Use the Entrenching Tool to unlock the Perfectionist Mode cheat code in A Bridge on the River Kwai._
+</pre></big>
 After you meet the Chindits and pass the area where the Japanese soldiers jump over the rocks, you come up to a roadblock with two guard towers. Kill 10 enemies in that roadblock. That completes Bonus Objective 1 and opens the area to the right. The mound of dirt is in that area to the right of the road block.
 
-**Multiplayer Skin Location**: CHINDIT
+**Multiplayer Skin Location**: Chindit
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280579.png">
+
+<big><pre>
+[Chindit (5)](https://retroachievements.org/achievement/253048)
+_Use the Skeleton Key to unlock the Chindit multiplayer skin in A Bridge on the River Kwai._
+</pre></big>
 Once you have met up with the Chindits, you'll find it in the first cave.
 
 ---
@@ -473,118 +687,6 @@ _Complete Supercarrier Sabotage on hard difficulty._
 [Supercarrier Sabotage - Ammo Saver (10)](https://retroachievements.org/achievement/253013)
 _Complete Supercarrier Sabotage on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
-
-**Bonus Objectives**
-    Bonus Objective 2 - 3 Imperial Orders
-
-**Film Canister Locations**
-           Film canister 1: On the same room where the immortality bonus 
-                            is located.
-           Film canister 2: Beside the table close to the third Imperial 
-                            Order. (After being held captive)
-
-**Cheat Location**
-After opening the 3rd red vent and going through the kitchen, you will come upon a room full of Jap Pilots, Look at the lockers in that room, the darker one can have the entrenching tool used on it to unlock the cheat.
-
-**Multiplayer Skin Location**: COMMANDER SHIMA
-This last skin can be found be in the strategy room. (After being held captive)
-
----
-
-## Multiplayer
-
-
----
-
-
----
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280549.png">
-
-<big><pre>
-[Philippine Defense (10)](https://retroachievements.org/achievement/253018)
-_Receive the Philippine Defense medal in Fall of the Philippines._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280550.png">
-
-<big><pre>
-[Guadalcanal Patch (10)](https://retroachievements.org/achievement/253019)
-_Receive the Guadalcanal Patch medal in Midnight Raid on Guadalcanal._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280551.png">
-
-<big><pre>
-[American Campaign (10)](https://retroachievements.org/achievement/253020)
-_Receive the American Campaign medal in Pistol Pete Showdown._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280552.png">
-
-<big><pre>
-[Marine Corps Expeditionary (10)](https://retroachievements.org/achievement/253021)
-_Receive the Marine Corps Expeditionary medal in Singapore Sling._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280553.png">
-
-<big><pre>
-[Asiatic Pacific Campaign (10)](https://retroachievements.org/achievement/253022)
-_Receive the Asiatic Pacific Campaign medal in In Search of Yamashita's Gold._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280554.png">
-
-<big><pre>
-[Bronze Star (10)](https://retroachievements.org/achievement/253023)
-_Receive the Bronze Star medal in A Bridge on the River Kwai._
-</pre></big>
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280555.png">
 
 <big><pre>
@@ -592,71 +694,11 @@ _Receive the Bronze Star medal in A Bridge on the River Kwai._
 _Receive the Silver Star medal in Supercarrier Sabotage._
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280556.png">
 
-<big><pre>
-[Navy Cross (25)](https://retroachievements.org/achievement/253025)
-_Receive the Navy Cross medal for receiving all other medals._
-</pre></big>
+**Bonus Objectives**
+    Bonus Objective 2 - 3 Imperial Orders
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280557.png">
-
-<big><pre>
-[Reward For A Good Deed (3)](https://retroachievements.org/achievement/253026)
-_Find the Film Canister to unlock the Valor In History for Day of Infamy._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280558.png">
-
-<big><pre>
-[Rubble Yields Reward (3)](https://retroachievements.org/achievement/253027)
-_Find the Film Canister to unlock the Valor In History for Fall of the Philippines._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280559.png">
-
-<big><pre>
-[Great View From Up Here (3)](https://retroachievements.org/achievement/253028)
-_Find the Film Canister to unlock the Valor In History for Midnight Raid on Guadalcanal._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280560.png">
-
-<big><pre>
-[Mortar Breaks Everything (3)](https://retroachievements.org/achievement/253029)
-_Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280561.png">
-
-<big><pre>
-[A Hidden Path Leads to Riches (3)](https://retroachievements.org/achievement/253030)
-_Find the Film Canister to unlock the Valor In History for Singapore Sling._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280562.png">
-
-<big><pre>
-[No Sake For You (3)](https://retroachievements.org/achievement/253031)
-_Find the Film Canister to unlock the Valor In History for In Search of Yamashita's Gold._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280563.png">
-
-<big><pre>
-[Just A Quick Swing Away (3)](https://retroachievements.org/achievement/253032)
-_Find the Film Canister to unlock the Valor In History for A Bridge on the River Kwai._
-</pre></big>
-
-    
+**Film Canister Locations**
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280564.png">
 
 <big><pre>
@@ -664,63 +706,6 @@ _Find the Film Canister to unlock the Valor In History for A Bridge on the River
 _Find the Film Canister to unlock the Valor In History for Supercarrier Sabotage._
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280565.png">
-
-<big><pre>
-[Mail Time (3)](https://retroachievements.org/achievement/253034)
-_Find the Film Canister to unlock the Storyboard for Day of Infamy._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280566.png">
-
-<big><pre>
-[A Walk Around the Church (3)](https://retroachievements.org/achievement/253035)
-_Find the Film Canister to unlock the Storyboard for Fall of the Philippines._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280567.png">
-
-<big><pre>
-[Second Story Hideout (3)](https://retroachievements.org/achievement/253036)
-_Find the Film Canister to unlock the Storyboard for Midnight Raid on Guadalcanal._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280568.png">
-
-<big><pre>
-[Secret Within the Caves (3)](https://retroachievements.org/achievement/253037)
-_Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280569.png">
-
-<big><pre>
-[Darkness Reveals A Prize (3)](https://retroachievements.org/achievement/253038)
-_Find the Film Canister to unlock the Storyboard for Singapore Sling._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280570.png">
-
-<big><pre>
-[Forgot To Box It Up (3)](https://retroachievements.org/achievement/253039)
-_Find the Film Canister to unlock the Storyboard for In Search of Yamashita's Gold._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280571.png">
-
-<big><pre>
-[One Last Pickup Before the Final Jump (3)](https://retroachievements.org/achievement/253040)
-_Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai._
-</pre></big>
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280572.png">
 
 <big><pre>
@@ -728,135 +713,41 @@ _Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai.
 _Find the Film Canister to unlock the Storyboard for Supercarrier Sabotage._
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280573.png">
+           Film canister 1: On the same room where the immortality bonus 
+                            is located.
+           Film canister 2: Beside the table close to the third Imperial 
+                            Order. (After being held captive)
 
-<big><pre>
-[Navy Engineer (5)](https://retroachievements.org/achievement/253042)
-_Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280574.png">
-
-<big><pre>
-["Gunnie" Lauton (5)](https://retroachievements.org/achievement/253043)
-_Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280575.png">
-
-<big><pre>
-[Guad Native (5)](https://retroachievements.org/achievement/253044)
-_Use the Skeleton Key to unlock the Guad Native multiplayer skin in Midnight Raid on Guadalcanal._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280576.png">
-
-<big><pre>
-[Lt. Harrison (5)](https://retroachievements.org/achievement/253045)
-_Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280577.png">
-
-<big><pre>
-[Colonel Kandler (5)](https://retroachievements.org/achievement/253046)
-_Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280578.png">
-
-<big><pre>
-[Flying Tiger Pilot (5)](https://retroachievements.org/achievement/253047)
-_Use the Skeleton Key to unlock the Flying Tiger Pilot multiplayer skin in In Search of Yamashita's Gold._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280579.png">
-
-<big><pre>
-[Chindit (5)](https://retroachievements.org/achievement/253048)
-_Use the Skeleton Key to unlock the Chindit multiplayer skin in A Bridge on the River Kwai._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280580.png">
-
-<big><pre>
-[Commander Shima (5)](https://retroachievements.org/achievement/253049)
-_Use the Skeleton Key to unlock the Commander Shima multiplayer skin in Supercarrier Sabotage._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280581.png">
-
-<big><pre>
-[Unlimited Ammo (5)](https://retroachievements.org/achievement/253050)
-_Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280582.png">
-
-<big><pre>
-[Silver Bullets (5)](https://retroachievements.org/achievement/253051)
-_Use the Entrenching Tool to unlock the Silver Bullets cheat code in Fall of the Philippines._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280583.png">
-
-<big><pre>
-[Bullet Shield (5)](https://retroachievements.org/achievement/253052)
-_Use the Entrenching Tool to unlock the Bullet Shield cheat code in Midnight Raid on Guadalcanal._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280584.png">
-
-<big><pre>
-[Men With Hats (5)](https://retroachievements.org/achievement/253053)
-_Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete Showdown._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280585.png">
-
-<big><pre>
-[Achilles Head (5)](https://retroachievements.org/achievement/253054)
-_Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sling._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280586.png">
-
-<big><pre>
-[Invisible Soldiers (5)](https://retroachievements.org/achievement/253055)
-_Use the Entrenching Tool to unlock the Invisible Soldiers cheat code in In Search of Yamashita's Gold._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280587.png">
-
-<big><pre>
-[Perfectionist Mode (5)](https://retroachievements.org/achievement/253056)
-_Use the Entrenching Tool to unlock the Perfectionist Mode cheat code in A Bridge on the River Kwai._
-</pre></big>
-
-    
+**Cheat Location**: Immortality
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280588.png">
 
 <big><pre>
 [Immortality (5)](https://retroachievements.org/achievement/253057)
 _Use the Entrenching Tool to unlock the Immortality cheat code in Supercarrier Sabotage._
 </pre></big>
+After opening the 3rd red vent and going through the kitchen, you will come upon a room full of Jap Pilots, Look at the lockers in that room, the darker one can have the entrenching tool used on it to unlock the cheat.
 
-    
+**Multiplayer Skin Location**: Commander Shima
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280580.png">
+
+<big><pre>
+[Commander Shima (5)](https://retroachievements.org/achievement/253049)
+_Use the Skeleton Key to unlock the Commander Shima multiplayer skin in Supercarrier Sabotage._
+</pre></big>
+This last skin can be found be in the strategy room. (After being held captive)
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280556.png">
+
+<big><pre>
+[Navy Cross (25)](https://retroachievements.org/achievement/253025)
+_Receive the Navy Cross medal for receiving all other medals._
+</pre></big>
+
+---
+
+## Multiplayer
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280589.png">
 
 <big><pre>
