@@ -187,7 +187,13 @@ _Receive the Navy Distinguished Service medal in Pearl Harbor._
 Skeleton Key
  - Both bonus objectives
  - Hits Taken (I got gold with 54)
- - Accuracy?
+    - <=99 - Gold
+    - <=199 - Silver
+    - <=249 - Bronze
+    - >=250 - None
+ - Accuracy
+    - >= 75 - Gold
+    - >=65 - Silver
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280531.png">
