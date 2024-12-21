@@ -47,6 +47,19 @@ Day of Infamy, the start of the US' entry into World War II is a
     - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
 
 <p align="center">
+    <iframe
+        width="640"
+        height="480"
+        src="https://www.youtube.com/embed/zC-0_JLly50"
+        frameborder="0"
+        allow="autoplay; encrypted-media"
+        allowfullscreen
+    >
+    </iframe>
+</p>
+https://www.youtube.com/watch?v=zC-0_JLly50
+
+<p align="center">
   <img src="https://i.imgur.com/QLVpExR.gif">
 </p>
 
