@@ -1,3 +1,29 @@
+
+- [Single Player](#Single-Player)
+  - [Mission 1: Day of Infamy](#Mission-1-Day-of-Infamy)
+    - [Bonus Objectives](#Bonus-Objectives)
+    - [Film Canisters](#Film-Canisters)
+    - [Cheat](#Cheat-Unlimited-Ammo)
+    - [Multiplayer Skin](#Multiplayer-Skin-Navy-Engineer)
+    - [Shotless](#Shotless)
+  - [Mission 2: Pearl Harbor](#Mission-2-Pearl-Harbor)
+    - [Bonus Objectives](#Bonus-Objectives)
+    - [Film Canisters](#Film-Canisters)
+    - [Cheat](#Cheat-Unlimited-Ammo)
+    - [Multiplayer Skin](#Multiplayer-Skin-Navy-Engineer)
+    - [Shotless](#Shotless)
+  - [[#Single Player#Mission 2: |Mission 2: Pearl Harbor]]
+  - [[#Single Player#Mission 3: Fall of the Philippines|Mission 3: Fall of the Philippines]]
+  - [[#Single Player#Mission 4: Midnight Raid on Guadalcanal|Mission 4: Midnight Raid on Guadalcanal]]
+  - [[#Single Player#Mission 5: Pistol Pete Showdown|Mission 5: Pistol Pete Showdown]]
+  - [[#Single Player#Mission 6: Singapore Sling|Mission 6: Singapore Sling]]
+  - [[#Single Player#Mission 7: In Search of Yamashita's Gold|Mission 7: In Search of Yamashita's Gold]]
+  - [[#Single Player#Mission 8: A Bridge on the River Kwai|Mission 8: A Bridge on the River Kwai]]
+  - [[#Single Player#Mission 9: Supercarrier Sabotage|Mission 9: Supercarrier Sabotage]]
+- [[#Multiplayer|Multiplayer]]
+
+
+
 Couple things to not on how this game and the set works.
 - Each mission (expect for mission 2: Pearl Harbor) has the following achievements
     - Complete the mission on Normal+
@@ -47,6 +73,10 @@ This section will cover the single player achievements going mission by mission.
 Day of Infamy, the beginning of the US' entry into World War II, is a quick and easy mission. 
 
 
+The video below plays through the mission on hard mode completing all bonus objectives and collecting all collectables.
+
+[![MO1](https://i9.ytimg.com/vi/zC-0_JLly50/mqdefault.jpg?sqp=CNDLmLsG-oaymwEmCMACELQB8quKqQMa8AEB-AGuB4AC0AWKAgwIABABGHIgWig_MA8=&rs=AOn4CLA0CBYNtsMm9WgwoIU8K3erd3IGOQ)](https://www.youtube.com/watch?v=zC-0_JLly50)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280529.png">
 
 <big><pre>
@@ -54,13 +84,15 @@ Day of Infamy, the beginning of the US' entry into World War II, is a quick and 
 _Complete Day of Infamy on normal or greater difficulty._
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280529.png">
 
 <big><pre>
 [Day of Infamy [Hard] (10)](https://retroachievements.org/achievement/252990)
 _Complete Day of Infamy on hard difficulty._
 </pre></big>
+
+
+#### Bonus Objectives
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280547.png">
 
@@ -69,21 +101,19 @@ _Complete Day of Infamy on hard difficulty._
 _Receive the American Defense Service medal in Day of Infamy._
 </pre></big>
 
+**Bonus Objective 1: Assist Engineer**
 
-**Bonus Objectives**
-
-- Bonus Objective One: Assist Engineer
-    - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
+Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c">
 
-- Bonus Objective Two: Save Crewman
-    - After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewman screaming for help. Put out the flames in the doorway and as well as the flames inside the room to complete bonus objective 2.
+**Bonus Objective 2: Save Crewman**
+
+After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewman screaming for help. Put out the flames in the doorway and as well as the flames inside the room to complete bonus objective 2.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/9e2867eb-82e1-4678-b37a-399665541a08">
 
-
-**Film Canisters**
+#### Film Canisters
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280557.png">
 
@@ -91,6 +121,14 @@ _Receive the American Defense Service medal in Day of Infamy._
 [Reward For A Good Deed (3)](https://retroachievements.org/achievement/253026)
 _Find the Film Canister to unlock the Valor In History for Day of Infamy._
 </pre></big>
+
+Follow the guide through the Barber room and into the Post Office. In there you will see a black netting that can be cut with the Machete. After cut, you can collect the Film Canister behind it.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b">
+
+<br><br>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280565.png">
 
 <big><pre>
@@ -98,43 +136,40 @@ _Find the Film Canister to unlock the Valor In History for Day of Infamy._
 _Find the Film Canister to unlock the Storyboard for Day of Infamy._
 </pre></big>
 
-Film Canister 1 - Valor In History: Found in the post office. You need the machete to get it.
+In the same room where you save the Crewman from the flames, around the corner you will find the Film Canister on the floor.
 
-<img align="center" width="400" src="https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959">
-<img align="center" width="400" src="https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b">
-
-Film Canister 2 - Story Board: Found in the mess. If you come out of the kitchen, you'll find it on a table on your left.
+Story Board: Found in the mess. If you come out of the kitchen, you'll find it on a table on your left.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/efb774a2-8bf7-4397-b32f-11fd57e77a04">
 
-**Cheat**: Unlimited Ammo
+#### Cheat: Unlimited Ammo
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280581.png">
 
 <big><pre>
 [Unlimited Ammo (5)](https://retroachievements.org/achievement/253050)
 _Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._
 </pre></big>
+
 Press action of Sailor who gets sprayed in the eyes.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab">
 
 
-**Multiplayer Skin**: Navy Engineer
+#### Multiplayer Skin: Navy Engineer
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280573.png">
 
 <big><pre>
 [Navy Engineer (5)](https://retroachievements.org/achievement/253042)
 _Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._
 </pre></big>
+
 The first skin can be found in the barber shop, right across the bathroom.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8">
 
-
-
-The video below plays through the mission on hard mode completing all bonus objectives and collecting all collectables.
-
-[![MO1](https://i9.ytimg.com/vi/zC-0_JLly50/mqdefault.jpg?sqp=CNDLmLsG-oaymwEmCMACELQB8quKqQMa8AEB-AGuB4AC0AWKAgwIABABGHIgWig_MA8=&rs=AOn4CLA0CBYNtsMm9WgwoIU8K3erd3IGOQ)](https://www.youtube.com/watch?v=zC-0_JLly50)
+#### Shotless
 
 
 ---
