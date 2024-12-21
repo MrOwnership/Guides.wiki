@@ -204,8 +204,12 @@ _Receive the Philippine Defense medal in Fall of the Philippines._
 </pre></big>
 
 **Bonus Objectives**
-    Bonus Objective one: Find the gold Buddha
-    Bonus Objective two: Find Commander Shima's photograph
+
+Bonus Objective one: Find the gold Buddha
+ - Exit the field on right field, follow it through the rubbled building. Break the box/box/bxo before crouching out form the building to find the buddha
+
+Bonus Objective two: Find Commander Shima's photograph
+ - This is in the box at the stadium where you disable the radiop post.
 
 **Film Canister Locations**
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280558.png">
@@ -220,15 +224,10 @@ _Find the Film Canister to unlock the Valor In History for Fall of the Philippin
 [A Walk Around the Church (3)](https://retroachievements.org/achievement/253035)
 _Find the Film Canister to unlock the Storyboard for Fall of the Philippines._
 </pre></big>
-           Film canister 1: This is actually the first film can as the mission 
-                            progresses. you can find it on a second floor of
-                            the building just past the first roadblock (when 
-                            you fix tank) on the left side of the road. There 
-                            is rubble you climb/walk up to reach this second 
-                            floor, and you will find two or three crates with 
-                            ammo and such in them there too.
-           Film canister 2: On the corner back of the church close to the 
-                            explosives truck.
+
+Film canister 1: After repairing the tank at the beginning, the first rubbled building on the left will have this. Climb up it and break the boxes to find it,
+
+Film canister 2: On the corner back of the church close to the explosives truck.
 
 **Cheat Location**: Silver Bullets
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280582.png">
@@ -237,7 +236,9 @@ _Find the Film Canister to unlock the Storyboard for Fall of the Philippines._
 [Silver Bullets (5)](https://retroachievements.org/achievement/253051)
 _Use the Entrenching Tool to unlock the Silver Bullets cheat code in Fall of the Philippines._
 </pre></big>
+
 Next to the Sewer Entrance on the Baseball Field to the far left of the Machine Gun nest above the bleachers.
+Far right outfiled on the baseball field.
 
 **Multiplayer Skin Location**: "Gunnie" Lauton
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280574.png">
