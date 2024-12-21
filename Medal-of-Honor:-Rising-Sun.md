@@ -175,6 +175,21 @@ _Receive the Navy Distinguished Service medal in Pearl Harbor._
 
 ### Mission 3: Fall of the Philippines
 
+- Repair tank
+- Get first canister
+- Continue to follow tank, go to field, find picture
+- Open center field door
+- Go to right field and get cheat
+- Go down right field hold, follow to get buddha
+- In building with gate, second floor has skin
+- Get second canister behind church
+
+Skeleton Key
+ - Both bonus objectives
+ - Hits Taken (I got gold with 54)
+ - Accuracy?
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280531.png">
 
 <big><pre>
@@ -205,10 +220,10 @@ _Receive the Philippine Defense medal in Fall of the Philippines._
 
 **Bonus Objectives**
 
-Bonus Objective one: Find the gold Buddha
+Bonus Objective one: Found Golden Buddha
  - Exit the field on right field, follow it through the rubbled building. Break the box/box/bxo before crouching out form the building to find the buddha
 
-Bonus Objective two: Find Commander Shima's photograph
+Bonus Objective two: Found Commander Shima's Photograph
  - This is in the box at the stadium where you disable the radiop post.
 
 **Film Canister Locations**
