@@ -39,6 +39,11 @@ The skeleton for the specific level is needed for the multiplayer skin for that 
 
 This guide is organized into the missions that are completed. Each section (mission) going over the basics of the map and how to unlock all the achievements for this mission. 
 
+
+
+ASCII Maps with some key item locations.
+https://gamefaqs.gamespot.com/ps2/589715-medal-of-honor-rising-sun/faqs/27309
+
 ---
 
 ## Single Player
@@ -49,7 +54,7 @@ Day of Infamy marks the beginning of the US' entry into World War II and serves 
 
 The video below demonstrates completing the mission on hard mode with all bonus objectives and collectibles.
 
-[![MO1](https://i9.ytimg.com/vi/zC-0_JLly50/mqdefault.jpg?sqp=CNDLmLsG-oaymwEmCMACELQB8quKqQMa8AEB-AGuB4AC0AWKAgwIABABGHIgWig_MA8=&rs=AOn4CLA0CBYNtsMm9WgwoIU8K3erd3IGOQ)](https://www.youtube.com/watch?v=zC-0_JLly50)
+https://www.youtube.com/watch?v=zC-0_JLly50
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280529.png">
 
@@ -146,6 +151,8 @@ Follow the guide into the Barber room. Inside, locate a chest containing the Nav
 
 ### Mission 2: Pearl Harbor
 
+https://www.youtube.com/watch?v=QJUMb7E3lCM
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280530.png">
 
 <big><pre>
@@ -160,6 +167,8 @@ _Complete Pearl Harbor on normal or greater difficulty._
 _Complete Pearl Harbor on hard difficulty._
 </pre></big>
 
+#### Navy Distinguished Service Medal
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280548.png">
 
 <big><pre>
@@ -167,9 +176,8 @@ _Complete Pearl Harbor on hard difficulty._
 _Receive the Navy Distinguished Service medal in Pearl Harbor._
 </pre></big>
 
-#### Bonus Objectives
-    Bonus Objective one: Shoot down 20 planes
-    Bonus Objective two: Shoot down 75 planes
+Bonus Objective one: Shoot down 20 planes
+Bonus Objective two: Shoot down 75 planes
 
 ---
 
@@ -186,7 +194,7 @@ _Receive the Navy Distinguished Service medal in Pearl Harbor._
 
 [Insert Description]
 
-[Insert Video]
+https://www.youtube.com/watch?v=1gGw7CqWBsI
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280531.png">
 
@@ -214,7 +222,7 @@ _Receive the Philippine Defense medal in Fall of the Philippines._
 The Philippine Defense Medal and Skeleton Key is unlocked by completing the mission with the following conditions met:
  - Both bonus objectives have been complete.
  - 75% or greater accuracy.
- - 99 or fewer total hits taken.
+ - 99 or fewer hits taken.
 
 **Bonus Objective 1: Found Commander Shima's Photograph**
 
@@ -298,7 +306,7 @@ Upon entering the first area, switch to the M1 Garand and throw a grenade to the
 
 At this point the doors to one of the previously passed buildings will blow up allowing you to enter. Guarding these doors are a couple enemies and a enemy tank. If you have a good amount of health, you can just run by them and pickup the health inside. Otherwise you can grenade the enemies and the tank to destroy it. Behind the stairs is a save point, use it if you need to. Exit the building upstairs through the broken wall to avoid extra enemies. Slide down the wood on the right side and melee the enemy at the mounted gun. Using the mounted gun will spawn in a dozen enemies, so ignore it and continue on towards Shima field.
 
-The two ground enemies outside the Shima field door will both drop a canteen if you need some health. Make you way into the sewers and towards the left field entrance into the field. THere are a couple enemies here that you can choose to kill if you wish. Otherwise, follow the third base line to the bleachers and make you way to disable the radio post. Afterwards follow the bleachers along the outer edge to the machine gunner room along the first base line. Kill the enemy in there and, again, avoid using the mounted gun to prevent several enemies from spawning in. Make you way to right field to exit Shima field, get your grenades ready as 3 enemies will spawn in right when you turn the corner to leave. Kill these enemies and take the sewer exit to leave the field. Break the boxes in the sewer to collect some health.
+The two ground enemies outside the Shima field door will both drop a canteen if you need some health. Make you way into the sewers and towards the left field entrance into the field. There are a couple enemies here that you can choose to kill if you wish. Otherwise, follow the third base line to the bleachers and make you way to disable the radio post. Afterwards follow the bleachers along the outer edge to the machine gunner room along the first base line. Kill the enemy in there and, again, avoid using the mounted gun to prevent several enemies from spawning in. Make you way to right field to exit Shima field, get your grenades ready as 3 enemies will spawn in right when you turn the corner to leave. Kill these enemies and take the sewer exit to leave the field. Break the boxes in the sewer to collect some health.
 
 Exit the sewer and kill the enemy immediately to your left. Exit the rubbled building and head right to collect more health and grenades if needed. Continue on to the building before the church courtyard and make your way to the roof of the building. If you are low on health at this point you can launch grenades over the barrier to avoid being shot, otherwise you can gun down the enemies and tank. You can pickup more health while leaving the building towards the church. In the church there is another save point you can use if needed, otherwise right the bell to the church and make you way to the explosives truck. Stock up on any grenades and health before getting on the truck.
 
@@ -306,10 +314,79 @@ Ideally at this point you have full health and 20 grenades. In this section you 
 
 If all that is hard to follow, here is my video on hard mode completing this achievement. It doesn't exactly follow the guidance above, if anything I played more dangerously, but it will give the general idea of how I approached certain situation in the mission.
 
+https://www.youtube.com/watch?v=sGcJ-1x1IoA
+
 
 ---
 
 ### Mission 4: Midnight Raid on Guadalcanal
+
+
+- Get off at boart first point
+  - Missing this will miss the 1st document
+  - Follow trail to end and get documents in the hut (1/5)
+- Get back on boat until you are forced off
+- Follow trail to the ambush
+  - Follow the side around and defeat all the enemies
+  - Get the documents in the hut and mow down some japs. (2/5)
+- Go into the open caves behind the hut
+  - Save Point on left
+- Exit cave and go either way
+  - Right seems a little easier, but both lead to same place
+- Follow path until you reach truck.
+  - Kill all enemies
+  - Using gun on truck will span in more
+  - Just beforer the truck on the left is a bush you can cut with the machete if you have it
+    - Has health and the T-11 SMG in it.
+- Continue on down the path untill you reach the guard towers
+  - Another save point before you get here
+- Take LEFT and go through path between the towers.
+  - If you go right you can circle back aboud the other way to get the document and film canister.
+  - This seciton has a crane and two buildings.
+    - The large building on the left has docs on the bed (3/5)
+    - Climb on the crane arm to get film canister
+  - Follow path through gate
+    - At the big rock with be a split
+      - LEFT
+        - Bush you can cut - ammo and nades behind it
+          - For some reason this unlocks the guad native skin NEED TO FIX
+        - Save point in rock 
+        - will eventually lead to open area with hut gunner and path leading back to previous un explored parts
+        - Hut will have docs in it (4/5)
+        - tunnel behind hut
+          - Will explore later after backtracking
+      - RIGHT
+        - This splits again between two paths
+        - lets backtrack to the guard towers and take the other path
+- Circle back to guard tower and take the right path.
+  - In the next room there will be a wall-less building
+    - On the first floor, behind the boxes, you acan jump up a minimaze to get a film canister
+    - On side of building, you can use entrenching tool to dig up dirt and get Bullet shield.
+      - Follow this path afterwards then go left after killing the japs in the tunnel
+  - In the next area, there is a large building.
+    - Nothing in the building
+    - Go around the back of the building and save the POW.
+      - He will cut you a new path. Follow the path and go through the tunnel
+        - Save Point in here as well.
+      - go right after exiting the tunnel
+- Now we are back at the hut that we backtracked from
+  - At this point we found 4/5 docs, the cheat, and both film reels
+- From here it's all linear paths
+- Follow tunnel behind the hut to the next open area
+  - The first building will have a mounted gun in a truck.
+    - You need to use this to shoot at the generator in the building acress to destroy it and get bonus objective.
+- Follow the path forward and enter the next building
+  - bottom floor has skin chest.
+  - go upstairs and back down the other stais to exit on the other side of the building
+    - Last docs are on bed upstairs (5/5)
+- Exit the building and go left to the depot
+  - Run to the right side of the delpot and get in the giant gun
+    - Destroy the dlpot on the right side and then any enemies and the tank that will show up
+  - Exit the gun, run around and collect any needed health and then continues to the last seciton of the mission.
+- Get on the mounted guna nd mow down some enemies until the end cutscene plays.
+  - Don't let any swordsman get by, they do a lot of damaqge
+    - THere is health in the pit with you, so you can get off the gun and heal a bit
+
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280532.png">
 
@@ -326,12 +403,7 @@ _Complete Midnight Raid on Guadalcanal on normal or greater difficulty._
 _Complete Midnight Raid on Guadalcanal on hard difficulty._
 </pre></big>
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280539.png">
-
-<big><pre>
-[Midnight Raid on Guadalcanal - Ammo Saver (10)](https://retroachievements.org/achievement/253008)
-_Complete Midnight Raid on Guadalcanal on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
-</pre></big>
+#### Guadalcanal Patch Medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280550.png">
 
@@ -340,54 +412,97 @@ _Complete Midnight Raid on Guadalcanal on normal or greater difficulty without t
 _Receive the Guadalcanal Patch medal in Midnight Raid on Guadalcanal._
 </pre></big>
 
-**Bonus Objectives**
-    Bonus Objective one: Destroy the generator
-    Bonus Objective two: Collect 5 intelligence documents
+The Guadalcanal Patch medal and Skeleton Key is unlocked by completing the mission with the following conditions met:
+ - Both bonus objectives have been complete.
+ - 75% or greater accuracy.
+ - 49 or fewer hits taken.
 
-**Film Canister Locations**
+**Bonus Objective 1: Generator Destroyed**
+
+The generator is located in the area just after existing the last tunnel. The muscic in this area changes to a more combat themed tune. The generator ican be destroyed by using the mounted gun in the truck or by destroying nearby explosive barrels.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/0af22145-9ddf-49b6-b73d-9468ef51fcb1">
+
+<br><br>
+
+**Bonus Objective 2: Intelligense Documents Collected (5/5)**
+
+Throughout the map there are 5 intellegence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+- Documents 1
+  - At the beginning of the mission, get off the boat at the first chance you get. Follow the path to the end where you reach the bunker, killing all enemies in your way. Inside the bunker is the first set of documents.
+  - <img align="center" width="400" src="https://github.com/user-attachments/assets/43f6b12d-1773-41b0-ac98-ac36762a7a43">
+- Documents 2
+  - After everyone gets off the boat and navigates up the path, you will be ambushed by the enemy. Make your around the ambush into the bunker to find the second set of documents.
+  - <img align="center" width="400" src="https://github.com/user-attachments/assets/d0996760-4588-4eb5-a838-2b7261acd919">
+- Documents 3
+  - After taking the path between the two guard towers, the next area contians a crane and two buildings. Go inside the lager of the two buildings to find the third set of documents laying on one of the beds.
+  - <img align="center" width="400" src="https://github.com/user-attachments/assets/6cf064b1-4f60-4773-9833-7b1968dc3bcc">
+- Documents 4
+  - Before the entrance to the last tunnel, there is yet another bunker. Inside this bunker is the fourth set of documents.
+  - <img align="center" width="400" src="https://github.com/user-attachments/assets/da055db2-1221-43c7-8096-47bc0dfefabe">
+- Documents 5
+  - After the areas with the generator you'll run into the final building that you have to enter. Upstairs in the northmost room lying on the bed is the last set of documents.
+  - <img align="center" width="400" src="https://github.com/user-attachments/assets/996f08dd-8252-4659-b44c-dfa55315c9e3">
+
+#### Film Canisters
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280559.png">
 
 <big><pre>
 [Great View From Up Here (3)](https://retroachievements.org/achievement/253028)
 _Find the Film Canister to unlock the Valor In History for Midnight Raid on Guadalcanal._
 </pre></big>
+
+Take the path between the two guard towers to the area with the crane. Jump up on the back of the crane and walkl up the arm. At the end of the arm you'll fine the first File Canister.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/8ae67146-6f00-4407-ba2e-d182b4eb93be">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/42b18c0d-7eec-4104-bf44-98703fb09a64">
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280567.png">
 
 <big><pre>
 [Second Story Hideout (3)](https://retroachievements.org/achievement/253036)
 _Find the Film Canister to unlock the Storyboard for Midnight Raid on Guadalcanal._
 </pre></big>
-           Film canister 1: In the outpost, you will find a crane. The film
-                            canister is right on top of it. Make your way
-                            to the back of the crane via the left side. Then,
-                            jump on the left backside of it. Follow it until
-                            the end.
-           Film canister 2: In the area right in front of the outpost is a
-                            small hill, with a path behind it. Follow that
-                            path, to get at a camp. Run to the second floor
-                            and jump down at the backside, on the boxes. Now,
-                            jump to the next set of boxes, and turn to your
-                            right, so that you face the 2nd floor. You should
-                            now see a small path between some boxes and
-                            barrels. Jump to it to find the film canister.
 
-**Cheat Location**: Bullet Shield
+Take the path across from the two guard towers to the area with the Bullet Shield cheat. Go behind all the boxes on the first floor of the building and jump on them until you revela the path to the second film canister on the second floor.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/e3da9008-24d1-4d4a-8f7b-90dc08d399c4">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/1fb9fcdf-9501-4f2e-baac-234bea0189fb">
+
+#### Cheat: Bullet Shield
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280583.png">
 
 <big><pre>
 [Bullet Shield (5)](https://retroachievements.org/achievement/253052)
 _Use the Entrenching Tool to unlock the Bullet Shield cheat code in Midnight Raid on Guadalcanal._
 </pre></big>
-In a dirt patch on the side of a building/hut, Once the dirt is removed you can follow the newly opened route as a shortcut through a cave.
 
-**Multiplayer Skin Location**: Guad Native
+Take the path across from the two guard towers to the ares with the second Film Canister. On the side of the building there is a pile of dirt that leads underneath to the tunnel. Use the Entrenching Tool on the dirt pile to unlock the Bullet Shield cheat.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/0b83dc3e-55e9-434c-8388-0274c48cdf8e">
+
+
+#### Multiplayer Skin: Guad Native
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280575.png">
 
 <big><pre>
 [Guad Native (5)](https://retroachievements.org/achievement/253044)
 _Use the Skeleton Key to unlock the Guad Native multiplayer skin in Midnight Raid on Guadalcanal._
 </pre></big>
+
 You can find a skin in that huge last building before the ammo depot.
+
+#### Ammo Saver
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280539.png">
+
+<big><pre>
+[Midnight Raid on Guadalcanal - Ammo Saver (10)](https://retroachievements.org/achievement/253008)
+_Complete Midnight Raid on Guadalcanal on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 ---
 
