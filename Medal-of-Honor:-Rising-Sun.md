@@ -1,5 +1,3 @@
-
-
 Couple things to not on how this game and the set works.
 - Each mission (expect for mission 2: Pearl Harbor) has the following achievements
     - Complete the mission on Normal+
@@ -28,6 +26,8 @@ Couple things to not on how this game and the set works.
     - In Search of Yamashita's Gold
 
 
+Bonus Objectives will be displayed in Yellow on the pause menu objectives screen
+
 Skeleton Key
 - Complete Bonus Objectives and complete level with 75%+ accuracy
 
@@ -37,11 +37,18 @@ This guide is organized into the missions that are completed. Each section (miss
 
 
 ## Single Player
-### Day of Infamy
+This section will cover the single player achievements going mission by mission. Each missions section will go over the Bonus Objectives needed to collect the Skeleton Key, the Film Canister locations, Cheat location, and the Multiplayer Skin location. Following this will be a video showing the mission be completed on Hard mode collecting all of these items.
+### Mission 1: Day of Infamy
+Day of Infamy, the start of the US' entry into World War II is a 
+
 
 **Bonus Objectives**
-    Bonus Objective one: Secure the hatch
-    Bonus Objective two: Rescue the crewman
+- Bonus Objective one: Secure the hatch
+    - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
+    - ![M1-O1](https://i.imgur.com/QLVpExR.gif)
+- Bonus Objective two: Rescue the crewman
+    - After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewmates screaming for help. Put out the flames in the doorway and as well as the flames inside to complete bonus objective 2.
+    - 
 
 **Film Canister Locations**
            Film canister 1: Found in the post office. You need the machete to
@@ -54,7 +61,11 @@ Press action of Sailor who gets sprayed in the eyes.
 
 **Multiplayer Skin Location**: NAVY ENGENEER
 The first skin can be found in the barber shop, right across the bathroom.
-### Pearl Harbor
+
+
+[Insert Video Here]
+
+### Mission 2: Pearl Harbor
 
 **Bonus Objectives**
     Bonus Objective one: Shoot down 20 planes
@@ -65,7 +76,7 @@ The first skin can be found in the barber shop, right across the bathroom.
 **Cheat Location**: N/A
 
 **Multiplayer Skin Location**: N/A
-### Fall of the Philippines
+### Mission 3: Fall of the Philippines
 
 **Bonus Objectives**
     Bonus Objective one: Find the gold Buddha
@@ -87,7 +98,7 @@ Next to the Sewer Entrance on the Baseball Field to the far left of the Machine 
 
 **Multiplayer Skin Location**: "GUNNIE" LAUTON
 You'll find a skin on the second floor of the building with the locked iron gate to the town center and the machine gun on the roof
-### Midnight Raid on Guadalcanal
+### Mission 4: Midnight Raid on Guadalcanal
 
 **Bonus Objectives**
     Bonus Objective one: Destroy the generator
@@ -113,7 +124,7 @@ In a dirt patch on the side of a building/hut, Once the dirt is removed you can 
 
 **Multiplayer Skin Location**: GUAD NATIVE
 You can find a skin in that huge last building before the ammo depot.
-### Pistol Pete Showdown
+### Mission 5: Pistol Pete Showdown
 
 **Machette**
     Kind of the same thing as above, although go around the back of the hut, 
@@ -135,7 +146,7 @@ The entrenching tool is used very near the save point after the river with the 2
 
 **Multiplayer Skin Location**: Lt HARRISON
 You'll find the skin in the POW camp. It's in the biggest hut.
-### Singapore Sling
+### Mission 6: Singapore Sling
 
 **Bonus Objectives**
     Bonus objective one: Save 3 P.O.W
@@ -158,7 +169,7 @@ After your buggy crashes and your in the city, Let Tanaka talk to the soldiers a
 
 **Multiplayer Skin Location**: COLONEL KANDLER
 This one can be found in the room after the kitchen in the hotel.
-### In Search of Yamashita's Gold
+### Mission 7: In Search of Yamashita's Gold
 
 ENtrenching tool is here as well
 
@@ -181,7 +192,7 @@ When you find the crashed aircraft on the right of it is a very small cul-de-sac
 
 **Multiplayer Skin Location**: FLYING TIGER PILOT
 In the prison area. After it's one of the side rooms on your right. You'll need the skeleton key to access this room.
-### A Bridge on the River Kwai
+### Mission 8: A Bridge on the River Kwai
 
 **Bonus Objectives**
     Bonus Objective one: Eliminate 10 guards at the blockade
@@ -201,7 +212,7 @@ After you meet the Chindits and pass the area where the Japanese soldiers jump o
 
 **Multiplayer Skin Location**: CHINDIT
 Once you have met up with the Chindits, you'll find it in the first cave.
-### Supercarrier Sabotage
+### Mission 9: Supercarrier Sabotage
 
 **Bonus Objectives**
     Bonus Objective 2 - 3 Imperial Orders
