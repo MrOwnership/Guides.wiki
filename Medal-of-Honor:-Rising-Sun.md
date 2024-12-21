@@ -32,56 +32,53 @@ Skeleton Key
 - Complete Bonus Objectives and complete level with 75%+ accuracy
 
 
-This guide is organized into the missions that are completed. Each section (mission) going over the basics of the map and how to unlcok all the achivements for ths mission. 
+This guide is organized into the missions that are completed. Each section (mission) going over the basics of the map and how to unlock all the achievements for this mission. 
 
 
 
 ## Single Player
 This section will cover the single player achievements going mission by mission. Each missions section will go over the Bonus Objectives needed to collect the Skeleton Key, the Film Canister locations, Cheat location, and the Multiplayer Skin location. Following this will be a video showing the mission be completed on Hard mode collecting all of these items.
+
+
 ### Mission 1: Day of Infamy
 Day of Infamy, the start of the US' entry into World War II is a 
 
 
 **Bonus Objectives**
-- Bonus Objective one: Secure the hatch
+- Bonus Objective One: Secure the hatch
     - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
-
-<p align="center">
-    <iframe
-        width="640"
-        height="480"
-        src="https://www.youtube.com/embed/zC-0_JLly50"
-        frameborder="0"
-        allow="autoplay; encrypted-media"
-        allowfullscreen
-    >
-    </iframe>
-</p>
-https://www.youtube.com/watch?v=zC-0_JLly50
-
-<p align="center">
-  <img src="https://i.imgur.com/QLVpExR.gif">
-</p>
-
-
-- Bonus Objective two: Rescue the crewman
+    - ![image](https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c)
+- Bonus Objective Two: Rescue the crewman
     - After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewmates screaming for help. Put out the flames in the doorway and as well as the flames inside to complete bonus objective 2.
-    - 
+    - ![image](https://github.com/user-attachments/assets/9e2867eb-82e1-4678-b37a-399665541a08)
+
 
 **Film Canister Locations**
-           Film canister 1: Found in the post office. You need the machete to
-                            get it.
-           Film canister 2: Found in the mess. If you come out of the kitchen,
-                            you'll find it on a table on your left.
+Film canister 1: Found in the post office. You need the machete to get it.
+![image](https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959) 
+![image](https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b)
+
+
+
+Film canister 2: Found in the mess. If you come out of the kitchen, you'll find it on a table on your left.
+![image](https://github.com/user-attachments/assets/efb774a2-8bf7-4397-b32f-11fd57e77a04)
+
+
 
 **Cheat Location**: Unlimited Ammo
 Press action of Sailor who gets sprayed in the eyes.
+![image](https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab)
+
 
 **Multiplayer Skin Location**: NAVY ENGENEER
 The first skin can be found in the barber shop, right across the bathroom.
+![image](https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8)
 
 
-[Insert Video Here]
+
+The video below plays through the mission on hard mode completing all bonus objectives and collecting all collectables.
+[![MO1](https://i9.ytimg.com/vi/zC-0_JLly50/mqdefault.jpg?sqp=CNDLmLsG-oaymwEmCMACELQB8quKqQMa8AEB-AGuB4AC0AWKAgwIABABGHIgWig_MA8=&rs=AOn4CLA0CBYNtsMm9WgwoIU8K3erd3IGOQ)](https://www.youtube.com/watch?v=zC-0_JLly50)
+
 
 ---
 
