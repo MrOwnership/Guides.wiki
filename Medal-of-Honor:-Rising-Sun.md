@@ -46,8 +46,9 @@ Day of Infamy, the start of the US' entry into World War II is a
 - Bonus Objective one: Secure the hatch
     - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
 
-
-![M1O1](https://i.imgur.com/QLVpExR.gif)
+<p align="center">
+  <img src="https://i.imgur.com/QLVpExR.gif">
+</p>
 
 
 - Bonus Objective two: Rescue the crewman
