@@ -31,6 +31,9 @@ Bonus Objectives will be displayed in Yellow on the pause menu objectives screen
 Skeleton Key
 - Complete Bonus Objectives and complete level with 75%+ accuracy
 
+The entrenching tool is need for all cheats
+The skeleton for the specific level is needed for the multiplayer skin for that level.
+
 
 This guide is organized into the missions that are completed. Each section (mission) going over the basics of the map and how to unlock all the achievements for this mission. 
 
@@ -41,36 +44,36 @@ This section will cover the single player achievements going mission by mission.
 
 
 ### Mission 1: Day of Infamy
-Day of Infamy, the start of the US' entry into World War II is a 
+Day of Infamy, the beginning of the US' entry into World War II, is a quick and easy mission. 
 
 
 **Bonus Objectives**
-- Bonus Objective One: Secure the hatch
+- Bonus Objective One: Assist Engineer
     - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
     - ![image](https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c)
-- Bonus Objective Two: Rescue the crewman
-    - After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewmates screaming for help. Put out the flames in the doorway and as well as the flames inside to complete bonus objective 2.
+- Bonus Objective Two: Save Crewman
+    - After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewman screaming for help. Put out the flames in the doorway and as well as the flames inside the room to complete bonus objective 2.
     - ![image](https://github.com/user-attachments/assets/9e2867eb-82e1-4678-b37a-399665541a08)
 
 
-**Film Canister Locations**
-Film canister 1: Found in the post office. You need the machete to get it.
+**Film Canisters**
+Film Canister 1 - Valor In History: Found in the post office. You need the machete to get it.
 ![image](https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959) 
 ![image](https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b)
 
 
 
-Film canister 2: Found in the mess. If you come out of the kitchen, you'll find it on a table on your left.
+Film Canister 2 - Story Board: Found in the mess. If you come out of the kitchen, you'll find it on a table on your left.
 ![image](https://github.com/user-attachments/assets/efb774a2-8bf7-4397-b32f-11fd57e77a04)
 
 
 
-**Cheat Location**: Unlimited Ammo
+**Cheat**: Unlimited Ammo
 Press action of Sailor who gets sprayed in the eyes.
 ![image](https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab)
 
 
-**Multiplayer Skin Location**: NAVY ENGENEER
+**Multiplayer Skin**: Navy Engineer
 The first skin can be found in the barber shop, right across the bathroom.
 ![image](https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8)
 
@@ -152,10 +155,10 @@ You can find a skin in that huge last building before the ammo depot.
 
 ### Mission 5: Pistol Pete Showdown
 
-**Machette**
+**Machete**
     Kind of the same thing as above, although go around the back of the hut, 
     and you will see a little crawl space. Crawl under, and you will see the 
-    Machette.
+    Machete.
 
 **Bonus Objectives**
     Bonus objective one: Storm the Howitzer
