@@ -141,10 +141,6 @@ Follow the guide into the Barber room. Inside, locate a chest containing the Nav
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8">
 
-#### Ammo Saver
-
-This mission does not have an Ammo Saver achievement.
-
 ---
 
 ### Mission 2: Pearl Harbor
@@ -174,12 +170,6 @@ _Receive the Navy Distinguished Service medal in Pearl Harbor._
 #### Bonus Objectives
     Bonus Objective one: Shoot down 20 planes
     Bonus Objective two: Shoot down 75 planes
-
-**Film Canister Locations**: N/A
-
-**Cheat Location**: N/A
-
-**Multiplayer Skin Location**: N/A
 
 ---
 
