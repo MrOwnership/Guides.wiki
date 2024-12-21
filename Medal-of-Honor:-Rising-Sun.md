@@ -39,11 +39,10 @@ The skeleton for the specific level is needed for the multiplayer skin for that 
 
 This guide is organized into the missions that are completed. Each section (mission) going over the basics of the map and how to unlock all the achievements for this mission. 
 
-
+---
 
 ## Single Player
 This section will cover the single player achievements going mission by mission. Each missions section will go over the Bonus Objectives needed to collect the Skeleton Key, the Film Canister locations, Cheat location, and the Multiplayer Skin location. Following this will be a video showing the mission be completed on Hard mode collecting all of these items.
-
 
 ### Mission 1: Day of Infamy
 Day of Infamy marks the beginning of the US' entry into World War II and serves as a quick and easy introductory mission. The path briefly splits at the start but is otherwise highly linear. Players can complete the mission, including all collectibles and bonus objectives, within a few minutes on hard mode with minimal risk of failure.
@@ -66,8 +65,7 @@ _Complete Day of Infamy on normal or greater difficulty._
 _Complete Day of Infamy on hard difficulty._
 </pre></big>
 
-
-#### Bonus Objectives
+#### American Defense Service Medal
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280547.png">
 
@@ -75,6 +73,9 @@ _Complete Day of Infamy on hard difficulty._
 [American Defense Service (10)](https://retroachievements.org/achievement/253016)
 _Receive the American Defense Service medal in Day of Infamy._
 </pre></big>
+
+The American Defense Service Medal and Skeleton is unlocked by completing the mission with the following conditions met:
+ - Both bonus objectives have been complete.
 
 **Bonus Objective 1: Assist Engineer**
 
@@ -152,7 +153,6 @@ Follow the guide into the Barber room. Inside, locate a chest containing the Nav
 _Complete Pearl Harbor on normal or greater difficulty._
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280530.png">
 
 <big><pre>
@@ -184,17 +184,9 @@ _Receive the Navy Distinguished Service medal in Pearl Harbor._
 - In building with gate, second floor has skin
 - Get second canister behind church
 
-Skeleton Key
- - Both bonus objectives
- - Hits Taken (I got gold with 54)
-    - <=99 - Gold
-    - <=199 - Silver
-    - <=249 - Bronze
-    - >=250 - None
- - Accuracy
-    - >= 75 - Gold
-    - >=65 - Silver
+[Insert Description]
 
+[Insert Video]
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280531.png">
 
@@ -203,7 +195,6 @@ Skeleton Key
 _Complete Fall of the Philippines on normal or greater difficulty._
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280531.png">
 
 <big><pre>
@@ -211,12 +202,8 @@ _Complete Fall of the Philippines on normal or greater difficulty._
 _Complete Fall of the Philippines on hard difficulty._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280538.png">
+#### Philippine Defense Medal
 
-<big><pre>
-[Fall of the Philippines - Ammo Saver (10)](https://retroachievements.org/achievement/253007)
-_Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
-</pre></big>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280549.png">
 
 <big><pre>
@@ -224,21 +211,34 @@ _Complete Fall of the Philippines on normal or greater difficulty without taking
 _Receive the Philippine Defense medal in Fall of the Philippines._
 </pre></big>
 
-**Bonus Objectives**
+The Philippine Defense Medal and Skeleton is unlocked by completing the mission with the following conditions met:
+ - Both bonus objectives have been complete.
+ - 75% or greater accuracy.
+ - 99 or fewer total hits taken.
 
-Bonus Objective one: Found Golden Buddha
- - Exit the field on right field, follow it through the rubbled building. Break the box/box/bxo before crouching out form the building to find the buddha
+**Bonus Objective 1: Found Commander Shima's Photograph**
+ - This is in the box at the stadium where you disable the radio post.
 
-Bonus Objective two: Found Commander Shima's Photograph
- - This is in the box at the stadium where you disable the radiop post.
+**Bonus Objective 2: Found Golden Buddha**
+ - Exit the field on right field, follow it through the rubbled building. Break the box/box/box before crouching out form the building to find the buddha
 
-**Film Canister Locations**
+#### Film Canisters
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280558.png">
 
 <big><pre>
 [Rubble Yields Reward (3)](https://retroachievements.org/achievement/253027)
 _Find the Film Canister to unlock the Valor In History for Fall of the Philippines._
 </pre></big>
+
+After fixing the tank at the start of the mission and breaking through the first barricade, enter the first building on the left side of the road. Inside will be a small box that you can jump on to get onto the second floor. Behind the large box in the corner is the first Film Canister.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/6b9fd96a-59e9-4c8f-9668-057e6c76ae02">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/ce502e49-0417-4a8c-b9a8-05afec2480db">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/dd6054a1-d0fc-4b38-ba7d-015af7847e2f">
+
+<br><br>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280566.png">
 
 <big><pre>
@@ -246,11 +246,12 @@ _Find the Film Canister to unlock the Valor In History for Fall of the Philippin
 _Find the Film Canister to unlock the Storyboard for Fall of the Philippines._
 </pre></big>
 
-Film canister 1: After repairing the tank at the beginning, the first rubbled building on the left will have this. Climb up it and break the boxes to find it,
+After reaching the church, you'll find the second Film Canister behind it on the side where the explosives truck is located.
 
-Film canister 2: On the corner back of the church close to the explosives truck.
+<img align="center" width="400" src="https://github.com/user-attachments/assets/4a692293-2665-4809-8ebc-7a362f24f00b">
 
-**Cheat Location**: Silver Bullets
+#### Cheat: Silver Bullets
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280582.png">
 
 <big><pre>
@@ -268,7 +269,17 @@ Far right outfiled on the baseball field.
 ["Gunnie" Lauton (5)](https://retroachievements.org/achievement/253043)
 _Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._
 </pre></big>
+
 You'll find a skin on the second floor of the building with the locked iron gate to the town center and the machine gun on the roof
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280538.png">
+
+<big><pre>
+[Fall of the Philippines - Ammo Saver (10)](https://retroachievements.org/achievement/253007)
+_Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 ---
 
