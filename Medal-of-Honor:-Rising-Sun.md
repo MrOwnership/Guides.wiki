@@ -5,13 +5,13 @@
     - [Film Canisters](#Film-Canisters)
     - [Cheat](#Cheat-Unlimited-Ammo)
     - [Multiplayer Skin](#Multiplayer-Skin-Navy-Engineer)
-    - [Shotless](#Shotless)
+    - [Ammo Saver](#Ammo-Saver)
   - [Mission 2: Pearl Harbor](#Mission-2-Pearl-Harbor)
     - [Bonus Objectives](#Bonus-Objectives)
     - [Film Canisters](#Film-Canisters)
     - [Cheat](#Cheat-Unlimited-Ammo)
     - [Multiplayer Skin](#Multiplayer-Skin-Navy-Engineer)
-    - [Shotless](#Shotless)
+    - [Ammo Saver](#Ammo-Saver)
   - [[#Single Player#Mission 2: |Mission 2: Pearl Harbor]]
   - [[#Single Player#Mission 3: Fall of the Philippines|Mission 3: Fall of the Philippines]]
   - [[#Single Player#Mission 4: Midnight Raid on Guadalcanal|Mission 4: Midnight Raid on Guadalcanal]]
@@ -55,7 +55,9 @@ Couple things to not on how this game and the set works.
 Bonus Objectives will be displayed in Yellow on the pause menu objectives screen
 
 Skeleton Key
-- Complete Bonus Objectives and complete level with 75%+ accuracy
+- Complete Bonus Objectives
+- and complete level with all gold stars (this could be like 75%+ accuracy or other things.)
+
 
 The entrenching tool is need for all cheats
 The skeleton for the specific level is needed for the multiplayer skin for that level.
@@ -70,10 +72,9 @@ This section will cover the single player achievements going mission by mission.
 
 
 ### Mission 1: Day of Infamy
-Day of Infamy, the beginning of the US' entry into World War II, is a quick and easy mission. 
+Day of Infamy marks the beginning of the US' entry into World War II and serves as a quick and easy introductory mission. The path briefly splits at the start but is otherwise highly linear. Players can complete the mission, including all collectibles and bonus objectives, within a few minutes on hard mode with minimal risk of failure.
 
-
-The video below plays through the mission on hard mode completing all bonus objectives and collecting all collectables.
+The video below demonstrates completing the mission on hard mode with all bonus objectives and collectibles.
 
 [![MO1](https://i9.ytimg.com/vi/zC-0_JLly50/mqdefault.jpg?sqp=CNDLmLsG-oaymwEmCMACELQB8quKqQMa8AEB-AGuB4AC0AWKAgwIABABGHIgWig_MA8=&rs=AOn4CLA0CBYNtsMm9WgwoIU8K3erd3IGOQ)](https://www.youtube.com/watch?v=zC-0_JLly50)
 
@@ -103,13 +104,13 @@ _Receive the American Defense Service medal in Day of Infamy._
 
 **Bonus Objective 1: Assist Engineer**
 
-Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
+After ducking under the pipes, locate an engineer struggling to close a large red hatch. Approach the hatch and press X to assist with closing it and complete the objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c">
 
 **Bonus Objective 2: Save Crewman**
 
-After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewman screaming for help. Put out the flames in the doorway and as well as the flames inside the room to complete bonus objective 2.
+After obtaining the fire extinguisher and putting out the initial flames, you’ll notice a door to the left engulfed in flames. Inside, a crewman screams for help. Use the extinguisher to clear the flames at the doorway and inside the room to save the crewman and complete the objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/9e2867eb-82e1-4678-b37a-399665541a08">
 
@@ -122,7 +123,7 @@ After getting the fire extinguisher and putting out the initial flame, there a d
 _Find the Film Canister to unlock the Valor In History for Day of Infamy._
 </pre></big>
 
-Follow the guide through the Barber room and into the Post Office. In there you will see a black netting that can be cut with the Machete. After cut, you can collect the Film Canister behind it.
+Follow the guide through the Barber room into the Post Office. Inside, locate the black netting that can be cut with the Machete. Behind it, you’ll find the Film Canister.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b">
@@ -136,9 +137,7 @@ Follow the guide through the Barber room and into the Post Office. In there you 
 _Find the Film Canister to unlock the Storyboard for Day of Infamy._
 </pre></big>
 
-In the same room where you save the Crewman from the flames, around the corner you will find the Film Canister on the floor.
-
-Story Board: Found in the mess. If you come out of the kitchen, you'll find it on a table on your left.
+In the room where you save the crewman from the flames, find the Film Canister around the corner on the floor.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/efb774a2-8bf7-4397-b32f-11fd57e77a04">
 
@@ -151,7 +150,7 @@ Story Board: Found in the mess. If you come out of the kitchen, you'll find it o
 _Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._
 </pre></big>
 
-Press action of Sailor who gets sprayed in the eyes.
+After meeting the guide, take a left down the hallway instead of following him into the Barber room. Alternatively, if you follow the guide, turn left down the hall after leaving the Post Office to reach the same location. In front of the crewman who gets blasted by steam, locate a vent on the wall. Use the Entrenching Tool on the vent to unlock the Unlimited Ammo cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab">
 
@@ -164,12 +163,13 @@ Press action of Sailor who gets sprayed in the eyes.
 _Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._
 </pre></big>
 
-The first skin can be found in the barber shop, right across the bathroom.
+Follow the guide into the Barber room. Inside, locate a chest containing the Navy Engineer multiplayer skin. Use the Skeleton Key to open it.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8">
 
-#### Shotless
+#### Ammo Saver
 
+This mission does not have an Ammo Saver achievement.
 
 ---
 
