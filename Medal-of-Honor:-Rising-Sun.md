@@ -225,7 +225,7 @@ After reaching Shima field, make your way to the room alongside the 3rd base lin
 
 **Bonus Objective 2: Found Golden Buddha**
 
-Exit the Shima field through the grate in right field. Follow it through until you emerge in rubbled building. Near the building exit, there is a largx box that can be broken 3 times revealiing the Golden Buddha.
+Exit the Shima field through the grate in right field. Follow it through until you emerge in rubbled building. Near the building exit, there is a large box that can be broken 3 times revealing the Golden Buddha.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/7522fbcc-eb5d-4420-aed3-df95a5d396e0">
 
@@ -279,7 +279,7 @@ In Shima field at the far end of right field there is a dark pile of dirt. Use t
 _Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._
 </pre></big>
 
-After leaving Skina field, your enter a building that has a locked gate to the courtyard and Church. Take the left door and go upstairs in the next room. Turn around to locate the chest containing the "Gunnie" Lauton multiplayer skin. Use the Skeleton Key to open it.
+After leaving Shima field, your enter a building that has a locked gate to the church courtyard. Take the left door and go upstairs in the next room. Turn around to locate the chest containing the "Gunnie" Lauton multiplayer skin. Use the Skeleton Key to open it.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a037f842-5a47-4db2-9e8a-554bdba0b529">
 
@@ -292,6 +292,19 @@ After leaving Skina field, your enter a building that has a locked gate to the c
 _Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
+Welcome ot the fist mission with an `Ammo Saver` achievement. As mentioned above, most of these are all pretty similar in how to approach them. Switch to the fastest melee weapon, don't try to kill every enemy, use grenades, and go fast. Save spots can be used to retry sections with invalidating the achievement.
+
+Upon entering the first area, switch to the M1 Garand and throw a grenade to the right to kill the 3 oncoming enemies while moving left to melee the single enemy on that side. Make you way to the tank cogwheel and repair the tank. There are a couple health pickups on the left side if you take too much damage. Follow the tank as it goes through the streets keeping as much out of sight from the enemies with the higher ground while taking out the ground level enemies with either melee or grenades. When you reach the area with the four buildings in the middle of the square be sure to defeat all enemies on the ground, you can hide and wait for your friendly tank to catch up. When your tank stops and the next objective is initiated, several more enemies will spawn in. Take these out as necessary and collect any necessary health and grenade pickups before proceeding.
+
+At this point the doors to one of the previously passed buildings will blow up allowing you to enter. Guarding these doors are a couple enemies and a enemy tank. If you have a good amount of health, you can just run by them and pickup the health inside. Otherwise you can grenade the enemies and the tank to destroy it. Behind the stairs is a save point, use it if you need to. Exit the building upstairs through the broken wall to avoid extra enemies. Slide down the wood on the right side and melee the enemy at the mounted gun. Using the mounted gun will spawn in a dozen enemies, so ignore it and continue on towards Shima field.
+
+The two ground enemies outside the Shima field door will both drop a canteen if you need some health. Make you way into the sewers and towards the left field entrance into the field. THere are a couple enemies here that you can choose to kill if you wish. Otherwise, follow the third base line to the bleachers and make you way to disable the radio post. Afterwards follow the bleachers along the outer edge to the machine gunner room along the first base line. Kill the enemy in there and, again, avoid using the mounted gun to prevent several enemies from spawning in. Make you way to right field to exit Shima field, get your grenades ready as 3 enemies will spawn in right when you turn the corner to leave. Kill these enemies and take the sewer exit to leave the field. Break the boxes in the sewer to collect some health.
+
+Exit the sewer and kill the enemy immediately to your left. Exit the rubbled building and head right to collect more health and grenades if needed. Continue on to the building before the church courtyard and make your way to the roof of the building. If you are low on health at this point you can launch grenades over the barrier to avoid being shot, otherwise you can gun down the enemies and tank. You can pickup more health while leaving the building towards the church. In the church there is another save point you can use if needed, otherwise right the bell to the church and make you way to the explosives truck. Stock up on any grenades and health before getting on the truck.
+
+Ideally at this point you have full health and 20 grenades. In this section you are a sitting duck in the back of the truck. You cannot hide behind and cover, you can crouch in hope to avoid any shots. Right off the bat, you need to ricochet a grenade off the wall to blow up the gunner at the start, otherwise he will destroy you. After this the most important thing is to destroy the tank that will be following you, its machine gun and really take your health down fast. Keep throwing grenades behind you towards the tank until it has exploded, the second explosion will complete disable the tank. After this it's a matter of choosing where to throw your remaining grenades. There is a machine gunner after the second turn that you can ricochet a grenade to kill. Prioritize the machine gunners first and then aim for the explosive barrels to help with taking the enemies out. As you progress through this section you will automatically pick up some health. If you are low on health and have no grenades, you can alternate couching and standing up in hopes to avoid being killed.
+
+If all that is hard to follow, here is my video on hard mode completing this achievement. It doesn't exactly follow the guidance above, if anything I played more dangerously, but it will give the general idea of how I approached certain situation in the mission.
 
 
 ---
