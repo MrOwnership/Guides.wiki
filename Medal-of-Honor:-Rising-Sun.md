@@ -70,6 +70,8 @@ The first skin can be found in the barber shop, right across the bathroom.
 
 [Insert Video Here]
 
+---
+
 ### Mission 2: Pearl Harbor
 
 **Bonus Objectives**
@@ -81,6 +83,9 @@ The first skin can be found in the barber shop, right across the bathroom.
 **Cheat Location**: N/A
 
 **Multiplayer Skin Location**: N/A
+
+---
+
 ### Mission 3: Fall of the Philippines
 
 **Bonus Objectives**
@@ -103,6 +108,9 @@ Next to the Sewer Entrance on the Baseball Field to the far left of the Machine 
 
 **Multiplayer Skin Location**: "GUNNIE" LAUTON
 You'll find a skin on the second floor of the building with the locked iron gate to the town center and the machine gun on the roof
+
+---
+
 ### Mission 4: Midnight Raid on Guadalcanal
 
 **Bonus Objectives**
@@ -129,6 +137,9 @@ In a dirt patch on the side of a building/hut, Once the dirt is removed you can 
 
 **Multiplayer Skin Location**: GUAD NATIVE
 You can find a skin in that huge last building before the ammo depot.
+
+---
+
 ### Mission 5: Pistol Pete Showdown
 
 **Machette**
@@ -151,6 +162,9 @@ The entrenching tool is used very near the save point after the river with the 2
 
 **Multiplayer Skin Location**: Lt HARRISON
 You'll find the skin in the POW camp. It's in the biggest hut.
+
+---
+
 ### Mission 6: Singapore Sling
 
 **Bonus Objectives**
@@ -174,9 +188,12 @@ After your buggy crashes and your in the city, Let Tanaka talk to the soldiers a
 
 **Multiplayer Skin Location**: COLONEL KANDLER
 This one can be found in the room after the kitchen in the hotel.
+
+---
+
 ### Mission 7: In Search of Yamashita's Gold
 
-ENtrenching tool is here as well
+Entrenching tool is here as well
 
 **Bonus Objectives**
     Bonus objective one: Destroy the sake barrels
@@ -197,6 +214,9 @@ When you find the crashed aircraft on the right of it is a very small cul-de-sac
 
 **Multiplayer Skin Location**: FLYING TIGER PILOT
 In the prison area. After it's one of the side rooms on your right. You'll need the skeleton key to access this room.
+
+---
+
 ### Mission 8: A Bridge on the River Kwai
 
 **Bonus Objectives**
@@ -217,6 +237,9 @@ After you meet the Chindits and pass the area where the Japanese soldiers jump o
 
 **Multiplayer Skin Location**: CHINDIT
 Once you have met up with the Chindits, you'll find it in the first cave.
+
+---
+
 ### Mission 9: Supercarrier Sabotage
 
 **Bonus Objectives**
@@ -233,4 +256,7 @@ After opening the 3rd red vent and going through the kitchen, you will come upon
 
 **Multiplayer Skin Location**: COMMANDER SHIMA
 This last skin can be found be in the strategy room. (After being held captive)
+
+---
+
 ## Multiplayer
