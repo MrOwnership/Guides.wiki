@@ -45,7 +45,11 @@ Day of Infamy, the start of the US' entry into World War II is a
 **Bonus Objectives**
 - Bonus Objective one: Secure the hatch
     - Just after ducking under the pipes, an engineer will struggle to close a large red hatch. Go up to the hatch and press X to assist with closing the hatch to complete bonus objective 1.
-    - ![M1-O1](https://i.imgur.com/QLVpExR.gif)
+
+
+![M1O1](https://i.imgur.com/QLVpExR.gif)
+
+
 - Bonus Objective two: Rescue the crewman
     - After getting the fire extinguisher and putting out the initial flame, there a door to the left engulfed in flames. Inside you can hear crewmates screaming for help. Put out the flames in the doorway and as well as the flames inside to complete bonus objective 2.
     - 
