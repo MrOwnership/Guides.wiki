@@ -155,7 +155,6 @@ Press action of Sailor who gets sprayed in the eyes.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab">
 
-
 #### Multiplayer Skin: Navy Engineer
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280573.png">
@@ -198,7 +197,7 @@ _Complete Pearl Harbor on hard difficulty._
 _Receive the Navy Distinguished Service medal in Pearl Harbor._
 </pre></big>
 
-**Bonus Objectives**
+#### Bonus Objectives
     Bonus Objective one: Shoot down 20 planes
     Bonus Objective two: Shoot down 75 planes
 
