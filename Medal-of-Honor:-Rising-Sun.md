@@ -287,7 +287,7 @@ In Shima field at the far end of right field there is a dark pile of dirt. Use t
 _Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._
 </pre></big>
 
-After leaving Shima field, your enter a building that has a locked gate to the church courtyard. Take the left door and go upstairs in the next room. Turn around to locate the chest containing the "Gunnie" Lauton multiplayer skin. Use the Skeleton Key to open it.
+After leaving Shima field, enter the building that has the locked gate to the church courtyard. Take the left door and go upstairs in the next room. Turn around to locate the chest containing the "Gunnie" Lauton multiplayer skin. Use the Skeleton Key to open it.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a037f842-5a47-4db2-9e8a-554bdba0b529">
 
@@ -300,15 +300,15 @@ After leaving Shima field, your enter a building that has a locked gate to the c
 _Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
-Welcome ot the fist mission with an `Ammo Saver` achievement. As mentioned above, most of these are all pretty similar in how to approach them. Switch to the fastest melee weapon, don't try to kill every enemy, use grenades, and go fast. Save spots can be used to retry sections with invalidating the achievement.
+Welcome to the fist mission with an `Ammo Saver` achievement. As mentioned above, most of these are all pretty similar in how to approach them. Switch to the fastest melee weapon, don't try to kill every enemy, use grenades, and go fast. Save spots can be used to retry sections with invalidating the achievement.
 
 Upon entering the first area, switch to the M1 Garand and throw a grenade to the right to kill the 3 oncoming enemies while moving left to melee the single enemy on that side. Make you way to the tank cogwheel and repair the tank. There are a couple health pickups on the left side if you take too much damage. Follow the tank as it goes through the streets keeping as much out of sight from the enemies with the higher ground while taking out the ground level enemies with either melee or grenades. When you reach the area with the four buildings in the middle of the square be sure to defeat all enemies on the ground, you can hide and wait for your friendly tank to catch up. When your tank stops and the next objective is initiated, several more enemies will spawn in. Take these out as necessary and collect any necessary health and grenade pickups before proceeding.
 
-At this point the doors to one of the previously passed buildings will blow up allowing you to enter. Guarding these doors are a couple enemies and a enemy tank. If you have a good amount of health, you can just run by them and pickup the health inside. Otherwise you can grenade the enemies and the tank to destroy it. Behind the stairs is a save point, use it if you need to. Exit the building upstairs through the broken wall to avoid extra enemies. Slide down the wood on the right side and melee the enemy at the mounted gun. Using the mounted gun will spawn in a dozen enemies, so ignore it and continue on towards Shima field.
+At this point the doors to one of the previously passed buildings will blow up allowing you to enter. Guarding these doors are a couple enemies and an enemy tank. If you have a good amount of health, you can just run by them and pick up the health inside. Otherwise, you can grenade the enemies and the tank to destroy it. Behind the stairs is a save point, use it if you need to. Exit the building upstairs through the broken wall to avoid extra enemies. Slide down the wood on the right side and melee the enemy at the mounted gun. Using the mounted gun will spawn in a dozen enemies, so ignore it and continue on towards Shima field.
 
 The two ground enemies outside the Shima field door will both drop a canteen if you need some health. Make you way into the sewers and towards the left field entrance into the field. There are a couple enemies here that you can choose to kill if you wish. Otherwise, follow the third base line to the bleachers and make you way to disable the radio post. Afterwards follow the bleachers along the outer edge to the machine gunner room along the first base line. Kill the enemy in there and, again, avoid using the mounted gun to prevent several enemies from spawning in. Make you way to right field to exit Shima field, get your grenades ready as 3 enemies will spawn in right when you turn the corner to leave. Kill these enemies and take the sewer exit to leave the field. Break the boxes in the sewer to collect some health.
 
-Exit the sewer and kill the enemy immediately to your left. Exit the rubbled building and head right to collect more health and grenades if needed. Continue on to the building before the church courtyard and make your way to the roof of the building. If you are low on health at this point you can launch grenades over the barrier to avoid being shot, otherwise you can gun down the enemies and tank. You can pickup more health while leaving the building towards the church. In the church there is another save point you can use if needed, otherwise right the bell to the church and make you way to the explosives truck. Stock up on any grenades and health before getting on the truck.
+Exit the sewer and kill the enemy immediately to your left. Exit the rubbled building and head right to collect more health and grenades if needed. Continue on to the building before the church courtyard and make your way to the roof of the building. If you are low on health at this point you can launch grenades over the barrier to avoid being shot, otherwise you can gun down the enemies and tank. You can pick up more health while leaving the building towards the church. In the church there is another save point you can use if needed, otherwise right the bell to the church and make you way to the explosives truck. Stock up on any grenades and health before getting on the truck.
 
 Ideally at this point you have full health and 20 grenades. In this section you are a sitting duck in the back of the truck. You cannot hide behind and cover, you can crouch in hope to avoid any shots. Right off the bat, you need to ricochet a grenade off the wall to blow up the gunner at the start, otherwise he will destroy you. After this the most important thing is to destroy the tank that will be following you, its machine gun and really take your health down fast. Keep throwing grenades behind you towards the tank until it has exploded, the second explosion will complete disable the tank. After this it's a matter of choosing where to throw your remaining grenades. There is a machine gunner after the second turn that you can ricochet a grenade to kill. Prioritize the machine gunners first and then aim for the explosive barrels to help with taking the enemies out. As you progress through this section you will automatically pick up some health. If you are low on health and have no grenades, you can alternate couching and standing up in hopes to avoid being killed.
 
@@ -419,20 +419,19 @@ The Guadalcanal Patch medal and Skeleton Key is unlocked by completing the missi
  - 75% or greater accuracy.
  - 49 or fewer hits taken.
 
-
 https://www.youtube.com/watch?v=F5oa8bz1wJY
 
 **Bonus Objective 1: Generator Destroyed**
 
-The generator is located in the area just after existing the last tunnel. The muscic in this area changes to a more combat themed tune. The generator ican be destroyed by using the mounted gun in the truck or by destroying nearby explosive barrels.
+The generator is located in the area just after existing the last tunnel. The music in this area changes to a more combat themed tune. The generator can be destroyed by using the mounted gun in the truck or by destroying nearby explosive barrels.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/0af22145-9ddf-49b6-b73d-9468ef51fcb1">
 
 <br><br>
 
-**Bonus Objective 2: Intelligense Documents Collected (5/5)**
+**Bonus Objective 2: Intelligence Documents Collected (5/5)**
 
-Throughout the map there are 5 intellegence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
 - Documents 1
   - At the beginning of the mission, get off the boat at the first chance you get. Follow the path to the end where you reach the bunker, killing all enemies in your way. Inside the bunker is the first set of documents.
   - <img align="center" width="400" src="https://github.com/user-attachments/assets/43f6b12d-1773-41b0-ac98-ac36762a7a43">
@@ -440,7 +439,7 @@ Throughout the map there are 5 intellegence documents that need to all be collec
   - After everyone gets off the boat and navigates up the path, you will be ambushed by the enemy. Make your around the ambush into the bunker to find the second set of documents.
   - <img align="center" width="400" src="https://github.com/user-attachments/assets/d0996760-4588-4eb5-a838-2b7261acd919">
 - Documents 3
-  - After taking the path between the two guard towers, the next area contians a crane and two buildings. Go inside the lager of the two buildings to find the third set of documents laying on one of the beds.
+  - After taking the path between the two guard towers, the next area contains a crane and two buildings. Go inside the lager of the two buildings to find the third set of documents laying on one of the beds.
   - <img align="center" width="400" src="https://github.com/user-attachments/assets/6cf064b1-4f60-4773-9833-7b1968dc3bcc">
 - Documents 4
   - Before the entrance to the last tunnel, there is yet another bunker. Inside this bunker is the fourth set of documents.
@@ -458,7 +457,7 @@ Throughout the map there are 5 intellegence documents that need to all be collec
 _Find the Film Canister to unlock the Valor In History for Midnight Raid on Guadalcanal._
 </pre></big>
 
-Take the path between the two guard towers to the area with the crane. Jump up on the back of the crane and walkl up the arm. At the end of the arm you'll fine the first File Canister.
+Take the path between the two guard towers to the area with the crane. Jump up on the back of the crane and walk up the arm. At the end of the arm, you'll find the first File Canister.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/8ae67146-6f00-4407-ba2e-d182b4eb93be">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/42b18c0d-7eec-4104-bf44-98703fb09a64">
@@ -498,7 +497,7 @@ Take the path across from the two guard towers to the ares with the second Film 
 _Use the Skeleton Key to unlock the Guad Native multiplayer skin in Midnight Raid on Guadalcanal._
 </pre></big>
 
-You can find a skin in that huge last building before the ammo depot.
+After the areas with the generator you'll run into the final building that you have to enter. Downstairs in one of the northmost rooms your locate the chest containing the Guad Native multiplayer skin. Use the Skeleton Key to open it.
 
 #### Ammo Saver
 
@@ -508,6 +507,8 @@ You can find a skin in that huge last building before the ammo depot.
 [Midnight Raid on Guadalcanal - Ammo Saver (10)](https://retroachievements.org/achievement/253008)
 _Complete Midnight Raid on Guadalcanal on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
+
+Not much to say here other than play it like you would other ones...
 
 https://www.youtube.com/watch?v=CnGtbUH-S1g
 
@@ -530,12 +531,7 @@ _Complete Pistol Pete Showdown on normal or greater difficulty._
 _Complete Pistol Pete Showdown on hard difficulty._
 </pre></big>
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280540.png">
-
-<big><pre>
-[Pistol Pete Showdown - Ammo Saver (10)](https://retroachievements.org/achievement/253009)
-_Complete Pistol Pete Showdown on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
-</pre></big>
+#### Machete
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280545.png">
 
@@ -544,6 +540,12 @@ _Complete Pistol Pete Showdown on normal or greater difficulty without taking an
 _Find the Machete in Pistol Pete Showdown._
 </pre></big>
 
+Kind of the same thing as above, although go around the back of the hut, 
+and you will see a little crawl space. Crawl under, and you will see the 
+Machete.
+
+#### American Campaign Medal
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280551.png">
 
 <big><pre>
@@ -551,50 +553,69 @@ _Find the Machete in Pistol Pete Showdown._
 _Receive the American Campaign medal in Pistol Pete Showdown._
 </pre></big>
 
-**Machete**
-    Kind of the same thing as above, although go around the back of the hut, 
-    and you will see a little crawl space. Crawl under, and you will see the 
-    Machete.
+The American Campaign medal and Skeleton Key is unlocked by completing the mission with the following conditions met:
+ - Both bonus objectives have been complete.
+ - 75% or greater accuracy.
+ - 49 or fewer hits taken.
 
 **Bonus Objectives**
-    Bonus objective one: Storm the Howitzer
-    Bonus objective two: Save Harrison
 
-**Film Canister Locations**
+**Bonus Objective 1: Storm Pack Howitzer Emplacement**
+Blow up the tank
+
+**Bonus Objective 2: Harrison Saved**
+press action on Harrison on the final bridge
+
+#### Film Canisters
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280560.png">
 
 <big><pre>
 [Mortar Breaks Everything (3)](https://retroachievements.org/achievement/253029)
 _Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._
 </pre></big>
+
+Film canister 1: In the area with the howitzer, use it to blow up the big rock in front of you. If will explode, and leave you only the film canister to pick up.
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280568.png">
 
 <big><pre>
 [Secret Within the Caves (3)](https://retroachievements.org/achievement/253037)
 _Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._
 </pre></big>
-           Film canister 1: In the area with the howitzer, use it to blow up
-                            the big rock in front of you. If will explode, and
-                            leave you only the film canister to pick up.
-           Film canister 2: Find this one next to the second Pistol Pete gun.
 
-**Cheat Location**: Men With Hats
+Film canister 2: On the ground before the last gun
+
+#### Cheat: Men With Hats
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280584.png">
 
 <big><pre>
 [Men With Hats (5)](https://retroachievements.org/achievement/253053)
 _Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete Showdown._
 </pre></big>
+
 The entrenching tool is used very near the save point after the river with the 2 Machine gun nest. There's a pile of dirt in that small passage leading to the save point.
 
-**Multiplayer Skin Location**: Lt. Harrison
+#### Multiplayer Skin: Lt. Harrison
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280576.png">
 
 <big><pre>
 [Lt. Harrison (5)](https://retroachievements.org/achievement/253045)
 _Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._
 </pre></big>
+
 You'll find the skin in the POW camp. It's in the biggest hut.
+
+#### Ammo Saver
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280540.png">
+
+<big><pre>
+[Pistol Pete Showdown - Ammo Saver (10)](https://retroachievements.org/achievement/253009)
+_Complete Pistol Pete Showdown on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 ---
 
