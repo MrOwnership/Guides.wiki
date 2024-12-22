@@ -35,6 +35,9 @@ Included are multiple videos for each mission showing the Hard mode, Service Med
 
 ### Mission 1: Day of Infamy
 
+
+![image](https://github.com/user-attachments/assets/bde40b8c-d318-490e-b1bb-15510be0e1c3)
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280529.png">
 
 <big><pre>
@@ -148,6 +151,8 @@ Follow the guide into the Barber room. Inside, locate a chest containing the Nav
 
 ### Mission 2: Pearl Harbor
 
+![image](https://github.com/user-attachments/assets/4568a6f5-6301-42c9-b68a-df68f3ef8268)
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280530.png">
 
 <big><pre>
@@ -186,6 +191,8 @@ Shooting down 20 planes is very easy, you can get that without even trying. Shoo
 ---
 
 ### Mission 3: Fall of the Philippines
+
+![image](https://github.com/user-attachments/assets/dfff36bb-bd5c-4744-9895-a620232e10cf)
 
 - Repair tank
 - Get first canister
@@ -324,6 +331,8 @@ https://www.youtube.com/watch?v=sGcJ-1x1IoA
 ---
 
 ### Mission 4: Midnight Raid on Guadalcanal
+
+![image](https://github.com/user-attachments/assets/583d3cf6-ab5d-4e93-a845-16675a31b9bd)
 
 https://www.youtube.com/watch?v=winL0qlkNgs
 
@@ -520,6 +529,8 @@ https://www.youtube.com/watch?v=CnGtbUH-S1g
 
 ### Mission 5: Pistol Pete Showdown
 
+![image](https://github.com/user-attachments/assets/13ae749a-a57e-441b-8e93-3ad834b3a181)
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280533.png">
 
 <big><pre>
@@ -620,6 +631,8 @@ _Complete Pistol Pete Showdown on normal or greater difficulty without taking an
 ---
 
 ### Mission 6: Singapore Sling
+
+![image](https://github.com/user-attachments/assets/19db9808-dbe4-4f2d-ac26-2345333e9858)
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280534.png">
 
