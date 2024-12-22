@@ -321,6 +321,8 @@ https://www.youtube.com/watch?v=sGcJ-1x1IoA
 
 ### Mission 4: Midnight Raid on Guadalcanal
 
+https://www.youtube.com/watch?v=winL0qlkNgs
+
 
 - Get off at boart first point
   - Missing this will miss the 1st document
@@ -417,6 +419,9 @@ The Guadalcanal Patch medal and Skeleton Key is unlocked by completing the missi
  - 75% or greater accuracy.
  - 49 or fewer hits taken.
 
+
+https://www.youtube.com/watch?v=F5oa8bz1wJY
+
 **Bonus Objective 1: Generator Destroyed**
 
 The generator is located in the area just after existing the last tunnel. The muscic in this area changes to a more combat themed tune. The generator ican be destroyed by using the mounted gun in the truck or by destroying nearby explosive barrels.
@@ -503,6 +508,8 @@ You can find a skin in that huge last building before the ammo depot.
 [Midnight Raid on Guadalcanal - Ammo Saver (10)](https://retroachievements.org/achievement/253008)
 _Complete Midnight Raid on Guadalcanal on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
+
+https://www.youtube.com/watch?v=CnGtbUH-S1g
 
 ---
 
