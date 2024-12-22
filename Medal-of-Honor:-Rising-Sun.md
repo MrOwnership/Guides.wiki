@@ -1,60 +1,39 @@
-Couple things to not on how this game and the set works.
-- Each mission (expect for mission 2: Pearl Harbor) has the following achievements
-    - Complete the mission on Normal+
-    - Complete the mission on Hard
-    - Complete the mission without shooting.
-        - Mission 1 excluded as well
-        - This excludes and specialty mounted weapons and grenades 
-    - Collect the Medal for the mission
-        - This is done by achieving certain conditions
-    - Collect both film Canisters
-    - Unlock the multiplayer skin
-        - This is done on a second play of the mission after the skeleton key is collected.
-            - Can't remember how this is done.
-    - Unlock the hidden cheat
-        - This is typically using the entrenching tool on a specific item
-- Each multiplayer map (9) has two achievements
-    - FFA
-    - TDM
-- Collect the Machete
-    - This is used to chop down sections revealing different passages through maps or even access to reels
-    - Collected in the Midnight Raid on Guadalcanal mission (I think)
-- Collect the Entrenching Tool (Shovel)
-    - Similar to the machete, needed get certain things
-        - Needed to get the machete
-    - Needed to unlock all cheats (I think)
-    - In Search of Yamashita's Gold
+This guide will cover each mission in detail going over the location of all collectables, completion of bonus objectives as well as the needed thresholds to unlock the missions Service Medal. I've included numerous playthrough videos for each mission as well as several pictures to help with finding items.
 
+Couple things to note about the game, its missions, and its collectables.
+- Mission 2 is unique compared to the other missions. The mission is the only full an autoscroller misison, while it contains bonus objectives it does not contain any other collectables like the other missions. As such, this mission has several less achievements compared to the others.
+- In order to receive the Service Medal (and Skeleton Key) for any given mission, you must complete all bonus objectives (yellow) and complete the level with a specific threshold met for accuracy and hits taken. Mission 1 and 2 are the only exceptions, those only have bonus objective requirements. All bonus objectives and thresholds are detailed in the sections below.
+- The Skeleton Key is used to open a hidden chest in each mission. Each chest contains a multiplayer skin.
+- There are two tools that are collected in later missions that can help with completing missions easier, collecting Film Canisters, and unlocking cheat codes. These are the **Machete** and **Entrenching Tool**.
+- Each mission contains two hidden Film Canisters that unlock a Valor In History and Storyboard extra on the main menu. Some of these Film Canisters can be collected on first paythroughs of a mission, while others may require the Machete before being able to collect.
+- Each mission contains a hidden cheat code. This can be unlocked by using the ENtrenching Tool on a specific location in the mission.
 
-Bonus Objectives will be displayed in Yellow on the pause menu objectives screen
+While I provide videos and pictures throughout this guid, I found it useful to get a birds eye view of the maps and where some items are located. This [GameFAQs ASCII Map Guide](https://gamefaqs.gamespot.com/ps2/589715-medal-of-honor-rising-sun/faqs/27309) has been really help to visualize and simplify some of the more convoluted maps. Note that some of these maps are not completely accurate, I've found a few errors with where they state items are located.
 
-Skeleton Key
-- Complete Bonus Objectives
-- and complete level with all gold stars (this could be like 75%+ accuracy or other things.)
-
-
-The entrenching tool is need for all cheats
-The skeleton for the specific level is needed for the multiplayer skin for that level.
-
-
-This guide is organized into the missions that are completed. Each section (mission) going over the basics of the map and how to unlock all the achievements for this mission. 
-
-
-
-ASCII Maps with some key item locations.
-https://gamefaqs.gamespot.com/ps2/589715-medal-of-honor-rising-sun/faqs/27309
+General Tips:
+- Play on Hard mode, it's not all that much harder than Normal mode and you won't need to complete the missions another time to unlock the Hard mode achievements.
+- Grenades can easily take out large groups of enemies.
+- Your melee attacks are one hit kills.
+- Service Medals Tips
+  - These are going to be tough, play through the mission and learn which enemies can be avoided.
+  - Often times it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them. The enemy can have really good or really bad accuracy.
+  - Avoid using automatic weapons, they will destroy your accuracy.
+  - Check your accuracy and hits taken on the pause menu.
+  - The mounted machine gunners and hole in ground enemies can easily hit you 5-10 times if you are unlucky. Know where these enemies are and try to get out of sight when they first aggro to you.
+- Ammo Saver Tips
+  - Melee seems to be faster for certain weapons, switch to those weapons right away.
+  - Git gud at aiming your grenades. Grenades will explode on contact and can easily take out a group of enemies.
+  - Don't try to kill every enemy.
+  - There is a lot more health drops than you expect.
 
 ---
 
 ## Single Player
-This section will cover the single player achievements going mission by mission. Each missions section will go over the Bonus Objectives needed to collect the Skeleton Key, the Film Canister locations, Cheat location, and the Multiplayer Skin location. Following this will be a video showing the mission be completed on Hard mode collecting all of these items.
+This section will cover the single player achievements going mission by mission. Each missions section will go over the Bonus Objectives needed to collect the Skeleton Key, the Film Canister locations, Cheat location, and the Multiplayer Skin location.
+
+Included are multiple videos for each mission showing the Hard mode, Service Medal, and Ammo Saver achievements being completed. As well as several screenshots showing the location of all the collectable items. All collectable descriptions have timestamp references to the video for additional guidance and assistance.
 
 ### Mission 1: Day of Infamy
-Day of Infamy marks the beginning of the US' entry into World War II and serves as a quick and easy introductory mission. The path briefly splits at the start but is otherwise highly linear. Players can complete the mission, including all collectibles and bonus objectives, within a few minutes on hard mode with minimal risk of failure.
-
-The video below demonstrates completing the mission on hard mode with all bonus objectives and collectibles.
-
-https://www.youtube.com/watch?v=zC-0_JLly50
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280529.png">
 
@@ -70,6 +49,12 @@ _Complete Day of Infamy on normal or greater difficulty._
 _Complete Day of Infamy on hard difficulty._
 </pre></big>
 
+The unexpected attack by more than 300 Japanese naval aircraft devastated the US Pacific Fleet; 21 ships were badly damaged or sunk, including 8 battleships. The surprised sailors amd Marines fought with the flames and wreckage of their own dying ships and well as the enemy planes.
+
+This introductory mission is as easy as it gets. Make you way through the USS California helping any survivors and collecting any items. Get topside and defend the ship from the Japanese attack.
+
+https://www.youtube.com/watch?v=zC-0_JLly50
+
 #### American Defense Service Medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280547.png">
@@ -84,13 +69,17 @@ The American Defense Service Medal and Skeleton Key is unlocked by completing th
 
 **Bonus Objective 1: Assist Engineer**
 
+_1:05 in the above video_
+
 After ducking under the pipes, locate an engineer struggling to close a large red hatch. Approach the hatch and press X to assist with closing it and complete the objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c">
 
 **Bonus Objective 2: Save Crewman**
 
-After obtaining the fire extinguisher and putting out the initial flames, you’ll notice a door to the left engulfed in flames. Inside, a crewman screams for help. Use the extinguisher to clear the flames at the doorway and inside the room to save the crewman and complete the objective.
+_1:35 in the above video_
+
+After obtaining the fire extinguisher and putting out the initial flames, you'll notice a door to the left engulfed in flames. Inside, a crewman screams for help. Use the extinguisher to clear the flames at the doorway and inside the room to save the crewman and complete the objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/9e2867eb-82e1-4678-b37a-399665541a08">
 
@@ -103,7 +92,9 @@ After obtaining the fire extinguisher and putting out the initial flames, you’
 _Find the Film Canister to unlock the Valor In History for Day of Infamy._
 </pre></big>
 
-Follow the guide through the Barber room into the Post Office. Inside, locate the black netting that can be cut with the Machete. Behind it, you’ll find the Film Canister.
+_0:32 in the above video_
+
+Follow the guide through the Barber room into the Post Office. Inside, locate the black netting that can be cut with the Machete. Behind it, you'll find the Film Canister.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b">
@@ -116,6 +107,8 @@ Follow the guide through the Barber room into the Post Office. Inside, locate th
 [Mail Time (3)](https://retroachievements.org/achievement/253034)
 _Find the Film Canister to unlock the Storyboard for Day of Infamy._
 </pre></big>
+
+_1:45 in the above video_
 
 In the room where you save the crewman from the flames, find the Film Canister around the corner on the floor.
 
@@ -130,6 +123,8 @@ In the room where you save the crewman from the flames, find the Film Canister a
 _Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._
 </pre></big>
 
+_0:48 in the above video_
+
 After meeting the guide, take a left down the hallway instead of following him into the Barber room. Alternatively, if you follow the guide, turn left down the hall after leaving the Post Office to reach the same location. In front of the crewman who gets blasted by steam, locate a vent on the wall. Use the Entrenching Tool on the vent to unlock the Unlimited Ammo cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab">
@@ -143,6 +138,8 @@ After meeting the guide, take a left down the hallway instead of following him i
 _Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._
 </pre></big>
 
+_0:25 in the above video_
+
 Follow the guide into the Barber room. Inside, locate a chest containing the Navy Engineer multiplayer skin. Use the Skeleton Key to open it.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/922ee0ab-2011-474a-ac10-56c1408ee5f8">
@@ -150,8 +147,6 @@ Follow the guide into the Barber room. Inside, locate a chest containing the Nav
 ---
 
 ### Mission 2: Pearl Harbor
-
-https://www.youtube.com/watch?v=QJUMb7E3lCM
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280530.png">
 
@@ -167,6 +162,12 @@ _Complete Pearl Harbor on normal or greater difficulty._
 _Complete Pearl Harbor on hard difficulty._
 </pre></big>
 
+While the attack on Pearl Harbor would be counted as one of history's great tactical victories, it would also rank among one of the greatest strategic mistakes. The devastation united a divided nation and forces immediate entry of the US into the war, whose greater size and industrial capacity led inevitable to Japanese defeat.
+
+The Pearl Harbor mission is one big auto-scroller. The whole time you are gunning down attacking Japanese planes. The mission itself is pretty easy, just keep shooting down the oncoming planes and you'll eventually escort the USS Nevada and complete the mission. The real challenge comes with the bonus objectives.
+
+https://www.youtube.com/watch?v=QJUMb7E3lCM
+
 #### Navy Distinguished Service Medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280548.png">
@@ -176,8 +177,11 @@ _Complete Pearl Harbor on hard difficulty._
 _Receive the Navy Distinguished Service medal in Pearl Harbor._
 </pre></big>
 
-Bonus Objective one: Shoot down 20 planes
-Bonus Objective two: Shoot down 75 planes
+**Bonus Objective 1: Shoot down 20 planes** &  **Bonus Objective 2: Shoot down 75 planes**
+
+_1:03 and 5:05 in the above video_
+
+Shooting down 20 planes is very easy, you can get that without even trying. Shooting down 75 planes is a bit more challenging and will certainly take some attempts. My best advice is to hone in your controls and learn the patterns of the planes: what direction they come from, how many are there, their flying formation. By the time the USS Arizona is bombed you should have about 40 planes shot down. Never stop firing after escorting the USS Nevada, you can still take planes out to get to the 75 count. There are no health pickups in this mission, so I recommend playing this on Normal mode to avoid dying in the later half of the mission.
 
 ---
 
@@ -557,7 +561,7 @@ The American Campaign medal and Skeleton Key is unlocked by completing the missi
  - 49 or fewer hits taken.
 
 **Bonus Objective 1: Storm Pack Howitzer Emplacement**
-Make your way to the howitzer after freeing the prisoners. Us it to destroy the approaching enemies and tank to complete this objective.
+Make your way to the howitzer after freeing the prisoners. Eliminate all the enemies operating the howitzer to complete this objective.
 
 **Bonus Objective 2: Harrison Saved**
 At the very end of the mission, Harrison will be wounded while planting explosives on the bridge. Walk up to him and press X to save him and complete this objective.
@@ -944,6 +948,9 @@ _Receive the Navy Cross medal for receiving all other medals._
 ---
 
 ## Multiplayer
+
+I grew up playing this game on the GameCube and while I enjoyed the single player campaigne I always foudn myself playing multiple with friends and family. The multiplayer in this game allows you to play various game modes with up to 7 other bot players. As a result I felt the set needed achiemevents for playing the great multiplayer modes.
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280589.png">
 
 <big><pre>
