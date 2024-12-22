@@ -1,4 +1,7 @@
 ![image](https://github.com/user-attachments/assets/b854032c-c62e-4747-8bb6-535fe3d8259e)
+<p align="center">
+Guide and Set Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a>
+</p>
 
 This guide will cover each mission in detail going over the location of all collectables, completion of bonus objectives as well as the needed thresholds to unlock the missions Service Medal. I've included numerous playthrough videos for each mission as well as several pictures to help with finding items.
 
@@ -16,6 +19,7 @@ General Tips:
 - Play on Hard mode, it's not all that much harder than Normal mode and you won't need to complete the missions another time to unlock the Hard mode achievements.
 - Grenades can easily take out large groups of enemies.
 - Your melee attacks are one hit kills.
+- Save spots mid mission are allowed, use them if you need to.
 - Service Medals Tips
   - These are going to be tough, play through the mission and learn which enemies can be avoided.
   - Often times it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them. The enemy can have really good or really bad accuracy.
@@ -36,7 +40,6 @@ This section will cover the single player achievements going mission by mission.
 Included are multiple videos for each mission showing the Hard mode, Service Medal, and Ammo Saver achievements being completed. As well as several screenshots showing the location of all the collectable items. All collectable descriptions have timestamp references to the video for additional guidance and assistance.
 
 ### Mission 1: Day of Infamy
-
 
 ![image](https://github.com/user-attachments/assets/bde40b8c-d318-490e-b1bb-15510be0e1c3)
 
@@ -196,19 +199,6 @@ Shooting down 20 planes is very easy, you can get that without even trying. Shoo
 
 ![image](https://github.com/user-attachments/assets/dfff36bb-bd5c-4744-9895-a620232e10cf)
 
-- Repair tank
-- Get first canister
-- Continue to follow tank, go to field, find picture
-- Open center field door
-- Go to right field and get cheat
-- Go down right field hold, follow to get buddha
-- In building with gate, second floor has skin
-- Get second canister behind church
-
-[Insert Description]
-
-https://www.youtube.com/watch?v=1gGw7CqWBsI
-
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280531.png">
 
 <big><pre>
@@ -222,6 +212,12 @@ _Complete Fall of the Philippines on normal or greater difficulty._
 [Fall of the Philippines [Hard] (10)](https://retroachievements.org/achievement/252994)
 _Complete Fall of the Philippines on hard difficulty._
 </pre></big>
+
+US forces on the Philippines were stranded by the Japanese victory at Pearl Harbor. Battle-hardened Japanese troops invaded the islands, forcing the defenders into a retreat that ended in a hopeless siege. Thousands of US and Filipino soldiers were taken captive when US forces surrendered.
+
+The Fall of the Philippines is the first real typical mission in the game. You actually get to run around, complete objectives, fight off some Japanese, and die trying. Overall this mission is pretty straightforward with the objectives and where to go next. There are a couple sections that have split paths that you can choose from. The ending of this level is pretty cool as you are making your way back with the explosives truck. Ultimately your main objective is to locate the explosives truck and use it to destroy the bridge that you start on before Japanese forces can cross it
+
+https://www.youtube.com/watch?v=1gGw7CqWBsI
 
 #### Philippine Defense Medal
 
@@ -239,12 +235,15 @@ The Philippine Defense Medal and Skeleton Key is unlocked by completing the miss
 
 **Bonus Objective 1: Found Commander Shima's Photograph**
 
+_10:26 in the above video_
+
 After reaching Shima field, make your way to the room alongside the 3rd base line where you disable to radio post. In this room is a small box in the corner, break the box to reveal and collect Commander Shima's photograph.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/4ba9f686-a53f-41e7-b0b5-f6d55424ea8e">
 
-
 **Bonus Objective 2: Found Golden Buddha**
+
+_14:35 in the above video_
 
 Exit the Shima field through the grate in right field. Follow it through until you emerge in rubbled building. Near the building exit, there is a large box that can be broken 3 times revealing the Golden Buddha.
 
@@ -259,9 +258,11 @@ Exit the Shima field through the grate in right field. Follow it through until y
 _Find the Film Canister to unlock the Valor In History for Fall of the Philippines._
 </pre></big>
 
+_1:48 in the above video_
+
 After fixing the tank at the start of the mission and breaking through the first barricade, enter the first building on the left side of the road. Inside will be a small box that you can jump on to get onto the second floor. Behind the large box in the corner is the first Film Canister.
 
-<img align="center" width="400" src="https://github.com/user-attachments/assets/6b9fd96a-59e9-4c8f-9668-057e6c76ae02">
+<!-- <img align="center" width="400" src="https://github.com/user-attachments/assets/6b9fd96a-59e9-4c8f-9668-057e6c76ae02"> -->
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ce502e49-0417-4a8c-b9a8-05afec2480db">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/dd6054a1-d0fc-4b38-ba7d-015af7847e2f">
 
@@ -274,11 +275,15 @@ After fixing the tank at the start of the mission and breaking through the first
 _Find the Film Canister to unlock the Storyboard for Fall of the Philippines._
 </pre></big>
 
+_16:50 in the above video_
+
 After reaching the church, you'll find the second Film Canister behind it on the side where the explosives truck is located.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/4a692293-2665-4809-8ebc-7a362f24f00b">
 
 #### Cheat: Silver Bullets
+
+_13:08 in the above video_
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280582.png">
 
@@ -292,6 +297,8 @@ In Shima field at the far end of right field there is a dark pile of dirt. Use t
 <img align="center" width="400" src="https://github.com/user-attachments/assets/3463c500-157d-4657-91dd-c51655fe63a7">
 
 #### Multiplayer Skin: "Gunnie" Lauton
+
+_15:20 in the above video_
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280574.png">
 
@@ -313,7 +320,7 @@ After leaving Shima field, enter the building that has the locked gate to the ch
 _Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
-Welcome to the fist mission with an `Ammo Saver` achievement. As mentioned above, most of these are all pretty similar in how to approach them. Switch to the fastest melee weapon, don't try to kill every enemy, use grenades, and go fast. Save spots can be used to retry sections with invalidating the achievement.
+Welcome to the fist mission with an `Ammo Saver` achievement. Most of these are all pretty similar in how to approach them. Switch to the fastest melee weapon, don't try to kill every enemy, use grenades, and go fast. Save spots can be used to retry sections with invalidating the achievement. You are generally not going to play the mission much different than you normally would, but here is my write up on some tips and a video showing my run of the achievement.
 
 Upon entering the first area, switch to the M1 Garand and throw a grenade to the right to kill the 3 oncoming enemies while moving left to melee the single enemy on that side. Make you way to the tank cogwheel and repair the tank. There are a couple health pickups on the left side if you take too much damage. Follow the tank as it goes through the streets keeping as much out of sight from the enemies with the higher ground while taking out the ground level enemies with either melee or grenades. When you reach the area with the four buildings in the middle of the square be sure to defeat all enemies on the ground, you can hide and wait for your friendly tank to catch up. When your tank stops and the next objective is initiated, several more enemies will spawn in. Take these out as necessary and collect any necessary health and grenade pickups before proceeding.
 
@@ -325,10 +332,7 @@ Exit the sewer and kill the enemy immediately to your left. Exit the rubbled bui
 
 Ideally at this point you have full health and 20 grenades. In this section you are a sitting duck in the back of the truck. You cannot hide behind and cover, you can crouch in hope to avoid any shots. Right off the bat, you need to ricochet a grenade off the wall to blow up the gunner at the start, otherwise he will destroy you. After this the most important thing is to destroy the tank that will be following you, its machine gun and really take your health down fast. Keep throwing grenades behind you towards the tank until it has exploded, the second explosion will complete disable the tank. After this it's a matter of choosing where to throw your remaining grenades. There is a machine gunner after the second turn that you can ricochet a grenade to kill. Prioritize the machine gunners first and then aim for the explosive barrels to help with taking the enemies out. As you progress through this section you will automatically pick up some health. If you are low on health and have no grenades, you can alternate couching and standing up in hopes to avoid being killed.
 
-If all that is hard to follow, here is my video on hard mode completing this achievement. It doesn't exactly follow the guidance above, if anything I played more dangerously, but it will give the general idea of how I approached certain situation in the mission.
-
 https://www.youtube.com/watch?v=sGcJ-1x1IoA
-
 
 ---
 
