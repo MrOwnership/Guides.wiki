@@ -345,7 +345,7 @@ https://www.youtube.com/watch?v=sGcJ-1x1IoA
 
 Guadalcanal, a small island in the Solomon chain, became a critical battlefield for control of the Pacific; Japanese planes based there could cut the Allied supply chain to Australia. A small US force invaded the island under cover of night and faced their enemy for the first time in dense jungle and hostile terrain.
 
-This is my least favorite mission. It's super dark, enemies pop out of their holes all over the place, the bonus objective is easy to miss, and the are multiple branching paths with dense jungle making it easy to get lost or miss a critical path. Have no fear, we'll get through it. This mission starts you off in a boat riding upstream along the canal. There are two drop-off points, with the first being optional. Always take the first drop-off, it give you access to one of the bonus objective documents and you can eliminate enemies on land, which is much easier. Throughout this mission you are ambushed by enemies hidden in the ground as well as machine gunners in camouflaged bunkers. Most of these you can just go around the side and eliminate the enemies. All the split paths lead to the ending, however, if you are going for the optional objectives you will have to do some backtracking as this is the first mission that involves collecting multiple items to satisfy a bonus objective. Certain paths are much easier than other, but your goal remains the same, infiltrate the Japanese and destroy their supplies.
+This is my least favorite mission. It's super dark, enemies pop out of their holes all over the place, the bonus objective is easy to miss, and the are multiple branching paths with dense jungle making it easy to get lost. Have no fear, we'll get through it. This mission starts you off in a boat riding upstream along the canal. There are two drop-off points, with the first being optional. Always take the first drop-off, it give you access to one of the bonus objective documents and you can eliminate enemies on land, which is much easier. Throughout this mission you are ambushed by enemies hidden in the ground as well as machine gunners in camouflaged bunkers. Most of these you can just go around the side and eliminate the enemies. All the split paths lead to the ending, however, if you are going for the optional objectives you will have to do some backtracking as this is the first mission that involves collecting multiple items to satisfy a bonus objective. Certain paths are much easier than other, but your goal remains the same, infiltrate the Japanese and destroy their supplies.
 
 https://www.youtube.com/watch?v=winL0qlkNgs
 
@@ -433,6 +433,8 @@ Take the path between the two guard towers to the area with the crane. Jump up o
 <img align="center" width="400" src="https://github.com/user-attachments/assets/8ae67146-6f00-4407-ba2e-d182b4eb93be">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/42b18c0d-7eec-4104-bf44-98703fb09a64">
 
+<br><br>
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280567.png">
 
 <big><pre>
@@ -458,7 +460,7 @@ _Use the Entrenching Tool to unlock the Bullet Shield cheat code in Midnight Rai
 
 _9:00 in the above video_
 
-Take the path across from the two guard towers to the ares with the second Film Canister. On the side of the building there is a pile of dirt that leads underneath to the tunnel. Use the Entrenching Tool on the dirt pile to unlock the Bullet Shield cheat.
+Take the path across from the two guard towers to the area with the second Film Canister. On the side of the building there is a pile of dirt that leads underneath to the tunnel. Use the Entrenching Tool on the dirt pile to unlock the Bullet Shield cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/0b83dc3e-55e9-434c-8388-0274c48cdf8e">
 
@@ -497,73 +499,6 @@ Continue down this path and keep left, this it not the path we took in the video
 
 Before entering the last building, 3-4 enemies will spawn in. If you have grenades, toss them towards the two explosive barrels and run up to melee any remaining enemies. Make your way into the house and upstairs taking out the enemies in your way. You don't need to kill all the enemies in the downstairs. There are multiple health drops in the upstairs section if you need them. Make your way downstairs and out into the ammo depot. With full life, it's pretty safe to just make a run to the big machine gun, using it to take out the ammo depot, all the approaching enemies, and the tank. Afterwards, run around to refill on missing health and make your way to the final section. Hop in the trench, take hold of the machine gun, and get ready for the final assault. Prioritize taking out the swordsman as they approach you. If they get by, get off the gun and melee them. They can kill you very fast without you realizing it. You have a safety health pack in the trench if you need it and you cannot get out once you jump in. Other than that, take out the rest of the enemies and collect your achievement.
 
-
-- Get off at boat first point
-  - Missing this will miss the 1st document
-  - Follow trail to end and get documents in the hut (1/5)
-- Get back on boat until you are forced off
-- Follow trail to the ambush
-  - Follow the side around and defeat all the enemies
-  - Get the documents in the hut and mow down some japs. (2/5)
-- Go into the open caves behind the hut
-  - Save Point on left
-- Exit cave and go either way
-  - Right seems a little easier, but both lead to same place
-- Follow path until you reach truck.
-  - Kill all enemies
-  - Using gun on truck will span in more
-  - Just beforer the truck on the left is a bush you can cut with the machete if you have it
-    - Has health and the T-11 SMG in it.
-- Continue on down the path untill you reach the guard towers
-  - Another save point before you get here
-- Take LEFT and go through path between the towers.
-  - If you go right you can circle back aboud the other way to get the document and film canister.
-  - This seciton has a crane and two buildings.
-    - The large building on the left has docs on the bed (3/5)
-    - Climb on the crane arm to get film canister
-  - Follow path through gate
-    - At the big rock with be a split
-      - LEFT
-        - Bush you can cut - ammo and nades behind it
-          - For some reason this unlocks the guad native skin NEED TO FIX
-        - Save point in rock 
-        - will eventually lead to open area with hut gunner and path leading back to previous un explored parts
-        - Hut will have docs in it (4/5)
-        - tunnel behind hut
-          - Will explore later after backtracking
-      - RIGHT
-        - This splits again between two paths
-        - lets backtrack to the guard towers and take the other path
-- Circle back to guard tower and take the right path.
-  - In the next room there will be a wall-less building
-    - On the first floor, behind the boxes, you acan jump up a minimaze to get a film canister
-    - On side of building, you can use entrenching tool to dig up dirt and get Bullet shield.
-      - Follow this path afterwards then go left after killing the japs in the tunnel
-  - In the next area, there is a large building.
-    - Nothing in the building
-    - Go around the back of the building and save the POW.
-      - He will cut you a new path. Follow the path and go through the tunnel
-        - Save Point in here as well.
-      - go right after exiting the tunnel
-- Now we are back at the hut that we backtracked from
-  - At this point we found 4/5 docs, the cheat, and both film reels
-- From here it's all linear paths
-- Follow tunnel behind the hut to the next open area
-  - The first building will have a mounted gun in a truck.
-    - You need to use this to shoot at the generator in the building acress to destroy it and get bonus objective.
-- Follow the path forward and enter the next building
-  - bottom floor has skin chest.
-  - go upstairs and back down the other stais to exit on the other side of the building
-    - Last docs are on bed upstairs (5/5)
-- Exit the building and go left to the depot
-  - Run to the right side of the delpot and get in the giant gun
-    - Destroy the dlpot on the right side and then any enemies and the tank that will show up
-  - Exit the gun, run around and collect any needed health and then continues to the last seciton of the mission.
-- Get on the mounted guna nd mow down some enemies until the end cutscene plays.
-  - Don't let any swordsman get by, they do a lot of damaqge
-    - There is health in the pit with you, so you can get off the gun and heal a bit
-
-
 https://www.youtube.com/watch?v=CnGtbUH-S1g
 
 ---
@@ -579,13 +514,18 @@ https://www.youtube.com/watch?v=CnGtbUH-S1g
 _Complete Pistol Pete Showdown on normal or greater difficulty._
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280533.png">
 
 <big><pre>
 [Pistol Pete Showdown [Hard] (10)](https://retroachievements.org/achievement/252998)
 _Complete Pistol Pete Showdown on hard difficulty._
 </pre></big>
+
+{intro}
+
+{desc}
+
+https://www.youtube.com/watch?v=XC5_rwMPDrs
 
 #### Machete
 
@@ -597,6 +537,8 @@ _Find the Machete in Pistol Pete Showdown._
 </pre></big>
 
 The machete can finally be collected and used throughout the other missions. After clearing out all the enemies in the area with the 3 tied up prisoners, make your way to the back of the largest building. Crouch down and go under the building to collect the Machete.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/e4057025-d959-4acc-a163-50a9aaea4155">
 
 #### American Campaign Medal
 
@@ -612,11 +554,17 @@ The American Campaign medal and Skeleton Key is unlocked by completing the missi
  - 75% or greater accuracy.
  - 49 or fewer hits taken.
 
+https://www.youtube.com/watch?v=a3jKsMdNYS4
+
 **Bonus Objective 1: Storm Pack Howitzer Emplacement**
 Make your way to the howitzer after freeing the prisoners. Eliminate all the enemies operating the howitzer to complete this objective.
 
+<img align="center" width="400" src="https://github.com/user-attachments/assets/49ffd0be-71aa-4155-b452-afa450c8da4d">
+
 **Bonus Objective 2: Harrison Saved**
 At the very end of the mission, Harrison will be wounded while planting explosives on the bridge. Walk up to him and press X to save him and complete this objective.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/7eac8e20-fd26-4c34-ac6f-8d7d0e6672a1">
 
 #### Film Canisters
 
@@ -627,7 +575,11 @@ At the very end of the mission, Harrison will be wounded while planting explosiv
 _Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._
 </pre></big>
 
-Make your way to the howitzer after freeing the prisoners. Us it to destroy the large bloack rock in the middle of the area. The first Film Canister will be left in place of the exploded rock.
+Make your way to the howitzer after freeing the prisoners. Us it to destroy the large black rock in the middle of the area. The first Film Canister will be left in place of the exploded rock.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/ff5b83a5-dffe-4182-8c7e-a862227bdded">
+
+<br><br>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280568.png">
 
@@ -636,7 +588,9 @@ Make your way to the howitzer after freeing the prisoners. Us it to destroy the 
 _Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._
 </pre></big>
 
-Film canister 2: On the ground before the last gun
+After you blow up the seconds gun, follow the tunnel forward until the very end before it starts going up to the second level. At the base of these ramps is the second Film Canister.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/84bd33d5-c50e-4a8c-90be-8d9355f157e9">
 
 #### Cheat: Men With Hats
 
@@ -647,7 +601,9 @@ Film canister 2: On the ground before the last gun
 _Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete Showdown._
 </pre></big>
 
-The entrenching tool is used very near the save point after the river with the 2 Machine gun nest. There's a pile of dirt in that small passage leading to the save point.
+After securing the howitzer and continuing on with the mission you will come across a small stream with machine gunners on both sides. Just after this on the right side is a path that leads to a save point. On the ground next to the save point is a pile of dirt. Use the Entrenching Tool on the dirt pile to unlock the Bullet Shield cheat.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/3f2e613a-0751-40dc-8dd0-a49bdce26d89">
 
 #### Multiplayer Skin: Lt. Harrison
 
@@ -658,7 +614,9 @@ The entrenching tool is used very near the save point after the river with the 2
 _Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._
 </pre></big>
 
-In the area with the 3 tied up prosoners, make your way into the largest building. The chest containing the Lt. Harrison multiplayer skin will be in there. Use the Skeleton Key to open it.
+In the area with the 3 tied up prisoners, make your way into the largest building. The chest containing the Lt. Harrison multiplayer skin will be in there. Use the Skeleton Key to open it.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/40121d13-7f96-44a8-ad69-1c168419ba71">
 
 #### Ammo Saver
 
@@ -668,6 +626,10 @@ In the area with the 3 tied up prosoners, make your way into the largest buildin
 [Pistol Pete Showdown - Ammo Saver (10)](https://retroachievements.org/achievement/253009)
 _Complete Pistol Pete Showdown on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
+
+{how to}
+
+The video for Ammo Saver is the same as the first one in this section. Shows that this isn't all that difficult if it was completed with the other "beat the mission" achievements.
 
 ---
 
@@ -705,8 +667,8 @@ _Receive the Marine Corps Expeditionary medal in Singapore Sling._
 </pre></big>
 
 **Bonus Objectives**
-    Bonus objective one: Save 3 P.O.W
-    Bonus Objective 2 - 3 pieces of Evidence
+    Bonus objective 1: Save 3 P.O.W
+    Bonus Objective 2: 3 pieces of Evidence
 
 **Film Canister Locations**
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280561.png">
@@ -722,16 +684,17 @@ _Find the Film Canister to unlock the Valor In History for Singapore Sling._
 [Darkness Reveals A Prize (3)](https://retroachievements.org/achievement/253038)
 _Find the Film Canister to unlock the Storyboard for Singapore Sling._
 </pre></big>
-           Film canister 1: Once you are on your own in the city, you should
-                            find a small house on a 4 street intersection. 
-                            It's the last intersection before you meet Bromley.
-                            So, if you see him in front of you, telling you to
-                            follow him, you should head back. In the house is 
-                            a tunnel that leads to a storage room.
-                            The film canister is on one of the tables.
-           Film canister 2: Right after you've met Bromley, he will lead you
-                            downstairs, into a cellar or something. The film
-                            canister is on the table right under the stairs.
+
+Film canister 1: Once you are on your own in the city, you should
+                find a small house on a 4 street intersection. 
+                It's the last intersection before you meet Bromley.
+                So, if you see him in front of you, telling you to
+                follow him, you should head back. In the house is 
+                a tunnel that leads to a storage room.
+                The film canister is on one of the tables.
+Film canister 2: Right after you've met Bromley, he will lead you
+                downstairs, into a cellar or something. The film
+                canister is on the table right under the stairs.
 
 **Cheat Location**: Achilles Head
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280585.png">
@@ -810,15 +773,15 @@ _Find the Film Canister to unlock the Valor In History for In Search of Yamashit
 _Find the Film Canister to unlock the Storyboard for In Search of Yamashita's Gold._
 </pre></big>
 
-           Film canister 1: It's near a machine gun at the back of a whole
-                            area full of machine guns. This is the area where
-                            one of the machine guns is in a ruin on a small
-                            hill covering the area. BONUS OBJECTIVE 1 is here
-                            also. If you still aren't sure, this is the area
-                            before the crash site.
-           Film canister 2: After the meditation yard full of rocks, you will
-                            find a room on your left with SAKE barrel 3 in it.
-                            The film canister is here to.
+   Film canister 1: It's near a machine gun at the back of a whole
+                    area full of machine guns. This is the area where
+                    one of the machine guns is in a ruin on a small
+                    hill covering the area. BONUS OBJECTIVE 1 is here
+                    also. If you still aren't sure, this is the area
+                    before the crash site.
+   Film canister 2: After the meditation yard full of rocks, you will
+                    find a room on your left with SAKE barrel 3 in it.
+                    The film canister is here to.
 
 **Cheat Location**: Invisible Soldiers
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280586.png">
@@ -890,13 +853,13 @@ _Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai.
 _Find the Film Canister to unlock the Valor In History for A Bridge on the River Kwai._
 </pre></big>
 
-           Film canister 1: After the mission start, instead of moving ahead,  
-                            turn around. Use the machete to open a secret 
-                            passage. Kill some enemies and use action 
-                            to swing into a secret cave where inside you can 
-                            find the first canister and a T-11 LMG.
-           Film canister 2: On top of the train. You need to go back up on top
-                            of the train before the 3rd tanker.
+   Film canister 1: After the mission start, instead of moving ahead,  
+                    turn around. Use the machete to open a secret 
+                    passage. Kill some enemies and use action 
+                    to swing into a secret cave where inside you can 
+                    find the first canister and a T-11 LMG.
+   Film canister 2: On top of the train. You need to go back up on top
+                    of the train before the 3rd tanker.
 
 **Cheat Location**: Perfectionist Mode
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280587.png">
@@ -967,10 +930,10 @@ _Find the Film Canister to unlock the Valor In History for Supercarrier Sabotage
 _Find the Film Canister to unlock the Storyboard for Supercarrier Sabotage._
 </pre></big>
 
-           Film canister 1: On the same room where the immortality bonus 
-                            is located.
-           Film canister 2: Beside the table close to the third Imperial 
-                            Order. (After being held captive)
+Film canister 1: On the same room where the immortality bonus 
+            is located.
+Film canister 2: Beside the table close to the third Imperial 
+            Order. (After being held captive)
 
 **Cheat Location**: Immortality
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280588.png">
@@ -1003,7 +966,7 @@ _Receive the Navy Cross medal for receiving all other medals._
 
 ## Multiplayer
 
-I grew up playing this game on the GameCube and while I enjoyed the single player campaigne I always foudn myself playing multiple with friends and family. The multiplayer in this game allows you to play various game modes with up to 7 other bot players. As a result I felt the set needed achiemevents for playing the great multiplayer modes.
+I grew up playing this game on the GameCube and while I enjoyed the single player campaign I always found myself playing multiplayer with friends and family. The multiplayer in this game allows you to play various game modes with up to 7 other bot players. As a result I felt the set needed achievements for playing the great multiplayer modes.
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280589.png">
 
@@ -1012,7 +975,6 @@ I grew up playing this game on the GameCube and while I enjoyed the single playe
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Battleship Raiders. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280589.png">
 
 <big><pre>
@@ -1020,7 +982,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Battleship Raiders. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280590.png">
 
 <big><pre>
@@ -1028,7 +989,6 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Bat
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Shima Field. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280590.png">
 
 <big><pre>
@@ -1036,7 +996,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Shima Field. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280591.png">
 
 <big><pre>
@@ -1044,7 +1003,6 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Shi
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Marauders at Midnight. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280591.png">
 
 <big><pre>
@@ -1052,7 +1010,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Marauders at Midnight. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280592.png">
 
 <big><pre>
@@ -1060,7 +1017,6 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Mar
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Solomon Showdown. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280592.png">
 
 <big><pre>
@@ -1068,7 +1024,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Solomon Showdown. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280593.png">
 
 <big><pre>
@@ -1076,7 +1031,6 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Sol
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Death in the Orient. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280593.png">
 
 <big><pre>
@@ -1084,7 +1038,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Death in the Orient. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280594.png">
 
 <big><pre>
@@ -1092,7 +1045,6 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Dea
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Calumpit Chaos. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280594.png">
 
 <big><pre>
@@ -1100,7 +1052,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Calumpit Chaos. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280595.png">
 
 <big><pre>
@@ -1108,7 +1059,6 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Cal
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Idol Assault. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280595.png">
 
 <big><pre>
@@ -1116,7 +1066,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Idol Assault. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280596.png">
 
 <big><pre>
@@ -1124,7 +1073,6 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Ido
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Boxcar Brawl. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280596.png">
 
 <big><pre>
@@ -1132,7 +1080,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Boxcar Brawl. [Unlimited Kill Limit]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280597.png">
 
 <big><pre>
@@ -1140,13 +1087,9 @@ _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Box
 _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round against four 4 star bots on Hanger Havoc. [Unlimited Kill Limit & Friendly Fire on]_
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280597.png">
 
 <big><pre>
 [Hanger Havoc [Free For All] (5)](https://retroachievements.org/achievement/253075)
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Hanger Havoc. [Unlimited Kill Limit]_
 </pre></big>
-
-    
-
