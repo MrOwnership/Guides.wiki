@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/b854032c-c62e-4747-8bb6-535fe3d8259e)
+
 This guide will cover each mission in detail going over the location of all collectables, completion of bonus objectives as well as the needed thresholds to unlock the missions Service Medal. I've included numerous playthrough videos for each mission as well as several pictures to help with finding items.
 
 Couple things to note about the game, its missions, and its collectables.
