@@ -540,9 +540,7 @@ _Complete Pistol Pete Showdown on hard difficulty._
 _Find the Machete in Pistol Pete Showdown._
 </pre></big>
 
-Kind of the same thing as above, although go around the back of the hut, 
-and you will see a little crawl space. Crawl under, and you will see the 
-Machete.
+The machete can finally be collected and used throughout the other missions. After clearing out all the enemies in the area with the 3 tied up prisoners, make your way to the back of the largest building. Crouch down and go under the building to collect the Machete.
 
 #### American Campaign Medal
 
@@ -558,13 +556,11 @@ The American Campaign medal and Skeleton Key is unlocked by completing the missi
  - 75% or greater accuracy.
  - 49 or fewer hits taken.
 
-**Bonus Objectives**
-
 **Bonus Objective 1: Storm Pack Howitzer Emplacement**
-Blow up the tank
+Make your way to the howitzer after freeing the prisoners. Us it to destroy the approaching enemies and tank to complete this objective.
 
 **Bonus Objective 2: Harrison Saved**
-press action on Harrison on the final bridge
+At the very end of the mission, Harrison will be wounded while planting explosives on the bridge. Walk up to him and press X to save him and complete this objective.
 
 #### Film Canisters
 
@@ -575,7 +571,7 @@ press action on Harrison on the final bridge
 _Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._
 </pre></big>
 
-Film canister 1: In the area with the howitzer, use it to blow up the big rock in front of you. If will explode, and leave you only the film canister to pick up.
+Make your way to the howitzer after freeing the prisoners. Us it to destroy the large bloack rock in the middle of the area. The first Film Canister will be left in place of the exploded rock.
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280568.png">
 
@@ -606,7 +602,7 @@ The entrenching tool is used very near the save point after the river with the 2
 _Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._
 </pre></big>
 
-You'll find the skin in the POW camp. It's in the biggest hut.
+In the area with the 3 tied up prosoners, make your way into the largest building. The chest containing the Lt. Harrison multiplayer skin will be in there. Use the Skeleton Key to open it.
 
 #### Ammo Saver
 
