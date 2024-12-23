@@ -6,21 +6,21 @@ Guide and Set Created by <a href="https://retroachievements.org/user/MrOwnership
 This guide will cover each mission in detail going over the location of all collectables, completion of bonus objectives as well as the needed thresholds to unlock the missions Service Medal. I've included numerous playthrough videos for each mission as well as several pictures to help with finding items.
 
 Couple things to note about the game, its missions, and its collectables.
-- Mission 2 is unique compared to the other missions. The mission is the only full an autoscroller misison, while it contains bonus objectives it does not contain any other collectables like the other missions. As such, this mission has several less achievements compared to the others.
+- Mission 2 is unique compared to the other missions. The mission is the only full an autoscroller mission, while it contains bonus objectives it does not contain any other collectables like the other missions. As such, this mission has several less achievements compared to the others.
 - In order to receive the Service Medal (and Skeleton Key) for any given mission, you must complete all bonus objectives (yellow) and complete the level with a specific threshold met for accuracy and hits taken. Mission 1 and 2 are the only exceptions, those only have bonus objective requirements. All bonus objectives and thresholds are detailed in the sections below.
 - The Skeleton Key is used to open a hidden chest in each mission. Each chest contains a multiplayer skin.
 - There are two tools that are collected in later missions that can help with completing missions easier, collecting Film Canisters, and unlocking cheat codes. These are the **Machete** and **Entrenching Tool**.
 - Each mission contains two hidden Film Canisters that unlock a Valor In History and Storyboard extra on the main menu. Some of these Film Canisters can be collected on first paythroughs of a mission, while others may require the Machete before being able to collect.
 - Each mission contains a hidden cheat code. This can be unlocked by using the Entrenching Tool on a specific location in the mission.
 
-While I provide videos and pictures throughout this guid, I found it useful to get a birds eye view of the maps and where some items are located. This [GameFAQs ASCII Map Guide](https://gamefaqs.gamespot.com/ps2/589715-medal-of-honor-rising-sun/faqs/27309) has been really help to visualize and simplify some of the more convoluted maps. Note that some of these maps are not completely accurate, I've found a few errors with where they state items are located.
+While I provide videos and pictures throughout this guide, I found it useful to get a birds eye view of the maps and where some items are located. This [GameFAQs ASCII Map Guide](https://gamefaqs.gamespot.com/ps2/589715-medal-of-honor-rising-sun/faqs/27309) has been really help to visualize and simplify some of the more convoluted maps. Note that some of these maps are not completely accurate, I've found a few errors with where they state items are located.
 
 General Tips:
 - Play on Hard mode, it's not all that much harder than Normal mode and you won't need to complete the missions another time to unlock the Hard mode achievements.
 - Grenades can easily take out large groups of enemies.
 - Your melee attacks are one hit kills.
 - Save spots mid mission are allowed, use them if you need to.
-- Service Medals Tips
+- Service Medal Tips
     - These are going to be tough, play through the mission and learn which enemies can be avoided.
     - Often times it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them. The enemy can have really good or really bad accuracy.
     - Avoid using automatic weapons, they will destroy your accuracy.
@@ -32,6 +32,9 @@ General Tips:
     - Git gud at aiming your grenades. Grenades will explode on contact and can easily take out a group of enemies.
     - Don't try to kill every enemy.
     - There is a lot more health drops than you expect.
+
+
+TODO: in ground enemies  are called foxhole enemies
 
 ---
 
@@ -236,6 +239,8 @@ The Philippine Defense Medal and Skeleton Key is unlocked by completing the miss
  - 75% or greater accuracy.
  - 99 or fewer hits taken.
 
+With a 99 or fewer hit requirement, this Service Medal is pretty straightforward to get. It's shown off in the video above.
+
 **Bonus Objective 1: Found Commander Shima's Photograph**
 
 _10:26 in the above video_
@@ -395,7 +400,7 @@ The generator is located in the area just after exiting the last tunnel. The mus
 
 **Bonus Objective 2: Intelligence Documents Collected (5/5)**
 
-Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+Throughout the map there are 5 intelligence documents that need to all be collected. The first document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
 - Documents 1
     - _1:50 in the above video_
     - At the beginning of the mission, get off the boat at the first chance you get. Follow the path to the end where you reach the bunker, killing all enemies in your way. Inside the bunker is the first set of documents.
@@ -428,7 +433,7 @@ _Find the Film Canister to unlock the Valor In History for Midnight Raid on Guad
 
 _7:12 in the above video_
 
-Take the path between the two guard towers to the area with the crane. Jump up on the back of the crane and walk up the arm. At the end of the arm, you'll find the first File Canister.
+Take the path between the two guard towers to the area with the crane. Jump up on the back of the crane and walk up the arm. At the end of the arm, you'll find the first Film Canister.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/8ae67146-6f00-4407-ba2e-d182b4eb93be">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/42b18c0d-7eec-4104-bf44-98703fb09a64">
@@ -444,7 +449,7 @@ _Find the Film Canister to unlock the Storyboard for Midnight Raid on Guadalcana
 
 _8:50 in the above video_
 
-Take the path across from the two guard towers to the area with the Bullet Shield cheat. Go behind all the boxes on the first floor of the building and jump on them until you revela the path to the second film canister on the second floor.
+Take the path across from the two guard towers to the area with the Bullet Shield cheat. Go behind all the boxes on the first floor of the building and jump on them until you reveal the path to the second Film Canister on the second floor.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/e3da9008-24d1-4d4a-8f7b-90dc08d399c4">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/1fb9fcdf-9501-4f2e-baac-234bea0189fb">
@@ -495,7 +500,7 @@ Start off by taking the optional drop-off point from the boat. You would rather 
 
 May your way through the tunnel and take the right path when exiting, there are less enemies here. Make your way to the truck and take out the enemies here. I usually just toss a couple grenades and one on the truck to take the gunner out as well. As you press forward a few more enemies will pop out Infront and behind you, you can choose to deal with them as you like depending on your health. Recommend at least killing the enemies in front so they don't gun you down as you run past them. Continue on until you reach the area with the two guard towers. Take out the enemy on the hill to the right and then toss some grenades tot eh couple enemies between the towers. Make your way down the path between the two towers to the area with the crane, there will be a handful of enemies here that I recommend taking out. Pickup any needed health afterwards, collecting the Film Canister and dropping into the truck has a large health pickup as well.
 
-Continue down this path and keep left, this it not the path we took in the videos above, but it has much less enemies. You'll eventually make your way to an open area with a bunker in the distance, Guess what? It's another ambush. Keep to the right side and make your way around to the back entrance to the bunker, taking out the couple enemies in the way. Gun down any remaining enemies from the bunker, collect any needed health, and make your way into the tunnel right behind the bunker. From here you path to the end of the game is fully linear. Exit the tunnel and turn into the first garage and melee the two enemies in there. Jump onto the truck and mow down any Japanese enemies that start running towards you. Some of thes enemies spawn in regardless of if you use the gun, so it's better to use it to take them all out. Afterwards make your way to the final building and section of the mission.
+Continue down this path and keep left, this it not the path we took in the videos above, but it has much less enemies. You'll eventually make your way to an open area with a bunker in the distance, Guess what? It's another ambush. Keep to the right side and make your way around to the back entrance to the bunker, taking out the couple enemies in the way. Gun down any remaining enemies from the bunker, collect any needed health, and make your way into the tunnel right behind the bunker. From here you path to the end of the game is fully linear. Exit the tunnel and turn into the first garage and melee the two enemies in there. Jump onto the truck and mow down any Japanese enemies that start running towards you. Some of these enemies spawn in regardless of if you use the gun, so it's better to use it to take them all out. Afterwards make your way to the final building and section of the mission.
 
 Before entering the last building, 3-4 enemies will spawn in. If you have grenades, toss them towards the two explosive barrels and run up to melee any remaining enemies. Make your way into the house and upstairs taking out the enemies in your way. You don't need to kill all the enemies in the downstairs. There are multiple health drops in the upstairs section if you need them. Make your way downstairs and out into the ammo depot. With full life, it's pretty safe to just make a run to the big machine gun, using it to take out the ammo depot, all the approaching enemies, and the tank. Afterwards, run around to refill on missing health and make your way to the final section. Hop in the trench, take hold of the machine gun, and get ready for the final assault. Prioritize taking out the swordsman as they approach you. If they get by, get off the gun and melee them. They can kill you very fast without you realizing it. You have a safety health pack in the trench if you need it and you cannot get out once you jump in. Other than that, take out the rest of the enemies and collect your achievement.
 
@@ -521,7 +526,7 @@ _Complete Pistol Pete Showdown on normal or greater difficulty._
 _Complete Pistol Pete Showdown on hard difficulty._
 </pre></big>
 
-{intro}
+{in game intro text}
 
 {desc}
 
@@ -627,9 +632,21 @@ In the area with the 3 tied up prisoners, make your way into the largest buildin
 _Complete Pistol Pete Showdown on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
-{how to}
+The starting area is pretty empty and the entire left side can be ignored. Take the right path and kill the couple enemies in your way until you reach the machine gunner. Use the machine gun to take out the approaching enemies to enable the NPC dialog. If you are low on health there are a couple health pickups behind the machine gun. Listen to the NPC dialog and go through the tunnel to reach the area with the 3 prisoners. In this area you can chuck a grenade just in front of the prisoners to take out 3 enemies. After which you can rush the area and take out all the enemies. If you take the left path around the large building you can pretty easily sneak up on the remaining enemies. Collect any needed health and cut free the prisoners to listen to the dialog.
 
-The video for Ammo Saver is the same as the first one in this section. Shows that this isn't all that difficult if it was completed with the other "beat the mission" achievements.
+Rush through the bombed fence section and keep left, there is a hidden path that can be cut with the machete that leads straight to the howitzer, avoiding multiple enemies. Follow the path to the open area and chuck a couple grenades over the rock on the left towards the howitzer. Rush the howitzer and take out any remaining enemies. Use the howitzer to take out the rushing enemies on both the left and right, as well as the approaching tank. There a tons of health pick ups in this section, you should leave with full health.
+
+The next couple areas pickup in difficulty as you trek through the jungle and into the caves. Lots of enemies, machine gunners, and foxholes in the way. Continue on until you reach the first stream, there is a machine gunner on each side, though neither one is really any threat. The closer guy is tough to take out with a grenade because of the angle, but you can chuck one towards him and then charge forward for the melee kill. On your way you can toss a grenade across the stream to the other enemies to take them out. Walk across the bridge and use the machine gun to take out the 4-5 enemies that will run into the area. There is a save point on the right after the machine guns if you need it.
+
+The next section until you get to the caves is pretty packed with enemies. There will be enemies up high and down low that will be constantly firing at you. Best advice I can give is to take your time, try to get the high ground when you can so you can take cover easier and go grenade heavy. Make your way through the path until you reach the waterfall, here there is one enemy on the high route and a bunch on the ground level. You'll need to take out a couple of the ground level enemies first with grenades before taking the high ground. From there you can chuck grenades to kill the rest of the enemies as well as the 4-5 that are blocking your path forward. There is a health pack at the base of the waterfall, as well as several others dropped by the enemies that you can pickup. When you are ready, make your way forward into the tunnels.
+
+The tunnels aren't too bad, but there are a couple sections that can kill you quick if you aren't ready. Follow the tunnel path to the location of the fist artillery gun and melee the enemies in your way. As you approach the gun be ready as there are half a dozen enemies that spawn in. Pop your head in and toss a couple grenades take most of them out. There is a save point here with a med pack that you can take. When ready, blow up the gun. Afterwards, two enemies will come through the open door, easy melee kills. The next section has a bridge in an open area with several enemies, you can avoid most of them by dropping off to the right and going through the exit.
+
+At this point you'll be outside again and there will be 3 enemies on the other side of the canyon shooting you. You can take cover behind some boxes and try to grenade the enemies, but you will only be able to grenade the ground level one. Rush across the bridge, collect and health on the ground and take out the last two enemies on the stairs. Proceed up the stairs towards the bunker entrance hugging the left side of the map to avoid being gunned down. You can toss a couple grenades in if you have them, otherwise wait for Harrison to blow the door open. Through the door is the second artillery gun, there are about 5 enemies in here, so chuck in some grenades  to take them out. After the gun explodes it will open another door leading to another tunnel path. There are a lot of enemies on this path, one after the other. You can easily be killed here if you are not careful. If you are feeling risky, you can run through and melee the enemies one by one, otherwise keep your distance and take them out slowly with grenades. There a lots of breakable boxes here for health drops. Continue through the cave, taking out the enemies in your way until you reach the final artillery gun. As usual, there will be multiple enemies here, take them out with grenades.
+
+With the final artillery gun destroyed, you can make your way to the final area. If you want you can take out the couple enemies in front of the bridge, other you can very easily just run across and take cover behind one of the boxes and wait for the mission to complete.
+
+The Ammo Saver achievement is completed in the first video of this mission section. Reference that video for how I completed this achievement.
 
 ---
 
@@ -652,12 +669,46 @@ _Complete Singapore Sling on normal or greater difficulty._
 _Complete Singapore Sling on hard difficulty._
 </pre></big>
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280541.png">
+- Kill 11 enemies with Welrod easily at beginning.
+    - Can use machete on generate if you want
+    - enemies in this mission are shockingly blind when you are crouching
+        - most kills can be done completely stealth
+- Get on rickshaw
+- crash
+- go back left way for a couple more stealth kills
+- Reach square
+- crough around to get more stealth kills
+- bottom left building has vent on bottom floor for cheat
+- middle left building has a POW for bonus obj (1/3)
+- right garage has film canister
+- Reach Bromly with
+    - ~54 kills
+    - 1 canister
+    - 1 POW
+    - Cheat
+- Let bullet sponge bromly take 1000 shots while you snipe from the top
+- Film canister right under the entrance
+- follow bromley to stop the car
+- take Kandlers uniform
+- continues to the rooftops
+- save POS (2/3)
+- enter room and save last POW (3/3)
+- Get in car
+- follow path to room where bromley breaks into and start killing japs
+- Grab slide deck from table
+- Escape through kitchen
+    - Grab evidence on table right in there (1/3)
+- go through bar
+    - pick up evidence on bartop. Looks like clipboard (2/3)
+- Go down hallway
+    - Third door on left has cheat
+    - third door on right has final evidence (3/3)
+        - Don't go out to balcany or it will trigger end of mission
+- End mission
 
-<big><pre>
-[Singapore Sling - Ammo Saver (10)](https://retroachievements.org/achievement/253010)
-_Complete Singapore Sling on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
-</pre></big>
+
+
+#### Marine Corps Expeditionary medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280552.png">
 
@@ -666,17 +717,35 @@ _Complete Singapore Sling on normal or greater difficulty without taking any sho
 _Receive the Marine Corps Expeditionary medal in Singapore Sling._
 </pre></big>
 
+The Marine Corps Expeditionary medal and Skeleton Key is unlocked by completing the mission with the following conditions met:
+ - Both bonus objectives have been complete.
+ - 75% or greater accuracy.
+ - 49 or fewer hits taken.
+
 **Bonus Objectives**
     Bonus objective 1: Save 3 P.O.W
     Bonus Objective 2: 3 pieces of Evidence
 
-**Film Canister Locations**
+**Bonus Objective 1: Save POW (3/3)**
+
+Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+
+**Bonus Objective 2: Evidence Documents Collected (3/3)**
+
+Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+
+#### Film Canisters
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280561.png">
 
 <big><pre>
 [A Hidden Path Leads to Riches (3)](https://retroachievements.org/achievement/253030)
 _Find the Film Canister to unlock the Valor In History for Singapore Sling._
 </pre></big>
+
+In the first town square, there is a set of garage doors, one open and one not. Go through the open door and follow the path to the room. Go up the ramp to find the first Film Canister
+
+<br><br>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280569.png">
 
@@ -685,18 +754,9 @@ _Find the Film Canister to unlock the Valor In History for Singapore Sling._
 _Find the Film Canister to unlock the Storyboard for Singapore Sling._
 </pre></big>
 
-Film canister 1: Once you are on your own in the city, you should
-                find a small house on a 4 street intersection. 
-                It's the last intersection before you meet Bromley.
-                So, if you see him in front of you, telling you to
-                follow him, you should head back. In the house is 
-                a tunnel that leads to a storage room.
-                The film canister is on one of the tables.
-Film canister 2: Right after you've met Bromley, he will lead you
-                downstairs, into a cellar or something. The film
-                canister is on the table right under the stairs.
+After meeting up with Bromley he will take you underground. In the room with all the enemies, go down the stairs and turn around. The second Film Canister will be sitting on the table.
 
-**Cheat Location**: Achilles Head
+#### Cheat : Achilles Head
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280585.png">
 
 <big><pre>
@@ -705,7 +765,7 @@ _Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sl
 </pre></big>
 After your buggy crashes and your in the city, Let Tanaka talk to the soldiers and continue straight until to the hotel gates where a jap jumps out the door of a noodle restaurant on the left, Go through the restaurant, to the street on the other side, follow the path to a door where a staircase is and an Air vent at the foot of the stair case is, Use the entrenching tool on the Air vent. Alternate: Depends which way you do this but there's a small bridge on the top floor between the building where the first prisoner is being held and another building. In that other building is a flight of stairs leading down to a street with a big pile of crates. At the bottom of the stairs is a broken 'air' vent - that's what you're looking for.
 
-**Multiplayer Skin Location**: Colonel Kandler
+#### Multiplayer Skin: Colonel Kandler
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280577.png">
 
 <big><pre>
@@ -713,6 +773,15 @@ After your buggy crashes and your in the city, Let Tanaka talk to the soldiers a
 _Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._
 </pre></big>
 This one can be found in the room after the kitchen in the hotel.
+
+#### Ammo Saver
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280541.png">
+
+<big><pre>
+[Singapore Sling - Ammo Saver (10)](https://retroachievements.org/achievement/253010)
+_Complete Singapore Sling on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 ---
 
