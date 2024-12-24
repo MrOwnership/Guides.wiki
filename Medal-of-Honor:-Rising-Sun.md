@@ -559,6 +559,8 @@ The American Campaign medal and Skeleton Key is unlocked by completing the missi
  - 75% or greater accuracy.
  - 49 or fewer hits taken.
 
+This one can be a little tricky in some places. As long as you have relatively good aim you won't have much of an issue getting 75% accuracy. Use the M1 Garand throughout the entire mission for best results. The real challenge here is taking less than 50 hits. There are multiple areas in this mission that are stuffed with enemies can easy tack on 10 hits if you are not careful. Knowing where to take cover and carefully aiming your grenades is key to unlocking the Service Medal for this mission. The bonus objectives are very easy to get along the way, so they aren't adding any additional difficulty to the run. I will want that it's possible to despawn Harrison after the final artillery gun has been blown up. Not sure how it happens, but it happened in my video playthrough above. The video below shows my run unlocking this achievement.
+
 https://www.youtube.com/watch?v=a3jKsMdNYS4
 
 **Bonus Objective 1: Storm Pack Howitzer Emplacement**
@@ -730,9 +732,21 @@ The Marine Corps Expeditionary medal and Skeleton Key is unlocked by completing 
 
 Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
 
+<img align="center" width="400" src="https://github.com/user-attachments/assets/3bdc8665-b72b-4b78-add1-7507dd20250b">
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/f18e4f32-57a2-4092-8148-95f67e6fa94a">
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/cf5335db-0535-485c-b1b1-8f11402113e3">
+
 **Bonus Objective 2: Evidence Documents Collected (3/3)**
 
 Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/b343d35b-83a1-4944-bba6-298674d74ec1">
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/d9df9831-3701-4cba-adfb-b7ef52e994c8">
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/5f06bc78-c325-4934-af29-0d44cf514402">
 
 #### Film Canisters
 
@@ -745,6 +759,8 @@ _Find the Film Canister to unlock the Valor In History for Singapore Sling._
 
 In the first town square, there is a set of garage doors, one open and one not. Go through the open door and follow the path to the room. Go up the ramp to find the first Film Canister
 
+<img align="center" width="400" src="https://github.com/user-attachments/assets/74df2275-073a-45bf-9098-839bcba75b4e">
+
 <br><br>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280569.png">
@@ -756,6 +772,8 @@ _Find the Film Canister to unlock the Storyboard for Singapore Sling._
 
 After meeting up with Bromley he will take you underground. In the room with all the enemies, go down the stairs and turn around. The second Film Canister will be sitting on the table.
 
+<img align="center" width="400" src="https://github.com/user-attachments/assets/ba2bb827-8f39-4302-9f10-a10d25440719">
+
 #### Cheat : Achilles Head
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280585.png">
 
@@ -765,6 +783,8 @@ _Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sl
 </pre></big>
 After your buggy crashes and your in the city, Let Tanaka talk to the soldiers and continue straight until to the hotel gates where a jap jumps out the door of a noodle restaurant on the left, Go through the restaurant, to the street on the other side, follow the path to a door where a staircase is and an Air vent at the foot of the stair case is, Use the entrenching tool on the Air vent. Alternate: Depends which way you do this but there's a small bridge on the top floor between the building where the first prisoner is being held and another building. In that other building is a flight of stairs leading down to a street with a big pile of crates. At the bottom of the stairs is a broken 'air' vent - that's what you're looking for.
 
+<img align="center" width="400" src="https://github.com/user-attachments/assets/dec87861-4276-4b19-a6f1-ff717f2c1d2e">
+
 #### Multiplayer Skin: Colonel Kandler
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280577.png">
 
@@ -773,6 +793,8 @@ After your buggy crashes and your in the city, Let Tanaka talk to the soldiers a
 _Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._
 </pre></big>
 This one can be found in the room after the kitchen in the hotel.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/84180339-a8b0-473f-a365-ea98d8523bc1">
 
 #### Ammo Saver
 
