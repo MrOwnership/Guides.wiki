@@ -400,7 +400,7 @@ The generator is located in the area just after exiting the last tunnel. The mus
 
 **Bonus Objective 2: Intelligence Documents Collected (5/5)**
 
-Throughout the map there are 5 intelligence documents that need to all be collected. The first document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+Throughout the mission there are 5 intelligence documents that need to all be collected. The first document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
 - Documents 1
     - _1:50 in the above video_
     - At the beginning of the mission, get off the boat at the first chance you get. Follow the path to the end where you reach the bunker, killing all enemies in your way. Inside the bunker is the first set of documents.
@@ -695,7 +695,7 @@ _Complete Singapore Sling on hard difficulty._
 - continues to the rooftops
 - save POS (2/3)
 - enter room and save last POW (3/3)
-- Get in car
+- Get in car to go to hotel
 - follow path to room where bromley breaks into and start killing japs
 - Grab slide deck from table
 - Escape through kitchen
@@ -705,7 +705,7 @@ _Complete Singapore Sling on hard difficulty._
 - Go down hallway
     - Third door on left has cheat
     - third door on right has final evidence (3/3)
-        - Don't go out to balcany or it will trigger end of mission
+        - Don't go out to balcony or it will trigger end of mission
 - End mission
 
 
@@ -724,29 +724,37 @@ The Marine Corps Expeditionary medal and Skeleton Key is unlocked by completing 
  - 75% or greater accuracy.
  - 49 or fewer hits taken.
 
-**Bonus Objectives**
-    Bonus objective 1: Save 3 P.O.W
-    Bonus Objective 2: 3 pieces of Evidence
+**Bonus Objective 1: POW Rescued (3/3)**
 
-**Bonus Objective 1: Save POW (3/3)**
+Throughout the first section of the mission there are 3 POWs that need to be saved. The first one can easily be missed if you don't explore enough while the last two you will naturally save as you progress in the mission. Below are the 3 POW locations in the order that you will come across them:
+- POW 1
+    - _8:40 in the above video_
+    - After your rickshaw crashes and you make your way to the large town square. Assuming you enter the square from the south, on the top floor of the the building on the far west will be a small room where the first POW is being held captive. Enter the room to save the POW.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/3bdc8665-b72b-4b78-add1-7507dd20250b">
+- POW 2
+    - _16:45 in the above video_
+    - After the following Bromley and taking Colonel Kandler's uniform, you will take to the rooftops. The 4th rooftop that you move to will have the second POW that you can save. You can't miss this POW as you progress through the mission.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/f18e4f32-57a2-4092-8148-95f67e6fa94a">
+- POW 3
+    - _17:55 in the above video_
+    - At the end of the rooftop section you will enter a small building. In the first room are two enemies and in the following hallway on the right is the third and final POW. Rescue him to complete the bonus objective.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/cf5335db-0535-485c-b1b1-8f11402113e3">
 
-Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
+**Bonus Objective 2: Additional Evidence Collected (3/3)**
 
-<img align="center" width="400" src="https://github.com/user-attachments/assets/3bdc8665-b72b-4b78-add1-7507dd20250b">
-
-<img align="center" width="400" src="https://github.com/user-attachments/assets/f18e4f32-57a2-4092-8148-95f67e6fa94a">
-
-<img align="center" width="400" src="https://github.com/user-attachments/assets/cf5335db-0535-485c-b1b1-8f11402113e3">
-
-**Bonus Objective 2: Evidence Documents Collected (3/3)**
-
-Throughout the map there are 5 intelligence documents that need to all be collected. The fist document can be missed, but the other can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
-
-<img align="center" width="400" src="https://github.com/user-attachments/assets/b343d35b-83a1-4944-bba6-298674d74ec1">
-
-<img align="center" width="400" src="https://github.com/user-attachments/assets/d9df9831-3701-4cba-adfb-b7ef52e994c8">
-
-<img align="center" width="400" src="https://github.com/user-attachments/assets/5f06bc78-c325-4934-af29-0d44cf514402">
+Throughout the second section of the mission there are 3 pieces of additional evidence that need to be collected. They can very easily be missed if you are not careful when looing for them. You can backtrack to get them all if any are missed when you reach the end of the mission. Below are the 3 additional evidence locations in the order that you will come across them:
+- Additional Evidence 3
+    - _21:00 in the above video_
+    - After reaching the hotel and being caught as an imposter, you must escape through the downstairs kitchen. Sitting on the left side of the first table in the kitchen are the first set of additional evidence.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/b343d35b-83a1-4944-bba6-298674d74ec1">
+- Additional Evidence 3
+    - _21:30 in the above video_
+    - After making your way through the kitchen, you will proceed upstairs to a bar area. In the middle of the bar top is the second set of additional evidence.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/d9df9831-3701-4cba-adfb-b7ef52e994c8">
+- Additional Evidence 3
+    - _22:05 in the above video_
+    - After exiting the bar down the hallway, there is a room that open to the left and right. The room on the right leads to the end of the mission. Just before leaving the room to go onto the balcone is a footrest with the final set of additional evidence.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/5f06bc78-c325-4934-af29-0d44cf514402">
 
 #### Film Canisters
 
@@ -756,6 +764,8 @@ Throughout the map there are 5 intelligence documents that need to all be collec
 [A Hidden Path Leads to Riches (3)](https://retroachievements.org/achievement/253030)
 _Find the Film Canister to unlock the Valor In History for Singapore Sling._
 </pre></big>
+
+_12:05 in the above video_
 
 In the first town square, there is a set of garage doors, one open and one not. Go through the open door and follow the path to the room. Go up the ramp to find the first Film Canister
 
@@ -770,6 +780,8 @@ In the first town square, there is a set of garage doors, one open and one not. 
 _Find the Film Canister to unlock the Storyboard for Singapore Sling._
 </pre></big>
 
+_13:50 in the above video_
+
 After meeting up with Bromley he will take you underground. In the room with all the enemies, go down the stairs and turn around. The second Film Canister will be sitting on the table.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ba2bb827-8f39-4302-9f10-a10d25440719">
@@ -781,6 +793,8 @@ After meeting up with Bromley he will take you underground. In the room with all
 [Achilles Head (5)](https://retroachievements.org/achievement/253054)
 _Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sling._
 </pre></big>
+_7:55 in the above video_
+
 After your buggy crashes and your in the city, Let Tanaka talk to the soldiers and continue straight until to the hotel gates where a jap jumps out the door of a noodle restaurant on the left, Go through the restaurant, to the street on the other side, follow the path to a door where a staircase is and an Air vent at the foot of the stair case is, Use the entrenching tool on the Air vent. Alternate: Depends which way you do this but there's a small bridge on the top floor between the building where the first prisoner is being held and another building. In that other building is a flight of stairs leading down to a street with a big pile of crates. At the bottom of the stairs is a broken 'air' vent - that's what you're looking for.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/dec87861-4276-4b19-a6f1-ff717f2c1d2e">
@@ -792,6 +806,9 @@ After your buggy crashes and your in the city, Let Tanaka talk to the soldiers a
 [Colonel Kandler (5)](https://retroachievements.org/achievement/253046)
 _Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._
 </pre></big>
+
+_21:50 in the above video_
+
 This one can be found in the room after the kitchen in the hotel.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/84180339-a8b0-473f-a365-ea98d8523bc1">
