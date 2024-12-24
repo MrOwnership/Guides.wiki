@@ -67,6 +67,8 @@ This introductory mission is as easy as it gets. Make you way through the USS Ca
 
 https://www.youtube.com/watch?v=zC-0_JLly50
 
+\* Time references in this section refer to this video
+
 #### American Defense Service Medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280547.png">
@@ -181,6 +183,8 @@ While the attack on Pearl Harbor would be counted as one of history's great tact
 The Pearl Harbor mission is one big auto-scroller. The whole time you are gunning down attacking Japanese planes. The mission itself is pretty easy, just keep shooting down the oncoming planes and you'll eventually escort the USS Nevada and complete the mission. The real challenge comes with the bonus objectives.
 
 https://www.youtube.com/watch?v=QJUMb7E3lCM
+
+\* Time references in this section refer to this video
 
 #### Navy Distinguished Service Medal
 
@@ -532,6 +536,8 @@ _Complete Pistol Pete Showdown on hard difficulty._
 
 https://www.youtube.com/watch?v=XC5_rwMPDrs
 
+\* Time references in this section refer to this video
+
 #### Machete
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280545.png">
@@ -709,6 +715,7 @@ _Complete Singapore Sling on hard difficulty._
 - End mission
 
 
+\* Time references in this section refer to this video
 
 #### Marine Corps Expeditionary medal
 
