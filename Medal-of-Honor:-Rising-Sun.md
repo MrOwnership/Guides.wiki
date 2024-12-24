@@ -599,7 +599,7 @@ Make your way to the howitzer after freeing the prisoners. Us it to destroy the 
 _Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._
 </pre></big>
 
-After you blow up the seconds gun, follow the tunnel forward until the very end before it starts going up to the second level. At the base of these ramps is the second Film Canister.
+After you blow up the second artillery gun, follow the tunnel forward until the very end before it starts going up to the second level. At the base of these ramps is the second Film Canister.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/84bd33d5-c50e-4a8c-90be-8d9355f157e9">
 
@@ -1082,6 +1082,11 @@ _Receive the Navy Cross medal for receiving all other medals._
 ---
 
 ## Multiplayer
+
+
+Dogan is the best character.
+<img src="https://github.com/user-attachments/assets/b0b70b29-7dba-4c8a-9e37-6568b9b6d47d">
+
 
 I grew up playing this game on the GameCube and while I enjoyed the single player campaign I always found myself playing multiplayer with friends and family. The multiplayer in this game allows you to play various game modes with up to 7 other bot players. As a result I felt the set needed achievements for playing the great multiplayer modes.
 
