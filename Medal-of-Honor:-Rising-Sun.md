@@ -274,8 +274,6 @@ _1:48 in the above video_
 
 After fixing the tank at the start of the mission and breaking through the first barricade, enter the first building on the left side of the road. Inside will be a small box that you can jump on to get onto the second floor. Behind the large box in the corner is the first Film Canister.
 
-<!-- <img align="center" width="400" src="https://github.com/user-attachments/assets/6b9fd96a-59e9-4c8f-9668-057e6c76ae02"> -->
-<img align="center" width="400" src="https://github.com/user-attachments/assets/ce502e49-0417-4a8c-b9a8-05afec2480db">
 <img align="center" width="400" src="https://github.com/user-attachments/assets/dd6054a1-d0fc-4b38-ba7d-015af7847e2f">
 
 <br><br>
@@ -731,6 +729,10 @@ The Marine Corps Expeditionary medal and Skeleton Key is unlocked by completing 
  - 75% or greater accuracy.
  - 49 or fewer hits taken.
 
+Even though you don't get grenades in this mission, this Service Medal is one of the easier ones. The first half of this mission can be played very stealthy and with the combination of the one shot kill Welrod you can rack up a high accuracy with a small hit count. This will give you some cushion for the second half, where you only have an automated weapon and, again, no grenades. The bonus objectives in this mission are all very easy to get, 5 of the 6 tasks being in the direct path of the completing the mission, with 1 POW that you need to go out of your way to save.
+
+The Service Medal achievement is completed in the first video of this mission section. Reference that video for how I completed this achievement.
+
 **Bonus Objective 1: POW Rescued (3/3)**
 
 Throughout the first section of the mission there are 3 POWs that need to be saved. The first one can easily be missed if you don't explore enough while the last two you will naturally save as you progress in the mission. Below are the 3 POW locations in the order that you will come across them:
@@ -774,7 +776,7 @@ _Find the Film Canister to unlock the Valor In History for Singapore Sling._
 
 _12:05 in the above video_
 
-In the first town square, there is a set of garage doors, one open and one not. Go through the open door and follow the path to the room. Go up the ramp to find the first Film Canister
+Upon entering the main city square, if you continue to move forward you will see an open garage on the right side. In here you can take the small path underground to a storage room with a few enemies in it. In this room there is a small ramp to an upper section. The first Film Canister is located in this section on the ground.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/74df2275-073a-45bf-9098-839bcba75b4e">
 
@@ -789,7 +791,7 @@ _Find the Film Canister to unlock the Storyboard for Singapore Sling._
 
 _13:50 in the above video_
 
-After meeting up with Bromley he will take you underground. In the room with all the enemies, go down the stairs and turn around. The second Film Canister will be sitting on the table.
+After meeting up with Bromley he will take you to an underground section. In the room with all the enemies, go down the stairs and turn around. The second Film Canister will be sitting on the table.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ba2bb827-8f39-4302-9f10-a10d25440719">
 
@@ -802,7 +804,7 @@ _Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sl
 </pre></big>
 _7:55 in the above video_
 
-After your buggy crashes and your in the city, Let Tanaka talk to the soldiers and continue straight until to the hotel gates where a jap jumps out the door of a noodle restaurant on the left, Go through the restaurant, to the street on the other side, follow the path to a door where a staircase is and an Air vent at the foot of the stair case is, Use the entrenching tool on the Air vent. Alternate: Depends which way you do this but there's a small bridge on the top floor between the building where the first prisoner is being held and another building. In that other building is a flight of stairs leading down to a street with a big pile of crates. At the bottom of the stairs is a broken 'air' vent - that's what you're looking for.
+After your rickshaw crashes and you make your way to the large town square. Assuming you enter the square from the south, make your way to the south-west most building. After entering the building on the ground floor, at the base of the stairs is a broken air vent. Use the Entrenching Tool on the air vent to unlock the Achilles Head cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/dec87861-4276-4b19-a6f1-ff717f2c1d2e">
 
@@ -816,7 +818,7 @@ _Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapor
 
 _21:50 in the above video_
 
-This one can be found in the room after the kitchen in the hotel.
+Towards the end of the mission after exiting the bar area. Continue down the hallway and take the 3rd door on the left. The chest containing the Colonel Kandler multiplayer skin will be in there. Use the Skeleton Key to open it.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/84180339-a8b0-473f-a365-ea98d8523bc1">
 
