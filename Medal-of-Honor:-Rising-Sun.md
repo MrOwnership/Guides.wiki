@@ -34,7 +34,7 @@ General Tips:
     - There is a lot more health drops than you expect.
 
 
-TODO: in ground enemies  are called foxhole enemies
+TODO: in ground enemies are called foxhole enemies
 
 ---
 
@@ -751,7 +751,7 @@ Throughout the first section of the mission there are 3 POWs that need to be sav
 
 **Bonus Objective 2: Additional Evidence Collected (3/3)**
 
-Throughout the second section of the mission there are 3 pieces of additional evidence that need to be collected. They can very easily be missed if you are not careful when looing for them. You can backtrack to get them all if any are missed when you reach the end of the mission. Below are the 3 additional evidence locations in the order that you will come across them:
+Throughout the second section of the mission there are 3 pieces of additional evidence that need to be collected. They can very easily be missed if you are not careful when looking for them. You can backtrack to get them all if any are missed when you reach the end of the mission. Below are the 3 additional evidence locations in the order that you will come across them:
 - Additional Evidence 3
     - _21:00 in the above video_
     - After reaching the hotel and being caught as an imposter, you must escape through the downstairs kitchen. Sitting on the left side of the first table in the kitchen are the first set of additional evidence.
@@ -762,7 +762,7 @@ Throughout the second section of the mission there are 3 pieces of additional ev
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/d9df9831-3701-4cba-adfb-b7ef52e994c8">
 - Additional Evidence 3
     - _22:05 in the above video_
-    - After exiting the bar down the hallway, there is a room that open to the left and right. The room on the right leads to the end of the mission. Just before leaving the room to go onto the balcone is a footrest with the final set of additional evidence.
+    - After exiting the bar down the hallway, there is a room that open to the left and right. The room on the right leads to the end of the mission. Just before leaving the room to go onto the balcony is a footrest with the final set of additional evidence.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/5f06bc78-c325-4934-af29-0d44cf514402">
 
 #### Film Canisters
@@ -830,6 +830,8 @@ Towards the end of the mission after exiting the bar area. Continue down the hal
 [Singapore Sling - Ammo Saver (10)](https://retroachievements.org/achievement/253010)
 _Complete Singapore Sling on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
+
+In this mission you have to rely on just your melee attack for kills as you will not be given grenades. When you first start the mission you can run up and kill the first two enemies, though you will be spotted very quickly. After being spotted
 
 ---
 
