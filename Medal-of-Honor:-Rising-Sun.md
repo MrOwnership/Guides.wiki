@@ -39,6 +39,7 @@ TODO:
 - Fix achievements
     - Guadalcanal
         - You can unlock the cheat and skin by cutting the brush next to the truck and on the left side of the map.
+- Note that all videos and achievements were unlocked on hard mode, though only the [HARD] mode ones specified require it.
 
 ---
 
@@ -695,7 +696,7 @@ _Complete Singapore Sling on normal or greater difficulty._
 _Complete Singapore Sling on hard difficulty._
 </pre></big>
 
-Despite being viewer as the Impregnable Fortress of Malaya, Singapore quickly fell to the Japanese. The beleaguered Allied forces surrendered in February of 1942 and Singapore was places under martial law. Underground resistance remained strong amongst the Chinese, Malay, Indian and British citizens.
+Despite being viewed as the Impregnable Fortress of Malaya, Singapore quickly fell to the Japanese. The beleaguered Allied forces surrendered in February of 1942 and Singapore was places under martial law. Underground resistance remained strong amongst the Chinese, Malay, Indian and British citizens.
 
 This mission is one of my favorites. It's the only mission that allows you to play in a stealth way for the beginning half of the mission While you won't get grenades, you will get the Welrod. The Welrod is a single clip one-shot kill pistol, though I've seen some hard mode enemies take two shots to kill for some reason. The enemies in this mission appear to be more blind than in other missions, not knowing where you are after shooting them, plays into the overall stealth aspect. Anyway, you goal here is to meet up with Tanaka and Bromley in order to infiltrate the Axis Summit. After being discovered at the Summit the action will pick up as you run and gun your way through the hotel and escape with the stolen slide reel.
 
@@ -703,48 +704,7 @@ https://www.youtube.com/watch?v=OPiZreBI7QA
 
 \* Time references in this section refer to this video
 
-
-- Kill 11 enemies with Welrod easily at beginning.
-    - Can use machete on generate if you want
-    - enemies in this mission are shockingly blind when you are crouching
-        - most kills can be done completely stealth
-- Get on rickshaw
-- crash
-- go back left way for a couple more stealth kills
-- Reach square
-- crouch around to get more stealth kills
-- bottom left building has vent on bottom floor for cheat
-- middle left building has a POW for bonus obj (1/3)
-- right garage has film canister
-- Reach Bromly with
-    - ~54 kills
-    - 1 canister
-    - 1 POW
-    - Cheat
-- Let bullet sponge bromly take 1000 shots while you snipe from the top
-- Film canister right under the entrance
-- follow bromley to stop the car
-- take Kandlers uniform
-- continues to the rooftops
-- save POS (2/3)
-- enter room and save last POW (3/3)
-- Get in car to go to hotel
-- follow path to room where bromley breaks into and start killing japs
-- Grab slide deck from table
-- Escape through kitchen
-    - Grab evidence on table right in there (1/3)
-- go through bar
-    - pick up evidence on bartop. Looks like clipboard (2/3)
-- Go down hallway
-    - Third door on left has cheat
-    - third door on right has final evidence (3/3)
-        - Don't go out to balcony or it will trigger end of mission
-- End mission
-
-
-\* Time references in this section refer to this video
-
-#### Marine Corps Expeditionary medal
+#### Marine Corps Expeditionary Medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280552.png">
 
@@ -885,7 +845,6 @@ https://www.youtube.com/watch?v=gXlWBnkjAhM
 _Complete In Search of Yamashita's Gold on normal or greater difficulty._
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280535.png">
 
 <big><pre>
@@ -897,16 +856,11 @@ _Complete In Search of Yamashita's Gold on hard difficulty._
 
 {desc}
 
-https://www.youtube.com/watch?v=
+https://www.youtube.com/watch?v=2BY-TIAjgwY
 
 \* Time references in this section refer to this video
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280542.png">
-
-<big><pre>
-[In Search of Yamashita's Gold - Ammo Saver (10)](https://retroachievements.org/achievement/253011)
-_Complete In Search of Yamashita's Gold on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
-</pre></big>
+#### Entrenching Tool
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280546.png">
 
@@ -914,6 +868,20 @@ _Complete In Search of Yamashita's Gold on normal or greater difficulty without 
 [Digging Up Some Cheats (5)](https://retroachievements.org/achievement/253015)
 _Find the Entrenching Tool in In Search of Yamashita's Gold._
 </pre></big>
+_16:05 in the above video_
+_23:20 in the above video_
+
+Collecting the Entrenching Tool requires two parts; collecting the Lotus Flower, and using the flower to open the door containing Entrenching Tool.
+
+The Lotus Flower can be found in the 3rd main room within the temple. There is a large statue in the middle of the room that is holding the Lotus Flower. Walk up to the status to collect it.
+<img align="center" width="400" src="https://github.com/user-attachments/assets/65b89a76-b95a-4c06-8e25-79fd35e2291d">
+
+After Bromley blows the first antiaircraft gun and you find Yamashita's gold you need to go downstairs into the detention center to rescue the pilot. Follow the long hallway to the end room with the pedestal and the large statue. Place the Lotus Flower on the pedestal to achievement enlighten and open the door on the right. Enter the door and collect the entrenching tool on the ground. Not you can play previous missions and collect all the cheats.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/48ca3530-68f9-4c1a-b995-fb4ee467c641"> <img align="center" width="400" src="https://github.com/user-attachments/assets/7601358f-b0a4-44e1-aded-238da576a2dd">
+
+
+#### Asiatic Pacific Campaign medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280553.png">
 
@@ -922,18 +890,68 @@ _Find the Entrenching Tool in In Search of Yamashita's Gold._
 _Receive the Asiatic Pacific Campaign medal in In Search of Yamashita's Gold._
 </pre></big>
 
-Entrenching tool is here as well
+The Asiatic Pacific Campaign medal and Skeleton Key is unlocked by completing the mission with the following conditions met:
+ - Both bonus objectives have been complete.
+ - 85% or greater accuracy.
+ - 49 or fewer hits taken.
 
-**Bonus Objectives**
-    Bonus objective one: Destroy the sake barrels
+This mission specifically requires you to get at least 85% accuracy, rather than the typical 75% which alone it's that bad using the Springfield for head shots. The real struggle here comes with the hits taken requirement as there are multiple sections of this map where you are bombarded with enemies and machine gunners. It can be rough at times. There are two main spots int eh jungle that can hurt your hit count; the open area with the ramp up to the ledge on the right and the the area right after with the 4 machine gunners. In the first area, take the high ground on the right and snipe as many enemies as you can. The second area is annoying, you can easily take out the first machine gunner, but the second one is a pain. That and the constant stream of enemies running can easily catch you off guard and cause you to take several hits. Be sure to spam grenades here.
 
-**Film Canister Locations**
+The area entering the temple has a a bunch of enemies, but they are pretty easy to take out from afar with the Springfield. Be aware of the two machine gunners on either side of the stairs leading to the temple, as well as the 3 enemies that spawn as you reach the top. Inside the temple has several rooms and hallways with a bunch of enemies, but for the most part they can be taken care of fairly easily either with grenades or poking out form cover to kill them. The room with the Lotus Flower, in particular, can be rough if you don't have any grenades going in. There are 4-5 enemies waiting directly in front of you as you enter, so be shore to toss a grenade or two in there before rushing in to kill the rest of the enemies. Other than that, take it slow, hide behind cover, chuck grenades, and keep your accuracy high. This one is one of the more challenging Service Medal achievements, but ultimately not that bad.
+
+The video above shows my run to get this achievement, which ended in 49 hits and 86% accuracy. I took the end extra cautiously to avoid getting that last hit taken.
+
+**Bonus Objective 1: Destroy Japanese Radio Equipment**
+
+_8:35 in the above video_
+
+In the area with the 4 machine gunners, within the structure where the 3rd gunner is located is a couple boxes alongside the wall. Toss a grenade on top to destroy the Japanese radio equipment and complete this objective.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/9702657d-ee5a-4ca3-bfd7-f2046d772bd6">
+
+**Bonus Objective 1: 5 barrels**
+
+Throughout the mission there are 5 sake barrels that you need to destroy. All barrels can be found in the temple before finding Yamashita's gold. The order listed below is the order that you will come across them as you progress through the temple:
+- Barrel 1
+    - _14:05 in the above video_
+    - Enter the template and go right into the first room filled with enemies. The first sake barrel will be on the right side just as you enter the door.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/6a720fb0-f547-4819-a4e0-e92068c0fa97">
+- Barrel 2
+    - _15:55 in the above video_
+    - The second sake barrel is in the room with the Lotus Flower behind some roots on the left side just after entering the room.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/24288b16-6674-4156-b00b-3f7fdafe7e47">
+- Barrel 3
+    - _19:30 in the above video_
+    - In the hallway right after the outside area with the large rocks and swordsman, there is a closed door on the left side. Open the door to find the third sake barrel.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/ae54d188-fef1-4291-82cd-5714bbf34764">
+- Barrel 4
+    - _20:30 in the above video_
+    - The first room after sake barrel 3 contains several enemies sitting at tables. The fourth sake barrel is on the right just as you enter behind the tables with tablecloths on them.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/986ac117-a6fb-48bb-86ee-326a57144b1f">
+- Barrel 5
+    - _20:55 in the above video_
+    - After exiting the previous room, the path splits. Take the right path to the kitchen with find the last sake barrel inside on the left.
+    - If you take the left side and discover Yamashita's gold you will be block from going back to collect any missed items.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/abef3ce3-b139-4822-b3c9-da3f47c4d181">
+
+
+#### Film Canisters
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280562.png">
 
 <big><pre>
 [No Sake For You (3)](https://retroachievements.org/achievement/253031)
 _Find the Film Canister to unlock the Valor In History for In Search of Yamashita's Gold._
 </pre></big>
+
+_19:40 in the above video_
+
+In the hallway right after the outside area with the large rocks and swordsman, there is a closed door on the left side. Open the door to find the Film Canister behind the sake barrel on the right side.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/94eb7e2d-a4a7-4e26-8e43-69f50f33d193">
+
+<br><br>
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280570.png">
 
 <big><pre>
@@ -941,34 +959,53 @@ _Find the Film Canister to unlock the Valor In History for In Search of Yamashit
 _Find the Film Canister to unlock the Storyboard for In Search of Yamashita's Gold._
 </pre></big>
 
-   Film canister 1: It's near a machine gun at the back of a whole
-                    area full of machine guns. This is the area where
-                    one of the machine guns is in a ruin on a small
-                    hill covering the area. BONUS OBJECTIVE 1 is here
-                    also. If you still aren't sure, this is the area
-                    before the crash site.
+_8:20 in the above video_
 
-   Film canister 2: After the meditation yard full of rocks, you will
-                    find a room on your left with SAKE barrel 3 in it.
-                    The film canister is here to.
+In the area with the 4 machine gunners, walk around the outside of the the structure where the 3rd gunner. Behind it will be a set of crates with the Film Canister sitting on top.
 
-**Cheat Location**: Invisible Soldiers
+<img align="center" width="400" src="https://github.com/user-attachments/assets/cf1e2d49-1be0-4367-a833-cd3f4f69a28e">
+
+#### Cheat : Invisible Soldiers
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280586.png">
 
 <big><pre>
 [Invisible Soldiers (5)](https://retroachievements.org/achievement/253055)
 _Use the Entrenching Tool to unlock the Invisible Soldiers cheat code in In Search of Yamashita's Gold._
 </pre></big>
-When you find the crashed aircraft on the right of it is a very small cul-de-sac of jungle with an obvious pile of dirt just asking for it
 
-**Multiplayer Skin Location**: Flying Tiger Pilot
+_9:05 in the above video_
+
+After the area with the 4 machine gunners you'll discover the Flying Tiger's crash site. On the right hand side is a small path with a pile of dirt. Use the Entrenching Tool on the dirt pile to unlock the Invisible Soldiers cheat.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/b10dbecf-4462-4695-9daf-574b36f6057b">
+
+#### Multiplayer Skin: Flying Tiger Pilot
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280578.png">
 
 <big><pre>
 [Flying Tiger Pilot (5)](https://retroachievements.org/achievement/253047)
 _Use the Skeleton Key to unlock the Flying Tiger Pilot multiplayer skin in In Search of Yamashita's Gold._
 </pre></big>
-In the prison area. After it's one of the side rooms on your right. You'll need the skeleton key to access this room.
+
+_12:50 in the Ammo Saver video below_
+
+After Bromley blows the first antiaircraft gun and you find Yamashita's gold you need to go downstairs into the detention center to rescue the pilot in the first room on the right. Just after that room is a sealed doorway. Use the Skeleton Key to open the door and collect the Flying Tiger Pilot skin on the ground.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/409e6285-cee1-4413-99b2-8feb552ba919"> <img align="center" width="400" src="https://github.com/user-attachments/assets/08f7036b-a924-43b2-bddd-f8ac731b6b8d">
+
+#### Ammo Saver
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280542.png">
+
+<big><pre>
+[In Search of Yamashita's Gold - Ammo Saver (10)](https://retroachievements.org/achievement/253011)
+_Complete In Search of Yamashita's Gold on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
+
+This is probably the hardest achievement in the set
+
+https://www.youtube.com/watch?v=LA3my4HLA0U
 
 ---
 
