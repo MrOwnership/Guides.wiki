@@ -53,14 +53,14 @@ Included are multiple videos for each mission showing the hard mode, Service Med
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280529.png">
 
-<big><pre>  
+<big><pre>
 [Day of Infamy (5)](https://retroachievements.org/achievement/252989)
 _Complete Day of Infamy on normal or greater difficulty._
 </pre></big>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280529.png">
 
-<big><pre>  
+<big><pre>
 [Day of Infamy [Hard] (10)](https://retroachievements.org/achievement/252990)
 _Complete Day of Infamy on hard difficulty._
 </pre></big>
@@ -105,7 +105,7 @@ After obtaining the fire extinguisher and putting out the initial flames, you'll
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280557.png">
 
-<big><pre>  
+<big><pre>
 [Reward For A Good Deed (3)](https://retroachievements.org/achievement/253026)  
 _Find the Film Canister to unlock the Valor In History for Day of Infamy._  
 </pre></big>
@@ -121,7 +121,7 @@ Follow the guide through the barber room into the post office. Inside, locate th
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280565.png">
 
-<big><pre>  
+<big><pre>
 [Mail Time (3)](https://retroachievements.org/achievement/253034)  
 _Find the Film Canister to unlock the Storyboard for Day of Infamy._  
 </pre></big>
@@ -136,7 +136,7 @@ In the room where you save the crewman from the flames, find the Film Canister a
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280581.png">
 
-<big><pre>  
+<big><pre>
 [Unlimited Ammo (5)](https://retroachievements.org/achievement/253050)  
 _Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._  
 </pre></big>
@@ -151,7 +151,7 @@ After meeting the guide, take a left down the hallway instead of following him i
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280573.png">
 
-<big><pre>  
+<big><pre>
 [Navy Engineer (5)](https://retroachievements.org/achievement/253042)  
 _Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._  
 </pre></big>
@@ -170,14 +170,14 @@ Follow the guide into the barber room. Inside, locate a chest containing the Nav
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280530.png">
 
-<big><pre>  
+<big><pre>
 [Pearl Harbor (5)](https://retroachievements.org/achievement/252991)  
 _Complete Pearl Harbor on normal or greater difficulty._  
 </pre></big>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280530.png">
 
-<big><pre>  
+<big><pre>
 [Pearl Harbor [Hard] (10)](https://retroachievements.org/achievement/252992)  
 _Complete Pearl Harbor on hard difficulty._  
 </pre></big>
@@ -194,7 +194,7 @@ https://www.youtube.com/watch?v=QJUMb7E3lCM
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280548.png">
 
-<big><pre>  
+<big><pre>
 [Navy Distinguished Service (10)](https://retroachievements.org/achievement/253017)  
 _Receive the Navy Distinguished Service medal in Pearl Harbor._  
 </pre></big>
@@ -213,14 +213,14 @@ Shooting down 20 planes is very easy; you can get that without even trying. Shoo
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280531.png">
 
-<big><pre>  
+<big><pre>
 [Fall of the Philippines (5)](https://retroachievements.org/achievement/252993)  
 _Complete Fall of the Philippines on normal or greater difficulty._  
 </pre></big>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280531.png">
 
-<big><pre>  
+<big><pre>
 [Fall of the Philippines [Hard] (10)](https://retroachievements.org/achievement/252994)  
 _Complete Fall of the Philippines on hard difficulty._  
 </pre></big>
@@ -237,7 +237,7 @@ https://www.youtube.com/watch?v=1gGw7CqWBsI
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280549.png">
 
-<big><pre>  
+<big><pre>
 [Philippine Defense (10)](https://retroachievements.org/achievement/253018)  
 _Receive the Philippine Defense medal in Fall of the Philippines._  
 </pre></big>
@@ -269,7 +269,7 @@ Exit the Shima field through the grate in right field. Follow it through until y
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280558.png">
 
-<big><pre>  
+<big><pre>
 [Rubble Yields Reward (3)](https://retroachievements.org/achievement/253027)  
 _Find the Film Canister to unlock the Valor In History for Fall of the Philippines._  
 </pre></big>
@@ -284,7 +284,7 @@ After fixing the tank at the start of the mission and breaking through the first
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280566.png">
 
-<big><pre>  
+<big><pre>
 [A Walk Around the Church (3)](https://retroachievements.org/achievement/253035)  
 _Find the Film Canister to unlock the Storyboard for Fall of the Philippines._  
 </pre></big>
@@ -299,7 +299,7 @@ After reaching the church, you'll find the second Film Canister behind it on the
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280582.png">
 
-<big><pre>  
+<big><pre>
 [Silver Bullets (5)](https://retroachievements.org/achievement/253051)  
 _Use the Entrenching Tool to unlock the Silver Bullets cheat code in Fall of the Philippines._  
 </pre></big>
@@ -314,7 +314,7 @@ In Shima Field, at the far end of right field, there is a dark pile of dirt. Use
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280574.png">
 
-<big><pre>  
+<big><pre>
 ["Gunnie" Lauton (5)](https://retroachievements.org/achievement/253043)  
 _Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._  
 </pre></big>
@@ -329,7 +329,7 @@ After leaving Shima Field, enter the building that has the locked gate to the ch
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280538.png">
 
-<big><pre>  
+<big><pre>
 [Fall of the Philippines - Ammo Saver (10)](https://retroachievements.org/achievement/253007)  
 _Complete Fall of the Philippines on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
@@ -380,7 +380,7 @@ https://www.youtube.com/watch?v=winL0qlkNgs
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280550.png">
 
-<big><pre>  
+<big><pre>
 [Guadalcanal Patch (10)](https://retroachievements.org/achievement/253019)  
 _Receive the Guadalcanal Patch medal in Midnight Raid on Guadalcanal._  
 </pre></big>
@@ -432,7 +432,7 @@ Throughout the mission there are 5 intelligence documents that need to all be co
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280559.png">
 
-<big><pre>  
+<big><pre>
 [Great View From Up Here (3)](https://retroachievements.org/achievement/253028)  
 _Find the Film Canister to unlock the Valor In History for Midnight Raid on Guadalcanal._  
 </pre></big>
@@ -448,7 +448,7 @@ Take the path between the two guard towers to the area with the crane. Jump up o
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280567.png">
 
-<big><pre>  
+<big><pre>
 [Second Story Hideout (3)](https://retroachievements.org/achievement/253036)  
 _Find the Film Canister to unlock the Storyboard for Midnight Raid on Guadalcanal._  
 </pre></big>
@@ -464,7 +464,7 @@ Take the path across from the two guard towers to the area with the Bullet Shiel
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280583.png">
 
-<big><pre>  
+<big><pre>
 [Bullet Shield (5)](https://retroachievements.org/achievement/253052)  
 _Use the Entrenching Tool to unlock the Bullet Shield cheat code in Midnight Raid on Guadalcanal._  
 </pre></big>
@@ -480,7 +480,7 @@ Take the path across from the two guard towers to the area with the second Film 
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280575.png">
 
-<big><pre>  
+<big><pre>
 [Guad Native (5)](https://retroachievements.org/achievement/253044)  
 _Use the Skeleton Key to unlock the Guad Native multiplayer skin in Midnight Raid on Guadalcanal._  
 </pre></big>
@@ -495,7 +495,7 @@ After the areas with the generator, you'll run into the final building that you 
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280539.png">
 
-<big><pre>  
+<big><pre>
 [Midnight Raid on Guadalcanal - Ammo Saver (10)](https://retroachievements.org/achievement/253008)  
 _Complete Midnight Raid on Guadalcanal on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
@@ -520,14 +520,14 @@ https://www.youtube.com/watch?v=CnGtbUH-S1g
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280533.png">
 
-<big><pre>  
+<big><pre>
 [Pistol Pete Showdown (5)](https://retroachievements.org/achievement/252997)  
 _Complete Pistol Pete Showdown on normal or greater difficulty._  
 </pre></big>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280533.png">
 
-<big><pre>  
+<big><pre>
 [Pistol Pete Showdown [Hard] (10)](https://retroachievements.org/achievement/252998)  
 _Complete Pistol Pete Showdown on hard difficulty._  
 </pre></big>
@@ -544,7 +544,7 @@ https://www.youtube.com/watch?v=XC5_rwMPDrs
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280545.png">
 
-<big><pre>  
+<big><pre>
 [It's Chopping Time (5)](https://retroachievements.org/achievement/253014)  
 _Find the Machete in Pistol Pete Showdown._  
 </pre></big>
@@ -559,7 +559,7 @@ The machete can finally be collected and used throughout the other missions. Aft
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280551.png">
 
-<big><pre>  
+<big><pre>
 [American Campaign (10)](https://retroachievements.org/achievement/253020)  
 _Receive the American Campaign medal in Pistol Pete Showdown._  
 </pre></big>
@@ -593,7 +593,7 @@ At the very end of the mission, Harrison will be wounded while planting explosiv
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280560.png">
 
-<big><pre>  
+<big><pre>
 [Mortar Breaks Everything (3)](https://retroachievements.org/achievement/253029)  
 _Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._  
 </pre></big>
@@ -608,7 +608,7 @@ Make your way to the howitzer after freeing the prisoners. Use it to destroy the
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280568.png">
 
-<big><pre>  
+<big><pre>
 [Secret Within the Caves (3)](https://retroachievements.org/achievement/253037)  
 _Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._  
 </pre></big>
@@ -623,7 +623,7 @@ After you blow up the second artillery gun, follow the tunnel forward until the 
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280584.png">
 
-<big><pre>  
+<big><pre>
 [Men With Hats (5)](https://retroachievements.org/achievement/253053)  
 _Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete Showdown._  
 </pre></big>
@@ -638,7 +638,7 @@ After securing the howitzer and continuing on with the mission, you will come ac
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280576.png">
 
-<big><pre>  
+<big><pre>
 [Lt. Harrison (5)](https://retroachievements.org/achievement/253045)  
 _Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._  
 </pre></big>
@@ -653,7 +653,7 @@ In the area with the 3 tied-up prisoners, make your way into the largest buildin
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280540.png">
 
-<big><pre>  
+<big><pre>
 [Pistol Pete Showdown - Ammo Saver (10)](https://retroachievements.org/achievement/253009)  
 _Complete Pistol Pete Showdown on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
@@ -682,7 +682,7 @@ The Ammo Saver achievement is completed in the first video of this mission secti
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280534.png">
 
-<big><pre>  
+<big><pre>
 [Singapore Sling (5)](https://retroachievements.org/achievement/252999)  
 _Complete Singapore Sling on normal or greater difficulty._  
 </pre></big>
@@ -690,7 +690,7 @@ _Complete Singapore Sling on normal or greater difficulty._  
       
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280534.png">
 
-<big><pre>  
+<big><pre>
 [Singapore Sling [Hard] (10)](https://retroachievements.org/achievement/253000)  
 _Complete Singapore Sling on hard difficulty._  
 </pre></big>
@@ -707,7 +707,7 @@ https://www.youtube.com/watch?v=OPiZreBI7QA
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280552.png">
 
-<big><pre>  
+<big><pre>
 [Marine Corps Expeditionary (10)](https://retroachievements.org/achievement/253021)  
 _Receive the Marine Corps Expeditionary medal in Singapore Sling._  
 </pre></big>
@@ -757,7 +757,7 @@ Throughout the second section of the mission, there are 3 pieces of additional e
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280561.png">
 
-<big><pre>  
+<big><pre>
 [A Hidden Path Leads to Riches (3)](https://retroachievements.org/achievement/253030)  
 _Find the Film Canister to unlock the Valor In History for Singapore Sling._  
 </pre></big>
@@ -772,7 +772,7 @@ Upon entering the main city square, if you continue to move forward, you will se
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280569.png">
 
-<big><pre>  
+<big><pre>
 [Darkness Reveals A Prize (3)](https://retroachievements.org/achievement/253038)  
 _Find the Film Canister to unlock the Storyboard for Singapore Sling._  
 </pre></big>
@@ -786,7 +786,7 @@ After meeting up with Bromley, he will take you to an underground section. In th
 #### Cheat : Achilles Head  
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280585.png">
 
-<big><pre>  
+<big><pre>
 [Achilles Head (5)](https://retroachievements.org/achievement/253054)  
 _Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sling._  
 </pre></big>  
@@ -799,7 +799,7 @@ After your rickshaw crashes, you make your way to the large town square. Assumin
 #### Multiplayer Skin: Colonel Kandler  
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280577.png">
 
-<big><pre>  
+<big><pre>
 [Colonel Kandler (5)](https://retroachievements.org/achievement/253046)  
 _Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._  
 </pre></big>
@@ -814,7 +814,7 @@ Towards the end of the mission, after exiting the bar area. Continue down the ha
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280541.png">
 
-<big><pre>  
+<big><pre>
 [Singapore Sling - Ammo Saver (10)](https://retroachievements.org/achievement/253010)  
 _Complete Singapore Sling on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
@@ -865,7 +865,7 @@ https://www.youtube.com/watch?v=2BY-TIAjgwY
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280546.png">
 
-<big><pre>  
+<big><pre>
 [Digging Up Some Cheats (5)](https://retroachievements.org/achievement/253015)  
 _Find the Entrenching Tool in In Search of Yamashita's Gold._  
 </pre></big>  
@@ -887,7 +887,7 @@ After Bromley blows the first antiaircraft gun and you find Yamashita's gold, yo
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280553.png">
 
-<big><pre>  
+<big><pre>
 [Asiatic Pacific Campaign (10)](https://retroachievements.org/achievement/253022)  
 _Receive the Asiatic Pacific Campaign medal in In Search of Yamashita's Gold._  
 </pre></big>
@@ -943,7 +943,7 @@ Throughout the mission there are 5 sake barrels that you need to destroy. All ba
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280562.png">
 
-<big><pre>  
+<big><pre>
 [No Sake For You (3)](https://retroachievements.org/achievement/253031)  
 _Find the Film Canister to unlock the Valor In History for In Search of Yamashita's Gold._  
 </pre></big>
@@ -958,7 +958,7 @@ In the hallway right after the outside area with the large rocks and swordsman, 
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280570.png">
 
-<big><pre>  
+<big><pre>
 [Forgot To Box It Up (3)](https://retroachievements.org/achievement/253039)  
 _Find the Film Canister to unlock the Storyboard for In Search of Yamashita's Gold._  
 </pre></big>
@@ -973,7 +973,7 @@ In the area with the 4 machine gunners, walk around the outside of the structure
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280586.png">
 
-<big><pre>  
+<big><pre>
 [Invisible Soldiers (5)](https://retroachievements.org/achievement/253055)  
 _Use the Entrenching Tool to unlock the Invisible Soldiers cheat code in In Search of Yamashita's Gold._  
 </pre></big>
@@ -987,7 +987,7 @@ After the area with the 4 machine gunners, you'll discover the Flying Tiger's cr
 #### Multiplayer Skin: Flying Tiger Pilot
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280578.png">
 
-<big><pre>  
+<big><pre>
 [Flying Tiger Pilot (5)](https://retroachievements.org/achievement/253047)  
 _Use the Skeleton Key to unlock the Flying Tiger Pilot multiplayer skin in In Search of Yamashita's Gold._  
 </pre></big>
@@ -1002,7 +1002,7 @@ After Bromley blows the first antiaircraft gun and you find Yamashita's gold, yo
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280542.png">
 
-<big><pre>  
+<big><pre>
 [In Search of Yamashita's Gold - Ammo Saver (10)](https://retroachievements.org/achievement/253011)  
 _Complete In Search of Yamashita's Gold on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
