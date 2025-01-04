@@ -25,7 +25,7 @@ General Tips:
     - Often times it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them. The enemy can have really good or really bad accuracy.
     - Avoid using automatic weapons, they will destroy your accuracy.
     - Check your accuracy and hits taken on the pause menu.
-    - The mounted machine gunners and hole in ground enemies can easily hit you 5-10 times if you are unlucky. Know where these enemies are and try to get out of sight when they first aggro to you.
+    - The mounted machine gunners and foxhole enemies can easily hit you 5-10 times if you are unlucky. Know where these enemies are and try to get out of sight when they first aggro to you.
 - Ammo Saver Tips
     - Melee seems to be faster for certain weapons, switch to those weapons right away.
     - The enemy swordsman do a ton of damage if they hit you. Be very cautious of them while going in for melee kills.
@@ -35,7 +35,6 @@ General Tips:
 
 
 TODO:
-- in ground enemies are called foxhole enemies
 - Fix achievements
     - Guadalcanal
         - You can unlock the cheat and skin by cutting the brush next to the truck and on the left side of the map.
@@ -371,7 +370,7 @@ _Complete Midnight Raid on Guadalcanal on hard difficulty._
 
 Guadalcanal, a small island in the Solomon chain, became a critical battlefield for control of the Pacific; Japanese planes based there could cut the Allied supply chain to Australia. A small US force invaded the island under cover of night and faced their enemy for the first time in dense jungle and hostile terrain.
 
-This is my least favorite mission. It's super dark, enemies pop out of their holes all over the place, the bonus objective is easy to miss, and the are multiple branching paths with dense jungle making it easy to get lost. Have no fear, we'll get through it. This mission starts you off in a boat riding upstream along the canal. There are two drop-off points, with the first being optional. Always take the first drop-off, it give you access to one of the bonus objective documents and you can eliminate enemies on land, which is much easier. Throughout this mission you are ambushed by enemies hidden in the ground as well as machine gunners in camouflaged bunkers. Most of these you can just go around the side and eliminate the enemies. All the split paths lead to the ending, however, if you are going for the optional objectives you will have to do some backtracking as this is the first mission that involves collecting multiple items to satisfy a bonus objective. Certain paths are much easier than other, but your goal remains the same, infiltrate the Japanese and destroy their supplies.
+This is my least favorite mission. It's super dark, enemies pop out of their foxholes all over the place, the bonus objective is easy to miss, and the are multiple branching paths with dense jungle making it easy to get lost. Have no fear, we'll get through it. This mission starts you off in a boat riding upstream along the canal. There are two drop-off points, with the first being optional. Always take the first drop-off, it give you access to one of the bonus objective documents and you can eliminate enemies on land, which is much easier. Throughout this mission you are ambushed by enemies hidden in the ground as well as machine gunners in camouflaged bunkers. Most of these you can just go around the side and eliminate the enemies. All the split paths lead to the ending, however, if you are going for the optional objectives you will have to do some backtracking as this is the first mission that involves collecting multiple items to satisfy a bonus objective. Certain paths are much easier than other, but your goal remains the same, infiltrate the Japanese and destroy their supplies.
 
 https://www.youtube.com/watch?v=winL0qlkNgs
 
@@ -535,7 +534,7 @@ _Complete Pistol Pete Showdown on hard difficulty._
 
 The capture of the airfield did not end the fighting on Guadalcanal. The Japanese still had control of the seas, and a fresh force soon arrived to retake the island from the Allies. Entrenched artillery positions and hidden snipers made the airfield all but unusable.
 
-This mission is fairly straightforward with very little deviation off of a main path thought it. You start off in the jungle with the goal to meet up with local resistance forces in order to find and rescue lost Allied patrols. After freeing the prisoners, one of them being Harrison, you must escort Harrison to Pistol Pete so he can blow up a couple artillery guns in order to protect Henderson Field. Throughout this escort you'll travel through dense jungle with foxtrot holes and tunnels filled with enemies with the goal to destroy all 3 artillery guns. Afterwards you and Harrison will make your way to the final bridge  to blow that up as well. 
+This mission is fairly straightforward with very little deviation off of a main path thought it. You start off in the jungle with the goal to meet up with local resistance forces in order to find and rescue lost Allied patrols. After freeing the prisoners, one of them being Harrison, you must escort Harrison to Pistol Pete so he can blow up a couple artillery guns in order to protect Henderson Field. Throughout this escort you'll travel through dense jungle with foxholes and tunnels filled with enemies with the goal to destroy all 3 artillery guns. Afterwards you and Harrison will make your way to the final bridge to blow that up as well. 
 
 https://www.youtube.com/watch?v=XC5_rwMPDrs
 
@@ -852,9 +851,11 @@ _Complete In Search of Yamashita's Gold on normal or greater difficulty._
 _Complete In Search of Yamashita's Gold on hard difficulty._
 </pre></big>
 
-{in game intro text}
+Before the US officially entered WWII, a small force of volunteer pilots fought for the Chinese against the advancing Japanese invaders. This elite group became known as the Flying Tigers. Eventually, as the US entered the war, the Flying Tigers were mostly absorbed into the 14th Air Force.
 
-{desc}
+This mission is pretty fun, though it can be enemy heave and in certain areas making the Service Medal and Ammo Saver achievements pretty challenging to unlock. You start off in the jungle with a couple allies and Bromley telling yo to escape the temple before he blows the fourth anti aircraft gun. From here you'll come across the usual areas with a hand full of enemies that you need to take out. Nothing you haven't seen before in previous missions. There is one section in particular that is pretty unfair, especially on hard mode. This section has 4 machine gunners as well as what seems like a dozen additional enemies as you are progressing through the area. Learning where to hide and where the health pickups are in this section is a good idea. Afterwards you find the Flying Tigers plane crash and then make you way to the second half of the mission, which takes place in the temple.
+
+Getting into the temple requires you to go through a way of several enemies that can easily catch you off guard. You goal in the temple is the find the captured pilot and get out of there in time. Don't worry, there is no actual time limit here. The Temple rooms are pretty similar, open rooms with 3-6 enemies in each one not too tricky. One room in particular, the large outside room with the rocks and catch you off guard as there are several swordsman that can sneak up on you. As usual, make your way through the template, following the mostly linear path to the end of the mission. At the end, take control of the machine gun, take out the explosive barrels and incoming enemies to complete the mission.
 
 https://www.youtube.com/watch?v=2BY-TIAjgwY
 
@@ -874,6 +875,7 @@ _23:20 in the above video_
 Collecting the Entrenching Tool requires two parts; collecting the Lotus Flower, and using the flower to open the door containing Entrenching Tool.
 
 The Lotus Flower can be found in the 3rd main room within the temple. There is a large statue in the middle of the room that is holding the Lotus Flower. Walk up to the status to collect it.
+
 <img align="center" width="400" src="https://github.com/user-attachments/assets/65b89a76-b95a-4c06-8e25-79fd35e2291d">
 
 After Bromley blows the first antiaircraft gun and you find Yamashita's gold you need to go downstairs into the detention center to rescue the pilot. Follow the long hallway to the end room with the pedestal and the large statue. Place the Lotus Flower on the pedestal to achievement enlighten and open the door on the right. Enter the door and collect the entrenching tool on the ground. Not you can play previous missions and collect all the cheats.
@@ -899,7 +901,7 @@ This mission specifically requires you to get at least 85% accuracy, rather than
 
 The area entering the temple has a a bunch of enemies, but they are pretty easy to take out from afar with the Springfield. Be aware of the two machine gunners on either side of the stairs leading to the temple, as well as the 3 enemies that spawn as you reach the top. Inside the temple has several rooms and hallways with a bunch of enemies, but for the most part they can be taken care of fairly easily either with grenades or poking out form cover to kill them. The room with the Lotus Flower, in particular, can be rough if you don't have any grenades going in. There are 4-5 enemies waiting directly in front of you as you enter, so be shore to toss a grenade or two in there before rushing in to kill the rest of the enemies. Other than that, take it slow, hide behind cover, chuck grenades, and keep your accuracy high. This one is one of the more challenging Service Medal achievements, but ultimately not that bad.
 
-The video above shows my run to get this achievement, which ended in 49 hits and 86% accuracy. I took the end extra cautiously to avoid getting that last hit taken.
+The video above shows my run to get this achievement, which ended in 49 hits and 86% accuracy. I took the end extra cautiously to avoid taking that last hit.
 
 **Bonus Objective 1: Destroy Japanese Radio Equipment**
 
@@ -909,7 +911,9 @@ In the area with the 4 machine gunners, within the structure where the 3rd gunne
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/9702657d-ee5a-4ca3-bfd7-f2046d772bd6">
 
-**Bonus Objective 1: 5 barrels**
+<br><br>
+
+**Bonus Objective 1: Destroy Officers' Sake Supply (5/5)**
 
 Throughout the mission there are 5 sake barrels that you need to destroy. All barrels can be found in the temple before finding Yamashita's gold. The order listed below is the order that you will come across them as you progress through the temple:
 - Barrel 1
@@ -931,7 +935,7 @@ Throughout the mission there are 5 sake barrels that you need to destroy. All ba
 - Barrel 5
     - _20:55 in the above video_
     - After exiting the previous room, the path splits. Take the right path to the kitchen with find the last sake barrel inside on the left.
-    - If you take the left side and discover Yamashita's gold you will be block from going back to collect any missed items.
+    - If you take the left side and discover Yamashita's gold you will be blocked from going back to collect any missed items.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/abef3ce3-b139-4822-b3c9-da3f47c4d181">
 
 
@@ -1003,7 +1007,29 @@ After Bromley blows the first antiaircraft gun and you find Yamashita's gold you
 _Complete In Search of Yamashita's Gold on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
-This is probably the hardest achievement in the set
+Welcome to what I believe to be the hardest achievement in the set, at least while playing on hard mode. The jungle section has one are in particular that is complete trash to get through, if you've played the mission then you know exactly which one that is. The transition form the jungle into the temple is difficult as well, lots of enemies and the tow machine gunners can easily kill you. The rooms in the temple can be either easy or hard, depending on the amount of grenades you have, so entering the temple with around 10 is pretty important. Otherwise you are running around in a room trying to melee 5-6 enemies, not going to end well for you. Well, lets get started.
+
+Start off in the jungle by ignoring the enemies on the right and continuing down the path on the left. Take out these 3 enemies, two of which usually drop canteens. If you continue straight towards the trees you can cut a path with the machete, but I don't recommend it. It just make 3 more enemies that you have to kill, so follow that intended path towards the broken pillars, killing the 3 enemies on t he way. Around the bend is a enemy with an automatic weapon and 1 with a M1 Garand, take care of the auto enemy first. Down the hill will be 3 enemies, you can chuck a grenade down here to kill them, or just rush them and melee them one at a time. One of these enemies will drop a medical kit.
+
+The next section is a fairly large area with a handful of enemies that you can surprising run through with taking too many hits. Take the left side to progress and note the canteen in front of the tree on the the right and the left in case you need to backtrack for health. Move forward to the left of the pillar in the middle of the area and chuck a grenade towards the machine gunner. As you approach, 3-4 enemies will spawn in behind the gunner. They can be taken out pretty easily with melee attacks. At this point it's up to you if you want to turn around and take out any enemies remaining in case they drop health pickups. One of the enemies near the gunner typically drops med kit. When finished head up the path towards the rocks. Behind the structure is a  save point as some boxes. That larges box contains a grenade pickup, keep that in mine. Only pick it up if you have 15 or less grenades, you need all the grenades you can get on this mission. 
+
+This next section is the first wall and you will likely die here multiple times in your attempts. The good thing is it only takes 2-3 minutes to get here. Definitely recommend practicing this area and taking note of the gunner locations, enemy spawns, and health pickups. Chuck a grenade at the first gunner before you are spotted. Approach cautiously and start chucking grenades all over the place as the enemies start running in, focusing on the second gunner on the left first. I don't recommend taking control of the first gunners gun, you'll get wiped out pretty fast if you try that. If you are below 15 grenades and didn't pick up the ones by the save point, go do so. Proceed into the area and towards the gunner station on the left, in front of the broken pillar will be a med kit to help. There will likely still be enemies in the middle of the area that you can toss grenades at, and the gunner in the building will be shooting at you now. After taking some cover near the second gunner, jump over the pillar on the left side and continue forward. Again, don't get on the gunner and try to take out the rest of the enemies, I've found that to be very unsuccessful. Make your way towards the fourth gunner with, ideally, at least half health. This gunner usually doesn't shoot at you, so you can rush him and melee him. Do not get on this gun either, this will cause about a dozen new enemies to spawn in. Instead go towards the building gunner and take out the 2-3 enemies in your path. In the building, there are 4 breakable boxes, 2 of which have grenades and a med kit. Be sure to pick those up before continuing to the plane crash site. You've got past the hardest part, but you're not out of the woods yet.
+
+Continue past the plane crash with Tanaka towards the entrance of the temple. There will be 3 enemies on the path there, I have found that the first enemies usually drops a med kit, so kill all 3 then go back for the med kit so we can enter the next area with full health, you'll need it. As you enter the area, there is one guard pacing back and forth, two machine gunners up high and, when spotted, several enemies coming down the temple stairs. Run forward, kill the pacing guard, and the head left to take cover behind the tree along the wall. Here you are safe from the gunner and can actually toss a well aimed grenade to kill him. Take a small step backwards, aim at the temple spire on the left and toss a grenade, see the video below.
+
+<img align="center" width="400" src="https://i.imgur.com/uyFVqP6.gif">
+
+Continue up the left side and turn right to see how many enemies are on the steps and in front of the gunner towers. Depending on the count, you may be able to melee some of the closer ones, just don't go too far right or the other gunner in the tower will start to shoot at you. One thing to note here is that hiding behind the steps on either side is not as safe as you may think, the enemies can shoot through the walls along the steps. As you make your way up the steps there will be a couple more enemies that start running down. They can usually be taken care of pretty easily. Make you way to the top of the steps and immediately take cover on either side, there will be 3 enemies here, 1 of which is on a machine gun. Toss a grenade in, make sure it takes the gunner out, then rush in and take out the rest of the enemies. The gunner should drop a med kit that you can pickup. You've now completed the second hardest part of this mission, assuming you have 10 or so grenades, the rest shouldn't be too difficult.
+
+Follow the temple path on the right and take out the enemy patrolling the hallway. Approach the first room, toss in a grenade, and rush in afterwards to cleanup the remaining enemies. The next room will have a handful of enemies in it, so you want to toss a grenade or two in there, make sure most enemies are kill then enter to clean up the rest. Most of the hallways in this temple are all the same, a hand full of enemies and lot's a box cover. I don't recommend wasting grenades in the hallways unless there are multiple enemies bunched up. In the last 2 rooms you killed like 10 enemies, so be sure to check for any needed health pickups and then continue down the hallway. After killing the 3 enemies approach the closed door. If you don't have any grenades at this point, well, good luck. You are probably going to die. As you open the door there will be 4 enemies immediately in front of you shooting as well as 2-3 others scattered in the room. Toss a grenade in and take cover to take them out. Poke you heard out and toss in another if you need to, otherwise rush in and go left to take out the enemy next to the sake barrel. Run around the room to take out the remaining enemies. The hallway on the left leas to a save point as well as breakable box with more grenades, be sure to pick those up.
+
+Open up the double door in the main room (with the big statue) and proceed down the hallway killing the two enemies you see. The next turn in the hallway will have several enemies. I recommend using a couple grenades here to take out as many as you can. If you are left with just 1 or 2 then you can easily just melee them. Continue through the hallway to the outside room with the rocks. This room has 2 enemies up on the balcony on each side that you can just leave alone, not worth wasting grenades on. This room also has several swordsman enemies, so be careful as you make your way though. Recommend just hugging the left side wall and making sure you are checking your back, it's pretty easy for a swordsman to sneak up on you. Continue through the room towards the next hallway, breaking the boxes before you get there to pick up some more grenades. The door on the left can be opened and boxes inside broken to get canteen pickup if needed. Continue forward to the next set of doors and open them. In here will be a few enemies sitting at table that you can chuck grenades at. Rush in the clean the rest up and continue forward taking the left path triggering the first anti aircraft explosion and the finding of Yamashita's gold.
+
+Follow the walkway towards the detention center, taking out the two shovel enemies on the way. There will be 3 enemies coming up the detention center ramp that you can chuck a grenade at before heading down. As you make your way down, 2 more enemies will approach you, just melee them. and continue forward. Take out the next enemy in the hallway and toss a grenade in the first room on the left, one of the enemies in here has a machine gun. Rush in afterwards to clear the room. Enter the room on the right to free the pilot, you can melee these 2 enemies without any problem. Free the pilot and make your way back out of the detention center. If you have the Skeleton Key it's worth going into the room with the multiplayer skin as it has 10 grenades and a med kit. At the exit of the detention center gate are two enemies, you can either rush them or toss a grenade and proceed up the ramp. Back in the gold room will be two enemies that you can toss a grenade at before continuing forward.
+
+Continue through the hallway towards the room with the large statue that breaks. Surprisingly you can be killed pretty quickly in this room if you are not careful. Toss a couple grenades towards the enemies in the middle as well as over the broken head to kill any on the other side and make your way through the room. You're in the home stretch. Make your way down the next couple hallways, taking cover when you need to and using up the rest of your grenades as you go. The room at the end has 3 enemies that are easy to take. After all the enemies are clear out take control of either mounted machine gun. Aim for the explosive barrels on the ground and in the towers then aim for all the enemies running around. Shortly after, the mission will be completed and you'll have this achievement unlocked.
+
+On hard mode, this achievement took about an hour and a half. Most of the deaths coming from either the jungle section with all the gunners or the entrance to the temple.
 
 https://www.youtube.com/watch?v=LA3my4HLA0U
 
