@@ -20,24 +20,24 @@ General Tips:  
 - Grenades can easily take out large groups of enemies.
 - Your melee attacks are one-hit kills.
 - Save spots mid-mission are allowed; use them if you need to.
-- Service Medal Tips
-    - These are going to be tough; play through the mission and learn which enemies can be avoided.
-    - Oftentimes it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them. The enemy can have really good or really bad accuracy.
-    - Avoid using automatic weapons; they will destroy your accuracy.
-    - Check your accuracy and hits taken on the pause menu.
-    - The mounted machine gunners and foxhole enemies can easily hit you 5-10 times if you are unlucky. Know where these enemies are and try to get out of sight when they first aggro to you.
-- Ammo Saver Tips
-    - Melee seems to be faster for certain weapons; switch to those weapons right away.
-    - The enemy swordsman does a ton of damage if they hit you. Be very cautious of them while going in for melee kills.  
-    - Git gud at aiming your grenades. Grenades will explode on contact and can easily take out a group of enemies.
-    - Don't try to kill every enemy.
-    - There are a lot more health drops than you expect.
+- Service Medal Tips:
+    - These are going to be tough; play through the mission and learn which enemies can be avoided.
+    - Oftentimes it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them. The enemy can have really good or really bad accuracy.
+    - Avoid using automatic weapons; they will destroy your accuracy.
+    - Check your accuracy and hits taken on the pause menu.
+    - The mounted machine gunners and foxhole enemies can easily hit you 5-10 times if you are unlucky. Know where these enemies are and try to get out of sight when they first aggro to you.
+- Ammo Saver Tips:
+    - Melee seems to be faster for certain weapons; switch to those weapons right away.
+    - The enemy swordsman does a ton of damage if they hit you. Be very cautious of them while going in for melee kills.  
+    - Git gud at aiming your grenades. Grenades will explode on contact and can easily take out a group of enemies.
+    - Don't try to kill every enemy.
+    - There are a lot more health drops than you expect.
 
   
 TODO:  
 - Fix achievements
-    - Guadalcanal
-        - You can unlock the cheat and skin by cutting the brush next to the truck and on the left side of the map.
+    - Guadalcanal
+        - You can unlock the cheat and skin by cutting the brush next to the truck and on the left side of the map.
 - Note that all videos and achievements were unlocked on hard mode, though only the [HARD] mode ones specified require it.
 
 ---
@@ -83,7 +83,7 @@ _Receive the American Defense Service medal in Day of Infamy._  
 </pre></big>
 
 The American Defense Service Medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
- - Both bonus objectives have been complete.
+- Both bonus objectives have been complete.
 
 **Bonus Objective 1: Assist Engineer**
 
@@ -243,9 +243,9 @@ _Receive the Philippine Defense medal in Fall of the Philippines._  
 </pre></big>
 
 The Philippine Defense Medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
- - Both bonus objectives have been complete.  
- - 75% or greater accuracy.  
- - 99 or fewer hits taken.
+- Both bonus objectives have been complete.  
+- 75% or greater accuracy.  
+- 99 or fewer hits taken.
 
 With a 99 or fewer hit requirement, this Service Medal is pretty straightforward to get. It's shown off in the video above.
 
@@ -386,9 +386,9 @@ _Receive the Guadalcanal Patch medal in Midnight Raid on Guadalcanal._  
 </pre></big>
 
 The Guadalcanal Patch medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
- - Both bonus objectives have been complete.  
- - 75% or greater accuracy.  
- - 49 or fewer hits taken.
+- Both bonus objectives have been complete.  
+- 75% or greater accuracy.  
+- 49 or fewer hits taken.
 
 This is where the Service Medals become more challenging to get. The combination of the accuracy and hits taken is particularly hard on this level because of the backtracking and hidden enemies that pop out of the ground. The Springfield is also terrible, with really slow shot speed, and it doesn't one-shot unless it's a headshot. Not ideal when you need to have high accuracy and low hits. I've included another video here specifically for this achievement to show how I completed it. Not much different from the video above, just playing it a bit safer to avoid being hit too many times.
 
@@ -408,25 +408,25 @@ The generator is located in the area just after exiting the last tunnel. The mus
 
 Throughout the mission there are 5 intelligence documents that need to all be collected. The first document can be missed, but the others can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
 - Documents 1  
-    - _1:50 in the above video_  
-    - At the beginning of the mission, get off the boat at the first chance you get. Follow the path to the end, where you reach the bunker, killing all enemies in your way. Inside the bunker is the first set of documents.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/43f6b12d-1773-41b0-ac98-ac36762a7a43">  
+    - _1:50 in the above video_  
+    - At the beginning of the mission, get off the boat at the first chance you get. Follow the path to the end, where you reach the bunker, killing all enemies in your way. Inside the bunker is the first set of documents.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/43f6b12d-1773-41b0-ac98-ac36762a7a43">  
 - Documents 2  
-    - _3:17 in the above video_  
-    - After everyone gets off the boat and navigates up the path, you will be ambushed by the enemy. Make your way around the ambush into the bunker to find the second set of documents.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/d0996760-4588-4eb5-a838-2b7261acd919">  
+    - _3:17 in the above video_  
+    - After everyone gets off the boat and navigates up the path, you will be ambushed by the enemy. Make your way around the ambush into the bunker to find the second set of documents.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/d0996760-4588-4eb5-a838-2b7261acd919">  
 - Documents 3  
-    - _7:30 in the above video_  
-    - After taking the path between the two guard towers, the next area contains a crane and two buildings. Go inside the larger of the two buildings to find the third set of documents lying on one of the beds.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/6cf064b1-4f60-4773-9833-7b1968dc3bcc">  
+    - _7:30 in the above video_  
+    - After taking the path between the two guard towers, the next area contains a crane and two buildings. Go inside the larger of the two buildings to find the third set of documents lying on one of the beds.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/6cf064b1-4f60-4773-9833-7b1968dc3bcc">  
 - Documents 4  
-    - _11:12 in the above video_  
-    - Before the entrance to the last tunnel, there is yet another bunker. Inside this bunker is the fourth set of documents.  
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/da055db2-1221-43c7-8096-47bc0dfefabe">  
+    - _11:12 in the above video_  
+    - Before the entrance to the last tunnel, there is yet another bunker. Inside this bunker is the fourth set of documents.  
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/da055db2-1221-43c7-8096-47bc0dfefabe">  
 - Documents 5  
-    - _14:05 in the above video_  
-    - After the areas with the generator, you'll run into the final building that you have to enter. Upstairs in the northmost room, lying on the bed, is the last set of documents.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/996f08dd-8252-4659-b44c-dfa55315c9e3">
+    - _14:05 in the above video_  
+    - After the areas with the generator, you'll run into the final building that you have to enter. Upstairs in the northmost room, lying on the bed, is the last set of documents.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/996f08dd-8252-4659-b44c-dfa55315c9e3">
 
 #### Film Canisters
 
@@ -441,8 +441,7 @@ _7:12 in the above video_
 
 Take the path between the two guard towers to the area with the crane. Jump up on the back of the crane and walk up the arm. At the end of the arm, you'll find the first Film Canister.
 
-<img align="center" width="400" src="https://github.com/user-attachments/assets/8ae67146-6f00-4407-ba2e-d182b4eb93be">  
-<img align="center" width="400" src="https://github.com/user-attachments/assets/42b18c0d-7eec-4104-bf44-98703fb09a64">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/8ae67146-6f00-4407-ba2e-d182b4eb93be"> <img align="center" width="400" src="https://github.com/user-attachments/assets/42b18c0d-7eec-4104-bf44-98703fb09a64">
 
 <br><br>
 
@@ -457,8 +456,7 @@ _8:50 in the above video_
 
 Take the path across from the two guard towers to the area with the Bullet Shield cheat. Go behind all the boxes on the first floor of the building and jump on them until you reveal the path to the second Film Canister on the second floor.
 
-<img align="center" width="400" src="https://github.com/user-attachments/assets/e3da9008-24d1-4d4a-8f7b-90dc08d399c4">  
-<img align="center" width="400" src="https://github.com/user-attachments/assets/1fb9fcdf-9501-4f2e-baac-234bea0189fb">
+<img align="center" width="400" src="https://github.com/user-attachments/assets/e3da9008-24d1-4d4a-8f7b-90dc08d399c4"> <img align="center" width="400" src="https://github.com/user-attachments/assets/1fb9fcdf-9501-4f2e-baac-234bea0189fb">
 
 #### Cheat: Bullet Shield
 
@@ -565,9 +563,9 @@ _Receive the American Campaign medal in Pistol Pete Showdown._  
 </pre></big>
 
 The American Campaign medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
- - Both bonus objectives have been complete.  
- - 75% or greater accuracy.  
- - 49 or fewer hits taken.
+- Both bonus objectives have been complete.  
+- 75% or greater accuracy.  
+- 49 or fewer hits taken.
 
 This one can be a little tricky in some places. As long as you have relatively good aim, you won't have much of an issue getting 75% accuracy. Use the M1 Garand throughout the entire mission for the best results. The real challenge here is taking less than 50 hits. There are multiple areas in this mission that are stuffed with enemies; you can easily tack on 5-10 hits if you are not careful. Knowing where to take cover and carefully aiming your grenades is key to unlocking the Service Medal for this mission. The bonus objectives are very easy to get along the way, so they aren't adding any additional difficulty to the run. I will note that it is possible to despawn Harrison after the final artillery gun has been blown up. Not sure how it happens, but it happened in my video playthrough above. The video below shows my run unlocking this achievement.
 
@@ -713,9 +711,9 @@ _Receive the Marine Corps Expeditionary medal in Singapore Sling._  
 </pre></big>
 
 The Marine Corps Expeditionary medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
- - Both bonus objectives have been complete.  
- - 75% or greater accuracy.  
- - 49 or fewer hits taken.
+ - Both bonus objectives have been complete.  
+ - 75% or greater accuracy.  
+ - 49 or fewer hits taken.
 
 Even though you don't get grenades in this mission, this Service Medal is one of the easier ones. The first half of this mission can be played very stealthy and with the combination of the one shot-kill Welrod, you can rack up a high accuracy with a small hit count. This will give you some cushion for the second half, where you only have an automated weapon and, again, no grenades. At various points throughout this mission, you will have Bromley at your side. You can let him take care of the enemies while you hide in cover to keep your hit count low. The bonus objectives in this mission are all very easy to get, 5 of the 6 tasks being in the direct path of completing the mission, with 1 POW that you need to go out of your way to save.
 
@@ -725,33 +723,33 @@ The Service Medal achievement is completed in the first video of this mission se
 
 Throughout the first section of the mission, there are 3 POWs that need to be saved. The first one can easily be missed if you don't explore enough, while the last two you will naturally save as you progress in the mission. Below are the 3 POW locations in the order that you will come across them:
 - POW 1  
-    - _8:40 in the above video_  
-    - After your rickshaw crashes, you make your way to the large town square. Assuming you enter the square from the south, on the top floor of the building on the far west will be a small room where the first POW is being held captive. Enter the room to save the POW.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/3bdc8665-b72b-4b78-add1-7507dd20250b">  
+    - _8:40 in the above video_  
+    - After your rickshaw crashes, you make your way to the large town square. Assuming you enter the square from the south, on the top floor of the building on the far west will be a small room where the first POW is being held captive. Enter the room to save the POW.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/3bdc8665-b72b-4b78-add1-7507dd20250b">  
 - POW 2  
-    - _16:45 in the above video_  
-    - After the following Bromley and taking Colonel Kandler's uniform, you will take to the rooftops. The 4th rooftop that you move to will have the second POW that you can save. You can't miss this POW as you progress through the mission.  
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/f18e4f32-57a2-4092-8148-95f67e6fa94a">  
+    - _16:45 in the above video_  
+    - After the following Bromley and taking Colonel Kandler's uniform, you will take to the rooftops. The 4th rooftop that you move to will have the second POW that you can save. You can't miss this POW as you progress through the mission.  
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/f18e4f32-57a2-4092-8148-95f67e6fa94a">  
 - POW 3  
-    - _17:55 in the above video_  
-    - At the end of the rooftop section, you will enter a small building. In the first room are two enemies, and in the following hallway on the right is the third and final POW. Rescue him to complete the bonus objective.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/cf5335db-0535-485c-b1b1-8f11402113e3">
+    - _17:55 in the above video_  
+    - At the end of the rooftop section, you will enter a small building. In the first room are two enemies, and in the following hallway on the right is the third and final POW. Rescue him to complete the bonus objective.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/cf5335db-0535-485c-b1b1-8f11402113e3">
 
 **Bonus Objective 2: Additional Evidence Collected (3/3)**
 
 Throughout the second section of the mission, there are 3 pieces of additional evidence that need to be collected. They can very easily be missed if you are not careful when looking for them. You can backtrack to get them all if any are missed when you reach the end of the mission. Below are the 3 additional evidence locations in the order that you will come across them:
 - Additional Evidence 3  
-    - _21:00 in the above video_  
-    - After reaching the hotel and being caught as an imposter, you must escape through the downstairs kitchen. Sitting on the left side of the first table in the kitchen is the first set of additional evidence.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/b343d35b-83a1-4944-bba6-298674d74ec1">  
+    - _21:00 in the above video_  
+    - After reaching the hotel and being caught as an imposter, you must escape through the downstairs kitchen. Sitting on the left side of the first table in the kitchen is the first set of additional evidence.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/b343d35b-83a1-4944-bba6-298674d74ec1">  
 - Additional Evidence 3  
-    - _21:30 in the above video_  
-    - After making your way through the kitchen, you will proceed upstairs to a bar area. In the middle of the bar top is the second set of additional evidence.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/d9df9831-3701-4cba-adfb-b7ef52e994c8">  
+    - _21:30 in the above video_  
+    - After making your way through the kitchen, you will proceed upstairs to a bar area. In the middle of the bar top is the second set of additional evidence.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/d9df9831-3701-4cba-adfb-b7ef52e994c8">  
 - Additional Evidence 3  
-    - _22:05 in the above video_  
-    - After exiting the bar down the hallway, there is a room that opens to the left and right. The room on the right leads to the end of the mission. Just before leaving the room to go onto the balcony is a footrest with the final set of additional evidence.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/5f06bc78-c325-4934-af29-0d44cf514402">
+    - _22:05 in the above video_  
+    - After exiting the bar down the hallway, there is a room that opens to the left and right. The room on the right leads to the end of the mission. Just before leaving the room to go onto the balcony is a footrest with the final set of additional evidence.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/5f06bc78-c325-4934-af29-0d44cf514402">
 
 #### Film Canisters
 
@@ -893,9 +891,9 @@ _Receive the Asiatic Pacific Campaign medal in In Search of Yamashita's Gold._ �
 </pre></big>
 
 The Asiatic Pacific Campaign medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
- - Both bonus objectives have been complete.  
- - 85% or greater accuracy.  
- - 49 or fewer hits taken.
+ - Both bonus objectives have been complete.  
+ - 85% or greater accuracy.  
+ - 49 or fewer hits taken.
 
 This mission specifically requires you to get at least 85% accuracy, rather than the typical 75%, which alone isn't that bad using the Springfield for head shots. The real struggle here comes with the hits taken requirement, as there are multiple sections of this map where you are bombarded with enemies and machine gunners. It can be rough at times. There are two main spots in the jungle that can hurt your hit count: the open area with the ramp up to the ledge on the right and the area right after with the 4 machine gunners. In the first area, take the high ground on the right and snipe as many enemies as you can. The second area is annoying; you can easily take out the first machine gunner, but the second one is a pain. That and the constant stream of enemies running can easily catch you off guard and cause you to take several hits. Be sure to spam grenades here.
 
@@ -917,26 +915,26 @@ In the area with the 4 machine gunners, within the structure where the 3rd gunne
 
 Throughout the mission there are 5 sake barrels that you need to destroy. All barrels can be found in the temple before finding Yamashita's gold. The order listed below is the order that you will come across them as you progress through the temple:  
 - Barrel 1  
-    - _14:05 in the above video_  
-    - Enter the temple and go right into the first room filled with enemies. The first sake barrel will be on the right side just as you enter the door.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/6a720fb0-f547-4819-a4e0-e92068c0fa97">  
+    - _14:05 in the above video_  
+    - Enter the temple and go right into the first room filled with enemies. The first sake barrel will be on the right side just as you enter the door.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/6a720fb0-f547-4819-a4e0-e92068c0fa97">  
 - Barrel 2  
-    - _15:55 in the above video_  
-    - The second sake barrel is in the room with the Lotus Flower behind some roots on the left side just after entering the room.  
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/24288b16-6674-4156-b00b-3f7fdafe7e47">  
+    - _15:55 in the above video_  
+    - The second sake barrel is in the room with the Lotus Flower behind some roots on the left side just after entering the room.  
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/24288b16-6674-4156-b00b-3f7fdafe7e47">  
 - Barrel 3  
-    - _19:30 in the above video_  
-    - In the hallway right after the outside area with the large rocks and swordsman, there is a closed door on the left side. Open the door to find the third sake barrel.  
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/ae54d188-fef1-4291-82cd-5714bbf34764">  
+    - _19:30 in the above video_  
+    - In the hallway right after the outside area with the large rocks and swordsman, there is a closed door on the left side. Open the door to find the third sake barrel.  
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/ae54d188-fef1-4291-82cd-5714bbf34764">  
 - Barrel 4  
-    - _20:30 in the above video_  
-    - The first room after sake barrel 3 contains several enemies sitting at tables. The fourth sake barrel is on the right just as you enter behind the tables with tablecloths on them.  
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/986ac117-a6fb-48bb-86ee-326a57144b1f">  
+    - _20:30 in the above video_  
+    - The first room after sake barrel 3 contains several enemies sitting at tables. The fourth sake barrel is on the right just as you enter behind the tables with tablecloths on them.  
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/986ac117-a6fb-48bb-86ee-326a57144b1f">  
 - Barrel 5  
-    - _20:55 in the above video_  
-    - After exiting the previous room, the path splits. Take the right path to the kitchen to find the last sake barrel inside on the left.
-    - If you take the left side and discover Yamashita's gold, you will be blocked from going back to collect any missed items.
-    - <img align="center" width="400" src="https://github.com/user-attachments/assets/abef3ce3-b139-4822-b3c9-da3f47c4d181">
+    - _20:55 in the above video_  
+    - After exiting the previous room, the path splits. Take the right path to the kitchen to find the last sake barrel inside on the left.
+    - If you take the left side and discover Yamashita's gold, you will be blocked from going back to collect any missed items.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/abef3ce3-b139-4822-b3c9-da3f47c4d181">
 
   
 #### Film Canisters
@@ -1060,13 +1058,6 @@ https://www.youtube.com/watch?v=
 
 \* Time references in this section refer to this video
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280543.png">
-
-<big><pre>
-[A Bridge on the River Kwai - Ammo Saver (10)](https://retroachievements.org/achievement/253012)
-_Complete A Bridge on the River Kwai on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
-</pre></big>
-
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280554.png">
 
 <big><pre>
@@ -1093,13 +1084,9 @@ _Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai.
 _Find the Film Canister to unlock the Valor In History for A Bridge on the River Kwai._
 </pre></big>
 
-   Film canister 1: After the mission start, instead of moving ahead,  
-                    turn around. Use the machete to open a secret 
-                    passage. Kill some enemies and use action 
-                    to swing into a secret cave where inside you can 
-                    find the first canister and a T-11 LMG.
-   Film canister 2: On top of the train. You need to go back up on top
-                    of the train before the 3rd tanker.
+   Film canister 1: After the mission start, instead of moving ahead,  turn around. Use the machete to open a secret passage. Kill some enemies and use action to swing into a secret cave where inside you can find the first canister and a T-11 LMG.
+   
+   Film canister 2: On top of the train. You need to go back up on topof the train before the 3rd tanker.
 
 **Cheat Location**: Perfectionist Mode
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280587.png">
@@ -1118,6 +1105,13 @@ After you meet the Chindits and pass the area where the Japanese soldiers jump o
 _Use the Skeleton Key to unlock the Chindit multiplayer skin in A Bridge on the River Kwai._
 </pre></big>
 Once you have met up with the Chindits, you'll find it in the first cave.
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280543.png">
+
+<big><pre>
+[A Bridge on the River Kwai - Ammo Saver (10)](https://retroachievements.org/achievement/253012)
+_Complete A Bridge on the River Kwai on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
 
 ---
 
@@ -1178,10 +1172,9 @@ _Find the Film Canister to unlock the Valor In History for Supercarrier Sabotage
 _Find the Film Canister to unlock the Storyboard for Supercarrier Sabotage._
 </pre></big>
 
-Film canister 1: On the same room where the immortality bonus 
-            is located.
-Film canister 2: Beside the table close to the third Imperial 
-            Order. (After being held captive)
+Film canister 1: On the same room where the immortality bonus is located.
+
+Film canister 2: Beside the table close to the third Imperial Order. (After being held captive)
 
 **Cheat Location**: Immortality
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280588.png">
