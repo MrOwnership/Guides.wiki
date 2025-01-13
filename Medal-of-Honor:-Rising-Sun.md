@@ -39,6 +39,15 @@ TODO:  
     - Guadalcanal
         - You can unlock the cheat and skin by cutting the brush next to the truck and on the left side of the map.
 - Note that all videos and achievements were unlocked on hard mode, though only the [HARD] mode ones specified require it.
+    - Normal mode is much easier as you take much less damage
+    - remove tip of playing on hard mode.
+- [ ] M8
+    - [ ] Main writeup
+    - [ ] Ammo saver
+- [ ] M9
+- [ ] Multiplayre
+- [ ] update 1st to first
+    - [ ] and the other numbers
 
 ---
 
@@ -89,7 +98,7 @@ The American Defense Service Medal and Skeleton Key is unlocked by completing th
 
 _1:05 in the above video_
 
-After ducking under the pipes, locate an engineer struggling to close a large red hatch. Approach the hatch and press X to assist with closing it and complete the objective.
+After ducking under the pipes, locate an engineer struggling to close a large red hatch. Approach the hatch and press action to assist with closing it and complete the objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c">
 
@@ -404,7 +413,7 @@ The generator is located in the area just after exiting the last tunnel. The mus
 
 <br><br>
 
-**Bonus Objective 2: Intelligence Documents Collected (5/5)**
+**Bonus Objective 2: Intelligence Documents Collected**
 
 Throughout the mission there are 5 intelligence documents that need to all be collected. The first document can be missed, but the others can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
 - Documents 1  
@@ -583,7 +592,7 @@ Make your way to the howitzer after freeing the prisoners; keep to the left and 
 
 _20:35 in the American Campaign Medal video above_
 
-At the very end of the mission, Harrison will be wounded while planting explosives on the bridge. Walk up to him and press X to save him and complete this objective.
+At the very end of the mission, Harrison will be wounded while planting explosives on the bridge. Walk up to him and press action to save him and complete this objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/7eac8e20-fd26-4c34-ac6f-8d7d0e6672a1">
 
@@ -628,7 +637,7 @@ _Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete 
 
 _6:10 in the above video_
 
-After securing the howitzer and continuing on with the mission, you will come across a small stream with machine gunners on both sides. Just after this, on the right side, is a path that leads to a save point. On the ground next to the save point is a pile of dirt. Use the Entrenching Tool on the dirt pile to unlock the Bullet Shield cheat.
+After securing the howitzer and continuing on with the mission, you will come across a small stream with machine gunners on both sides. Just after this, on the right side, is a path that leads to a save point. On the ground next to the save point is a pile of dirt. Use the Entrenching Tool on the dirt pile to unlock the Men With Hats cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/3f2e613a-0751-40dc-8dd0-a49bdce26d89">
 
@@ -685,7 +694,6 @@ The Ammo Saver achievement is completed in the first video of this mission secti
 _Complete Singapore Sling on normal or greater difficulty._  
 </pre></big>
 
-      
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280534.png">
 
 <big><pre>
@@ -719,7 +727,7 @@ Even though you don't get grenades in this mission, this Service Medal is one of
 
 The Service Medal achievement is completed in the first video of this mission section. Reference that video for how I completed this achievement.
 
-**Bonus Objective 1: POW Rescued (3/3)**
+**Bonus Objective 1: POW Rescued**
 
 Throughout the first section of the mission, there are 3 POWs that need to be saved. The first one can easily be missed if you don't explore enough, while the last two you will naturally save as you progress in the mission. Below are the 3 POW locations in the order that you will come across them:
 - POW 1  
@@ -817,7 +825,7 @@ Towards the end of the mission, after exiting the bar area. Continue down the ha
 _Complete Singapore Sling on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
 
-In this mission you have to rely on just your melee attack for kills as you will not be given grenades. So much for stealth when you can't fire your weapon. That's fine; this mission isn't too bad anyway. When you first start the mission, you can run up and kill the first two enemies immediately in your view. If you are fast enough, you likely won't have been seen by the other enemies yet, but that won't last long. Up ahead there will be a guard walking back and forth, two guards on the right that we can ignore, and another guard on the left. Kill the guard walking back and forth and then the guard on the left. You will be seen at this point, so continue left towards the crane and trucks; there are several guards in this small area. Luckily we can use the machete to take them all out at once. Behind the truck on the left is a generator covered in a net; see 0:40 in the video below. Approach it and press X to cut the rope and turn the generator on. After a few seconds, a large explosion will go off, killing all the enemies in the area. Afterwards you are free to pick up any needed health and continue to the meetup with Tanaka and Rickshaw.
+In this mission you have to rely on just your melee attack for kills as you will not be given grenades. So much for stealth when you can't fire your weapon. That's fine; this mission isn't too bad anyway. When you first start the mission, you can run up and kill the first two enemies immediately in your view. If you are fast enough, you likely won't have been seen by the other enemies yet, but that won't last long. Up ahead there will be a guard walking back and forth, two guards on the right that we can ignore, and another guard on the left. Kill the guard walking back and forth and then the guard on the left. You will be seen at this point, so continue left towards the crane and trucks; there are several guards in this small area. Luckily we can use the machete to take them all out at once. Behind the truck on the left is a generator covered in a net; see 0:40 in the video below. Approach it and press action to cut the rope and turn the generator on. After a few seconds, a large explosion will go off, killing all the enemies in the area. Afterwards you are free to pick up any needed health and continue to the meetup with Tanaka and Rickshaw.
 
 Get in the rickshaw and trigger the scene until the crash happens and Tanaka talks with the approaching guards. Stay back so the guards don't aggro on you and wait until they walk away. Make your way forward through the streets; don't bother trying to do it stealthily; you will be spotted regardless by the enemies rushing out the door. Kill the guard and enter the room with the save spot; save if necessary. Exiting the room will put you on the streets with 4 enemies, one of them a swordsman. You can just jump in the ditch and crawl your way to the end of the street, but I recommend just rushing in and killing them. Otherwise, you end up having like 7 enemies surrounding you, not to mention the ones on the roof that you can't kill. Make the turn and rush ahead to kill these enemies. Now you are in the town square, and while there is lots to do here on a normal playthrough, we don't care about any of it. Make your way to the north alley, killing the enemies in the middle of the square and the 3 enemies that pop out as you reach the alley. At the end of the alley is Bromley; follow him into the building.
 
@@ -834,6 +842,8 @@ https://www.youtube.com/watch?v=gXlWBnkjAhM
 ---
 
 ### Mission 7: In Search of Yamashita's Gold
+
+![image](https://github.com/user-attachments/assets/97d2ffc1-7454-4f6c-8195-a51bef27acdc)
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280535.png">
 
@@ -911,7 +921,7 @@ In the area with the 4 machine gunners, within the structure where the 3rd gunne
 
 <br><br>
 
-**Bonus Objective 1: Destroy Officers' Sake Supply (5/5)**
+**Bonus Objective 1: Destroy Officers' Sake Supply**
 
 Throughout the mission there are 5 sake barrels that you need to destroy. All barrels can be found in the temple before finding Yamashita's gold. The order listed below is the order that you will come across them as you progress through the temple:  
 - Barrel 1  
@@ -1005,7 +1015,7 @@ After Bromley blows the first antiaircraft gun and you find Yamashita's gold, yo
 _Complete In Search of Yamashita's Gold on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
 
-Welcome to what I believe to be the hardest achievement in the set, at least while playing on hard mode. The jungle section has one area in particular that is complete trash to get through. If you've played the mission, then you know exactly which one that is. The transition from the jungle into the temple is difficult as well, with lots of enemies and two machine gunners that can easily kill you. The rooms in the temple can be either easy or hard, depending on the number of grenades you have, so entering the temple with around 10 is pretty important. Otherwise, you are running around in a room trying to melee 5-6 enemies, which is not going to end well for you. Well, let's get started.
+Welcome to what I believe to be one of the hardest achievements in the set. The jungle section has one area in particular that is complete trash to get through. If you've played the mission, then you know exactly which one that is. The transition from the jungle into the temple is difficult as well, with lots of enemies and two machine gunners that can easily kill you. The rooms in the temple can be either easy or hard, depending on the number of grenades you have, so entering the temple with around 10 is pretty important. Otherwise, you are running around in a room trying to melee 5-6 enemies, which is not going to end well for you. Well, let's get started.
 
 Start off in the jungle by ignoring the enemies on the right and continuing down the path on the left. Take out these 3 enemies, two of which usually drop canteens. If you continue straight towards the trees, you can cut a path with the machete, but I don't recommend it. It just makes 3 more enemies that you have to kill, so follow the intended path towards the broken pillars, killing the 3 enemies on the way. Around the bend is an enemy with an automatic weapon and one with an M1 Garand; take care of the auto enemy first. Down the hill will be 3 enemies. You can chuck a grenade down here to kill them or just rush them and melee them one at a time. One of these enemies will drop a medical kit.
 
@@ -1035,6 +1045,8 @@ https://www.youtube.com/watch?v=LA3my4HLA0U
 
 ### Mission 8: A Bridge on the River Kwai
 
+![image](https://github.com/user-attachments/assets/e5f29c64-1cb9-49ad-bc08-7eff9c2622d0)
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280536.png">
 
 <big><pre>
@@ -1042,7 +1054,6 @@ https://www.youtube.com/watch?v=LA3my4HLA0U
 _Complete A Bridge on the River Kwai on normal or greater difficulty._
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280536.png">
 
 <big><pre>
@@ -1050,13 +1061,15 @@ _Complete A Bridge on the River Kwai on normal or greater difficulty._
 _Complete A Bridge on the River Kwai on hard difficulty._
 </pre></big>
 
-{in game intro text}
+The Japanese Army used massive amounts of POW labor to construct critical supply routes throughout Southeast Asia. These rail lines were critical to support and maintain the Japanese troops in these areas; however, they were vulnerable to attack by highly mobile Allied forces operating deep behind enemy lines.
 
 {desc}
 
-https://www.youtube.com/watch?v=
+https://www.youtube.com/watch?v=tUmpDqbzK4U
 
 \* Time references in this section refer to this video
+
+#### Bronze Star Service Medal
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280554.png">
 
@@ -1065,18 +1078,48 @@ https://www.youtube.com/watch?v=
 _Receive the Bronze Star medal in A Bridge on the River Kwai._
 </pre></big>
 
+The Bronze Star Medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
+- Both bonus objectives have been complete.  
+- 85% or greater accuracy.  
+- 89 or fewer hits taken.
 
-**Bonus Objectives**
-    Bonus Objective one: Eliminate 10 guards at the blockade
-    Bonus objective two: Destroy the dock
+{TEXT HERE}
 
-**Film Canister Locations**
+https://www.youtube.com/watch?v=xE1IKq4lRcI
+
+**Bonus Objective 1: Eliminate 10 Guards at the Blockade**
+
+_6:25-8:05 in the above video_
+
+After meeting up with Chindit, follow the tracks to the blockade with the two watch towers. Eliminate 10 enemies at the blockade to complete this objective.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/77a60ec7-4931-4402-adfd-6ed04943276e">
+
+<br><br>
+
+**Bonus Objective 2: Disable Barge Dock**
+
+_9:00 in the above video_
+
+After reaching the blockade, continue down the path to the left until you reach a small bridge. In the water below on the right side is a barge with multiple enemies and explosive barrels. Shoot the the barrels to complete this objective.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/254886c6-06f8-4d79-83b7-8e70bc9cdfab">
+
+#### Film Canisters
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280571.png">
 
 <big><pre>
 [One Last Pickup Before the Final Jump (3)](https://retroachievements.org/achievement/253040)
 _Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai._
 </pre></big>
+_14:05 in the above video_
+
+After the mission start, instead of moving ahead,  turn around. Use the machete to open a secret passage. Kill some enemies and use action to swing into a secret cave where inside you can find the first canister and a T-11 LMG.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/60427586-19ce-4411-b0c7-d87623c95758">
+<br><br>
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280563.png">
 
 <big><pre>
@@ -1084,27 +1127,43 @@ _Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai.
 _Find the Film Canister to unlock the Valor In History for A Bridge on the River Kwai._
 </pre></big>
 
-   Film canister 1: After the mission start, instead of moving ahead,  turn around. Use the machete to open a secret passage. Kill some enemies and use action to swing into a secret cave where inside you can find the first canister and a T-11 LMG.
-   
-   Film canister 2: On top of the train. You need to go back up on topof the train before the 3rd tanker.
+_1:00 in the above video_
 
-**Cheat Location**: Perfectionist Mode
+At the very start of the mission, turn around and use the machete to reveal a secret path. Follow that path to the cliff and swing across into the secret cave. Inside the cave you can find the Film Canister on the ground behind the enemies.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/7fd1a0b5-5efc-4b4c-a917-03c8cf2b9362">
+
+#### Cheat: Perfectionist Mode
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280587.png">
 
 <big><pre>
 [Perfectionist Mode (5)](https://retroachievements.org/achievement/253056)
 _Use the Entrenching Tool to unlock the Perfectionist Mode cheat code in A Bridge on the River Kwai._
 </pre></big>
-After you meet the Chindits and pass the area where the Japanese soldiers jump over the rocks, you come up to a roadblock with two guard towers. Kill 10 enemies in that roadblock. That completes Bonus Objective 1 and opens the area to the right. The mound of dirt is in that area to the right of the road block.
 
-**Multiplayer Skin Location**: Chindit
+_8:10 in the Service Medal video_
+
+After meeting up with Chindit, follow the tracks to the blockade with the two watch towers. Eliminate 10 enemies at the blockade to complete the bonus objective and open the door to the right of the blockade. Enter the door and continue into the next area. Use the Entrenching Tool on the dirt pile in the middle to unlock the Perfectionist Mode cheat.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/890bccdf-e728-4a9d-b376-9f3564a4a2ee">
+
+#### Multiplayer Skin: Chindit
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280579.png">
 
 <big><pre>
 [Chindit (5)](https://retroachievements.org/achievement/253048)
 _Use the Skeleton Key to unlock the Chindit multiplayer skin in A Bridge on the River Kwai._
 </pre></big>
-Once you have met up with the Chindits, you'll find it in the first cave.
+
+After meeting up with Chindit, follow the tracks until you reach the large cliffs on either side of the track. Take the left path off the track before the cliffs. The chest containing the Chindit multiplayer skin will be in the hut on top of the hill. Use the Skeleton Key to open it.
+
+https://www.youtube.com/watch?v=f0wpJOw5zfo
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/ec6397e0-ff51-49bd-9418-8e427e12a063">
+
+#### Ammo Saver
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280543.png">
 
@@ -1113,9 +1172,15 @@ Once you have met up with the Chindits, you'll find it in the first cave.
 _Complete A Bridge on the River Kwai on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
+This one is pretty easy. Couple tricky sections but not that bad. practice the elephant section and know where the tree top enemies are, otherwise they can kill you pretty quickly.
+
+https://www.youtube.com/watch?v=
+
 ---
 
 ### Mission 9: Supercarrier Sabotage
+
+![image](https://github.com/user-attachments/assets/f851ad5e-8c25-496d-a09a-880eca4d745f)
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280537.png">
 
@@ -1132,20 +1197,111 @@ _Complete Supercarrier Sabotage on normal or greater difficulty._
 _Complete Supercarrier Sabotage on hard difficulty._
 </pre></big>
 
-{in game intro text}
+Japan was quick to grasp that aircraft carriers, not battleships, were the key to domination of the Pacific. However, combat losses were high, especially in pivotal battles like Midway, where four carriers were lost. In response, Japan started a program of supercarriers with armored decks, theoretically able to withstand external damage far better than normal carriers.
 
 {desc}
 
-https://www.youtube.com/watch?v=
+- NO GRENADES
+- Start and go downstairs
+- first door on left has 1st valve (show picture)
+    - also has medkit
+- continue down hallway and kill guards
+    - last box on right has med kit, before going around the corner
+    - first box around corner has canteen
+- Continue down next hallway.
+    - Door on right can be opened and has medkit
+    - second door has field surgeon pack
+- take left to next section
+    - valve 2up top at end
+- take right
+    - fist door on right has a canteen and 2 med kits
+    - next door on left has med kit
+- take right
+    - door on right can be opened to the kitchen. contains sushi and med kit
+    - left section has two rooms
+        - left has a med kit and a valve
+        - right has a med kit
+- follow hall and take left
+    - left door has 5 enemies, 1 med kit, 1 film canister, cheat
+        - likely canteen drops for an enemy or two
+- follow hall to end and enter left door
+    - vent 4 in this section
+- continue on
+    - next door has med kit and a save
+- go downstairs into large room.
+    - Has two rooms on each side. go into each and turn the vents and destroy the fuel monitor
+        - 1 left - med kit
+        - 1 right - nothing
+        - break valves as you walk to the second set of rooms. so you can get a  head start on Bromley
+        - 2 left - Nothing
+        - 2 right - medkit
+    - med kit on right after you cross first walkway before getting to any of he rooms
+- walk into middle after turning all the vents and destroying everything and wait for Bromley
+    - Follow Bromley into the gold room
+    - AMMO SAVER
+        - As soon as Bromley starts talking make your way to the end door so you can more easily take out the guards. If you are following Bromley then can do some damage to you bad
+    - med kit at the of catwalk before going into the gold room door.
+- Enter gold room
+    - You can't be killed in here, but you can take hit counts...and you will
+    - You can kind of keep to the outer walls annd take out the 3 on fllor enemies before"discovering the gold"
+        - After discovering it the gas will come in and you will be gunned by the enemies up top.
+- RIP tanaka
+    - I think the skin is in here??????
+- On left in room is a  save spot and 2 field surgeon packs
+    - keep this in mind as you may need to backtrack for health
+- continue into open hanger.
+    - box next to right barrell has med kit.
+    - kill enemies, backtrak for health, repeat
+        - should be able to leave with fill health having killed all enemies
+- go outside and take route.
+    - upstains box on right has  2 med kits and 1 field surgeon pack
+- enter next hanger area from second doorway on left - with full health
+    - boxes straight ahead ahs med kit (across floor)
+    - may be better to try to kill all enmeis, there is a lot of health that you can backtrack to get as you go outside and get mowed down by them
+    - Recommended stat
+        - careful with the plane hitboxes, some can be jank
+        - run to med kit box, collect,
+        - run to center control room
+            - open hanger doors
+            - collect first imperial orders
+        - There is a med kit and field surgron pack ni the boexes on the opposite side of the newly opened dorr
+        - You can also use the machete to cut the net and reveal 2 more field surgron packs.
+            - Though you need to crouch to get them
+            - not the safest option unless you are planning on killing all enemies
+        - run to new open section
+        - go out to ledge, kill enemies, run back in for health
+        - second upper section has multiple enemies and two canteens in the first two boxes on left
+        - straight way has two big boxes
+            - taking cover behind the sond one will still allow the sowrdsman to hit you
+        - finish outside section and go inside to the crew corters
+- back inside, go up stairs
+    - immediately go left and corcle around to kill all the japs
+- continue forward
+    - tworooms
+        - left bathroom with nothig
+        - right dining room  wth field surgeon pack
+- Continnuen upstairs again
+    - imperial ordsers 2 on table. hall on right
+    - hall has tw rooms
+        - left is save spot
+        - right is bathroom with field surgeon pack
+    - contineun and kill all enemies
+- go upstairs again
+    - left room has bonus objective 1
+- continue forward killing all japs. table at end has 3rd imperisal order and film canistor 2 sittin ong ground next to it
+- follow path upstairs
+    - kill two guards
+- follow path again outside and kill the remin guards
+    - field surgron pack in box
+- follow path to plane and win
+    - you can still take hits at this point (about 6 ish) so it's worth shooing if you are going for the medal and are close to the hit threashold
+
+https://www.youtube.com/watch?v=SNsS0zGIPVM
 
 \* Time references in this section refer to this video
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280544.png">
+#### Silver Star Service Medal
 
-<big><pre>
-[Supercarrier Sabotage - Ammo Saver (10)](https://retroachievements.org/achievement/253013)
-_Complete Supercarrier Sabotage on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
-</pre></big>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280555.png">
 
 <big><pre>
@@ -1153,17 +1309,57 @@ _Complete Supercarrier Sabotage on normal or greater difficulty without taking a
 _Receive the Silver Star medal in Supercarrier Sabotage._
 </pre></big>
 
+The Silver Star Medal and Skeleton Key is unlocked by completing the mission with the following conditions met:  
+- Both bonus objectives have been complete.  
+- 50% or greater accuracy.  
+- 149 or fewer hits taken.
 
-**Bonus Objectives**
-    Bonus Objective 2 - 3 Imperial Orders
+{text}
 
-**Film Canister Locations**
+**Bonus Objective 1: Send False Radio Transmission**
+
+_18:00 in the above video_
+
+After collecting the second Imperial Orders from the operations room, make your way upstairs to the next floor. The first room on the left will contain radio equipment. Press action on the equipment to complete this objective.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/2b724812-162b-43a7-91c0-4ae5206623a5">
+
+<br><br>
+
+**Bonus Objective 1: Imperial Orders Found**
+
+Throughout the mission there are 3 Imperial Orders that you need to collect. The order listed below is the order that you will come across them as you progress through the carrier:
+
+- Imperial Order 1
+    - _12:30 in the above video_  
+    - After entering the second large hanger, make your way to the control room in the center that contains the hanger door controls. In this room on the table is the first set of Imperial Orders.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/ba94abfe-13bf-4172-a170-58af8f9e0237">
+- Imperial Order 2
+    - _16:50 in the above video_  
+    - After reentering the carrier after completing the two large hangers, after going up the second set of steps you will come across the operations room. In this room is a large table with a map of the battlegrounds and little yellow ships. On the corner of the table is the second set of Imperial Orders.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/403779ba-0f57-414f-89fc-1fe8478f615b">
+- Imperial Order 3
+    - _18:30 in the above video_  
+    - After collecting the second Imperial Orders from the operations room, make your way upstairs to the next floor. At the end of this floor is a table with the final set of Imperial Orders.
+    - <img align="center" width="400" src="https://github.com/user-attachments/assets/ae6a599d-3aac-42c2-b6d9-ebd124bcf968">
+
+#### Film Canisters
+
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280564.png">
 
 <big><pre>
 [Important Planning Material (3)](https://retroachievements.org/achievement/253033)
 _Find the Film Canister to unlock the Valor In History for Supercarrier Sabotage._
 </pre></big>
+
+_18:30 in the above video_
+
+Collect the final set of Imperial orders and walk around the table to find the Film Canister sitting on the ground.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/6c17302d-5468-49a1-ab85-88d23a9d9b3d">
+
+<br><br>
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280572.png">
 
@@ -1172,27 +1368,54 @@ _Find the Film Canister to unlock the Valor In History for Supercarrier Sabotage
 _Find the Film Canister to unlock the Storyboard for Supercarrier Sabotage._
 </pre></big>
 
-Film canister 1: On the same room where the immortality bonus is located.
+_3:10 in the above video_
 
-Film canister 2: Beside the table close to the third Imperial Order. (After being held captive)
+Open the 3rd vent and make your way through the hallways to the 4th vent. In the curved hallway just before the room with the 4th vent is a closed door. Inside this room is 5 enemies, the Immortality cheat, and the Film Canister. The Film Canister is sitting on the ground at the back of the room.
 
-**Cheat Location**: Immortality
+<img align="center" width="400" src="https://github.com/user-attachments/assets/a2807de1-3bbb-4989-9222-5bc8c1d09168">
+
+#### Cheat: Immortality
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280588.png">
 
 <big><pre>
 [Immortality (5)](https://retroachievements.org/achievement/253057)
 _Use the Entrenching Tool to unlock the Immortality cheat code in Supercarrier Sabotage._
 </pre></big>
-After opening the 3rd red vent and going through the kitchen, you will come upon a room full of Jap Pilots, Look at the lockers in that room, the darker one can have the entrenching tool used on it to unlock the cheat.
 
-**Multiplayer Skin Location**: Commander Shima
+_3:20 in the above video_
+
+Open the 3rd vent and make your way through the hallways to the 4th vent. In the curved hallway just before the room with the 4th vent is a closed door. Inside this room is 5 enemies, the Immortality cheat, and a Film Canister. Use the Entrenching Tool on the dark locker door to the left after entering the room to unlock the Immortality cheat.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/1e5ce7da-867e-441c-9913-c88b54f8ba74">
+
+#### Multiplayer Skin: Commander Shima
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280580.png">
 
 <big><pre>
 [Commander Shima (5)](https://retroachievements.org/achievement/253049)
 _Use the Skeleton Key to unlock the Commander Shima multiplayer skin in Supercarrier Sabotage._
 </pre></big>
-This last skin can be found be in the strategy room. (After being held captive)
+
+_16:55 in the above video_
+
+After reentering the carrier after completing the two large hangers, after going up the second set of steps you will come across the operations room. In this room is a large table with a map of the battlegrounds and little yellow ships. On the corner of the table is the second set of Imperial Orders. In the corner of the room is the chest containing the Commander Shima multiplayer skin. Use the Skeleton Key to open it.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/a70bf38e-7416-4573-9db5-a14e1134fe0f">
+
+#### Ammo Saver
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280544.png">
+
+<big><pre>
+[Supercarrier Sabotage - Ammo Saver (10)](https://retroachievements.org/achievement/253013)
+_Complete Supercarrier Sabotage on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
+</pre></big>
+
+{text}
+
+https://www.youtube.com/watch?v=6eq6385ifPA
 
 ---
 
@@ -1202,6 +1425,10 @@ This last skin can be found be in the strategy room. (After being held captive)
 [Navy Cross (25)](https://retroachievements.org/achievement/253025)
 _Receive the Navy Cross medal for receiving all other medals._
 </pre></big>
+
+Not much to say with this one. The final Navy Cross Service Medal is awarded after all other 9 Service Medals have been collected.
+
+<img align="center" width="400" src="https://github.com/user-attachments/assets/4ebb687f-1eaf-4a95-ad89-7fe475e2234f">
 
 ---
 
