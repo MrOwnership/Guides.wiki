@@ -41,13 +41,15 @@ TODO:  
 - Note that all videos and achievements were unlocked on hard mode, though only the [HARD] mode ones specified require it.
     - Normal mode is much easier as you take much less damage
     - remove tip of playing on hard mode.
-- [ ] M8
-    - [ ] Main writeup
-    - [ ] Ammo saver
+- [x] M8
+    - [x] Main writeup
+    - [x] service medal
+    - [x] Ammo saver
 - [ ] M9
-- [ ] Multiplayre
+    - [ ] all
+- [ ] Multiplayer
 - [ ] update 1st to first
-    - [ ] and the other numbers
+    - [ ] and the other numbers...maybe
 
 ---
 
@@ -905,7 +907,7 @@ The Asiatic Pacific Campaign medal and Skeleton Key is unlocked by completing th
  - 85% or greater accuracy.  
  - 49 or fewer hits taken.
 
-This mission specifically requires you to get at least 85% accuracy, rather than the typical 75%, which alone isn't that bad using the Springfield for head shots. The real struggle here comes with the hits taken requirement, as there are multiple sections of this map where you are bombarded with enemies and machine gunners. It can be rough at times. There are two main spots in the jungle that can hurt your hit count: the open area with the ramp up to the ledge on the right and the area right after with the 4 machine gunners. In the first area, take the high ground on the right and snipe as many enemies as you can. The second area is annoying; you can easily take out the first machine gunner, but the second one is a pain. That and the constant stream of enemies running can easily catch you off guard and cause you to take several hits. Be sure to spam grenades here.
+This mission requires you to get at least 85% accuracy, rather than the typical 75%, which alone isn't that bad using the Springfield for head shots. The real struggle here comes with the hits taken requirement, as there are multiple sections of this map where you are bombarded with enemies and machine gunners. It can be rough at times. There are two main spots in the jungle that can hurt your hit count: the open area with the ramp up to the ledge on the right and the area right after with the 4 machine gunners. In the first area, take the high ground on the right and snipe as many enemies as you can. The second area is annoying; you can easily take out the first machine gunner, but the second one is a pain. That and the constant stream of enemies running can easily catch you off guard and cause you to take several hits. Be sure to spam grenades here.
 
 The area entering the temple has a bunch of enemies, but they are pretty easy to take out from afar with the Springfield. Be aware of the two machine gunners on either side of the stairs leading to the temple, as well as the 3 enemies that spawn as you reach the top. Inside the temple are several rooms and hallways with a bunch of enemies, but for the most part they can be taken care of fairly easily either with grenades or poking out from cover to kill them. The room with the Lotus Flower, in particular, can be rough if you don't have any grenades going in. There are 4-5 enemies waiting directly in front of you as you enter, so be sure to toss a grenade or two in there before rushing in to kill the rest of the enemies. Other than that, take it slow, hide behind cover, chuck grenades, and keep your accuracy high. This one is one of the more challenging Service Medal achievements, but ultimately not that bad.
 
@@ -1015,7 +1017,7 @@ After Bromley blows the first antiaircraft gun and you find Yamashita's gold, yo
 _Complete In Search of Yamashita's Gold on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_  
 </pre></big>
 
-Welcome to what I believe to be one of the hardest achievements in the set. The jungle section has one area in particular that is complete trash to get through. If you've played the mission, then you know exactly which one that is. The transition from the jungle into the temple is difficult as well, with lots of enemies and two machine gunners that can easily kill you. The rooms in the temple can be either easy or hard, depending on the number of grenades you have, so entering the temple with around 10 is pretty important. Otherwise, you are running around in a room trying to melee 5-6 enemies, which is not going to end well for you. Well, let's get started.
+Welcome to what I believe to be the hardest achievement in the set. The jungle section has one area in particular that is complete trash to get through. If you've played the mission, then you know exactly which one that is. The transition from the jungle into the temple is difficult as well, with lots of enemies and two machine gunners that can easily kill you. The rooms in the temple can be either easy or hard, depending on the number of grenades you have, so entering the temple with around 10 is pretty important. Otherwise, you are running around in a room trying to melee 5-6 enemies, which is not going to end well for you. Well, let's get started.
 
 Start off in the jungle by ignoring the enemies on the right and continuing down the path on the left. Take out these 3 enemies, two of which usually drop canteens. If you continue straight towards the trees, you can cut a path with the machete, but I don't recommend it. It just makes 3 more enemies that you have to kill, so follow the intended path towards the broken pillars, killing the 3 enemies on the way. Around the bend is an enemy with an automatic weapon and one with an M1 Garand; take care of the auto enemy first. Down the hill will be 3 enemies. You can chuck a grenade down here to kill them or just rush them and melee them one at a time. One of these enemies will drop a medical kit.
 
@@ -1063,7 +1065,7 @@ _Complete A Bridge on the River Kwai on hard difficulty._
 
 The Japanese Army used massive amounts of POW labor to construct critical supply routes throughout Southeast Asia. These rail lines were critical to support and maintain the Japanese troops in these areas; however, they were vulnerable to attack by highly mobile Allied forces operating deep behind enemy lines.
 
-{desc}
+This mission is pretty fun and relatively easy. The most difficult part is the elephant ride towards the end of the mission. You start off by parachuting into the Burmese jungle near the River Kwai with the ultimate goal of obtaining proof of Commander Shima's plan and discovering the final destination of the gold. As you progress through the jungle, you'll be bombarded by enemy forces, both up high on the rocks and down low in the foxholes. As you make your way through the jungle, you'll rendezvous with Chindits and continue along the rail line. Shortly after, you get to take a ride on an elephant while arming a machine gun to take out enemy troops. All leading up to the bridge over the River Kwai. As Shima's train is crossing, it's your job to stop it and complete the mission. Make your way through the train car chaos to meet with Bromley, find Shima's proof, and escape by jumping off the bridge.
 
 https://www.youtube.com/watch?v=tUmpDqbzK4U
 
@@ -1083,7 +1085,9 @@ The Bronze Star Medal and Skeleton Key is unlocked by completing the mission wit
 - 85% or greater accuracy.  
 - 89 or fewer hits taken.
 
-{TEXT HERE}
+This Service Medal achievement is not that difficult. While the threshold for accuracy rises to at least 85%, the threshold for hits taken also rises to at most 90 hits taken. So there is a bit of a tradeoff, but hits taken is always the more difficult threshold to make, so the tradeoff is in your favor. You can use well-aimed Springfield shots from a distance to keep your accuracy high throughout the mission. There are a couple of sections where you get ambushed by several enemies that can do some real damage on the hit count, but some grenades tossed at a distance can make these sections much easier. When you get to the rail line, you want to make sure you take the path up the rock foundation; it's much easier to take out the enemies up top that way. After meeting up with Chindits and continuing along the rail line, you will come across alternating rock cover formations that will spawn several enemies each. As long as you chuck some grenades behind each one and blow up the explosive barrels, you will have less enemies to deal with. Complete the blockade and barge bonus objectives and then make your way to where the elephant is. This section can be tricky because of how jittery the elephant's movement is and the couple of enemies in the tree that are very difficult to spot. Recommend practicing this section a few times to learn the enemy spawn locations before trying out a full run for this achievement. The rest of the mission is a cakewalk: derail the train, find Bromley, and jump off the exploding bridge. Just be sure to keep track of your accuracy and hit counts throughout the mission.
+
+The video below shows my run unlocking this achievement.
 
 https://www.youtube.com/watch?v=xE1IKq4lRcI
 
@@ -1172,9 +1176,15 @@ https://www.youtube.com/watch?v=f0wpJOw5zfo
 _Complete A Bridge on the River Kwai on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
-This one is pretty easy. Couple tricky sections but not that bad. practice the elephant section and know where the tree top enemies are, otherwise they can kill you pretty quickly.
+Much like the Service Medal achievement, this one is fairly easy with a couple of tricky parts. After starting the mission, immediately turn around and use the machete to find the secret path. Continue forward and melee the enemies in your way. Before swinging on the vine into the cave, you can break the box to get a med kit; you should be at nearly full health. Take out the enemies in the cave and the enemies outside the cave on the tree limb with a couple grenades. Look towards the rail line for the four enemies and chuck some grenades at them to take care of them. Hop off the edge and break the large box up the small ramp for some health if you need it; otherwise, progress towards the rail line. When you reach the rail line, toss a grenade to the left by the boxes to take out the couple of enemies there. Head to the right off the rail line path and take out the two enemies that pop out of the foxholes. Proceed up the trail past the mounted machine gun, don't use the gun otherwise several enemies will spawn in and charge at you. Take out the two enemies at the top of the hill and push the boulder to destroy the truck and a few enemies below. Collect the med kit up here and make your way down the trail towards Chidits.
 
-https://www.youtube.com/watch?v=
+Continue down the rail line with Chindits and crew and enter the cave on the right. While you are not required to go in here, I recommend it as there is a grenade pickup and a field surgeon pack, so you should leave with full health. Continue down the rail line until you come across one of Chindits' men next to three boxes; break the middle box for another grenade pickup. This next section has four rock formations that alternate on either side of the rail line. Behind each is a couple of enemies and an explosive barrel. You'll want to throw a grenade behind each formation from a distance to blow up the barrel before getting too close; otherwise, the enemies will run out at you. Approach the turn in the rail line and make your way cautiously past the rock formations towards the blockade. We don't care about the blockade, so ignore the enemies and continue past it on the left path.
+
+Continue down the path, taking out the two foxhole enemies, and make your way across the small bridge above the barge. Before you reach the two enemies on the mounted gun, toss a grenade to take them out. As you walk forward, six enemies will charge in from behind you. Common instinct would be to get on the gun and mow them down, but that's not the best approach. You can easily just melee the enemies one by one as they run at you without the worry of taking any damage. Within the boxes is a med kit that you can pick up if you need it. Welcome to the elephant section. Before getting on the elephant, go behind it and cut the tree to reveal a path leading to more health and a grenade pickup. This elephant section can be a bit janky, and on hard mode, it can easily kill you if you get behind or miss taking out certain enemies. Recommend practicing it a few times to make sure you know where each of the tree enemies are as well as which enemies have machine guns, so you can prioritize them first. When ready, hop on the elephant and start shooting.
+
+After getting off the elephant, you meet up with your pal Bromley. Take the path to the right and kill the two enemies on the cliff edge and pick up some health, then head up the left path to the main train tracks and bridge. Run through the open area past the two guard towers and up the path to the crane. Kill the enemy up here and use the crane to derail the incoming train. Pick up the med kit and make your way back down towards the wreckage. Toss a couple of grenades at the first train car door before getting too close. As you approach it, the door will open and several enemies will start running out. The preemptive grenades should take several of them out. Not much else to say about this section; the enemies are usually in packs of two or three. The only section of real concern is the final fuel tank; there is a pack of four enemies there that can bum rush you. A well-placed grenade can make quick work of them. Or if you're like me, a poorly placed grenade can almost blow yourself up. Anyways, make your way through the bridge, opening the fuel tanks, taking out the enemies, finding Bromley, and back to the final last train car, where you make your jump off the bridge and into unlocking this achievement.
+
+The Ammo Saver achievement is completed in the first video of this mission section. Reference that video for how I completed this achievement.
 
 ---
 
@@ -1189,7 +1199,6 @@ https://www.youtube.com/watch?v=
 _Complete Supercarrier Sabotage on normal or greater difficulty._
 </pre></big>
 
-    
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280537.png">
 
 <big><pre>
@@ -1200,101 +1209,6 @@ _Complete Supercarrier Sabotage on hard difficulty._
 Japan was quick to grasp that aircraft carriers, not battleships, were the key to domination of the Pacific. However, combat losses were high, especially in pivotal battles like Midway, where four carriers were lost. In response, Japan started a program of supercarriers with armored decks, theoretically able to withstand external damage far better than normal carriers.
 
 {desc}
-
-- NO GRENADES
-- Start and go downstairs
-- first door on left has 1st valve (show picture)
-    - also has medkit
-- continue down hallway and kill guards
-    - last box on right has med kit, before going around the corner
-    - first box around corner has canteen
-- Continue down next hallway.
-    - Door on right can be opened and has medkit
-    - second door has field surgeon pack
-- take left to next section
-    - valve 2up top at end
-- take right
-    - fist door on right has a canteen and 2 med kits
-    - next door on left has med kit
-- take right
-    - door on right can be opened to the kitchen. contains sushi and med kit
-    - left section has two rooms
-        - left has a med kit and a valve
-        - right has a med kit
-- follow hall and take left
-    - left door has 5 enemies, 1 med kit, 1 film canister, cheat
-        - likely canteen drops for an enemy or two
-- follow hall to end and enter left door
-    - vent 4 in this section
-- continue on
-    - next door has med kit and a save
-- go downstairs into large room.
-    - Has two rooms on each side. go into each and turn the vents and destroy the fuel monitor
-        - 1 left - med kit
-        - 1 right - nothing
-        - break valves as you walk to the second set of rooms. so you can get a  head start on Bromley
-        - 2 left - Nothing
-        - 2 right - medkit
-    - med kit on right after you cross first walkway before getting to any of he rooms
-- walk into middle after turning all the vents and destroying everything and wait for Bromley
-    - Follow Bromley into the gold room
-    - AMMO SAVER
-        - As soon as Bromley starts talking make your way to the end door so you can more easily take out the guards. If you are following Bromley then can do some damage to you bad
-    - med kit at the of catwalk before going into the gold room door.
-- Enter gold room
-    - You can't be killed in here, but you can take hit counts...and you will
-    - You can kind of keep to the outer walls annd take out the 3 on fllor enemies before"discovering the gold"
-        - After discovering it the gas will come in and you will be gunned by the enemies up top.
-- RIP tanaka
-    - I think the skin is in here??????
-- On left in room is a  save spot and 2 field surgeon packs
-    - keep this in mind as you may need to backtrack for health
-- continue into open hanger.
-    - box next to right barrell has med kit.
-    - kill enemies, backtrak for health, repeat
-        - should be able to leave with fill health having killed all enemies
-- go outside and take route.
-    - upstains box on right has  2 med kits and 1 field surgeon pack
-- enter next hanger area from second doorway on left - with full health
-    - boxes straight ahead ahs med kit (across floor)
-    - may be better to try to kill all enmeis, there is a lot of health that you can backtrack to get as you go outside and get mowed down by them
-    - Recommended stat
-        - careful with the plane hitboxes, some can be jank
-        - run to med kit box, collect,
-        - run to center control room
-            - open hanger doors
-            - collect first imperial orders
-        - There is a med kit and field surgron pack ni the boexes on the opposite side of the newly opened dorr
-        - You can also use the machete to cut the net and reveal 2 more field surgron packs.
-            - Though you need to crouch to get them
-            - not the safest option unless you are planning on killing all enemies
-        - run to new open section
-        - go out to ledge, kill enemies, run back in for health
-        - second upper section has multiple enemies and two canteens in the first two boxes on left
-        - straight way has two big boxes
-            - taking cover behind the sond one will still allow the sowrdsman to hit you
-        - finish outside section and go inside to the crew corters
-- back inside, go up stairs
-    - immediately go left and corcle around to kill all the japs
-- continue forward
-    - tworooms
-        - left bathroom with nothig
-        - right dining room  wth field surgeon pack
-- Continnuen upstairs again
-    - imperial ordsers 2 on table. hall on right
-    - hall has tw rooms
-        - left is save spot
-        - right is bathroom with field surgeon pack
-    - contineun and kill all enemies
-- go upstairs again
-    - left room has bonus objective 1
-- continue forward killing all japs. table at end has 3rd imperisal order and film canistor 2 sittin ong ground next to it
-- follow path upstairs
-    - kill two guards
-- follow path again outside and kill the remin guards
-    - field surgron pack in box
-- follow path to plane and win
-    - you can still take hits at this point (about 6 ish) so it's worth shooing if you are going for the medal and are close to the hit threashold
 
 https://www.youtube.com/watch?v=SNsS0zGIPVM
 
@@ -1314,7 +1228,9 @@ The Silver Star Medal and Skeleton Key is unlocked by completing the mission wit
 - 50% or greater accuracy.  
 - 149 or fewer hits taken.
 
-{text}
+Surprisingly, for being the last mission in the game, this is one of the easier Service Medal achievements. You are given a lot of room for error with a required accuracy of only 50% and no more than 149 hits taken. You are only given machine guns in this mission, so be careful not to go crazy when shooting; otherwise, your accuracy could take a hit. On top of that, you are not given any grenades, so melee and shooting are your only options to take out enemies. The only real enemies of concern are the ones wearing full blue clothes with the T-99. They can tack on a bunch of hits and do a lot of damage if you are not careful around them; prioritize taking them out first when possible. If you are concerned about your accuracy, you can cheese one of the enemies in the gold room, allowing you to shoot at him indefinitely, raising your accuracy without doing any damage to the enemy. You can see this briefly in my video. The second half of the mission, after being captured, is by far the harder section. The large open hangars, crowded walkways, and jam-packed enemies can be hard to take out without sacrificing taking several. But realistically, as long as you play somewhat carefully, you should be fine on the hit count. The end of the mission involves you and Bromley escaping the carrier by plane. You can still take hits during this escape sequence, about 5-7, so shoot the planes around you if you are too close to 150 total hits.
+
+The video above shows my run to get this achievement.
 
 **Bonus Objective 1: Send False Radio Transmission**
 
@@ -1413,7 +1329,17 @@ After reentering the carrier after completing the two large hangers, after going
 _Complete Supercarrier Sabotage on normal or greater difficulty without taking any shots. [Mounted weapons excluded]_
 </pre></big>
 
-{text}
+This achievement is pretty difficult, easily one of the hardest in the set. The mission throws enemies at you at every turn, and getting caught off guard can easily end your run. Luckily, this mission also has tons of health drops, which will be very important in this mission more than others. It's important to know where these drops are, as you will need to backtrack to collect them at certain points throughout the mission. The large hangars and paths between them outside the carrier are very difficult to navigate without taking a lot of damage. The lack of grenades this mission makes it even more difficult to handle the spread-out enemies. Going into these sections without nearly full health is oftentimes a big mistake. No worries, I'll outline where the useful health picks are and some strategies on navigating through this enemy-packed mission.
+
+Start the mission and make your way downstairs; note the med kit at the top of the steps. Go into the first room on the left, kill the guard, and open the first vent; there is a med kit on the ground in this room as well. Exit the room and continue down the hall past the first set of boxes; here will be a few enemies that you can melee. The box nearest the corner on the right has a med kit if you need it. At the beginning of the next hallway section is a small box with a canteen in it. Rush forward and charge towards the blue enemies with the T-99 and take him out; take the two enemies behind him out afterwards. If you complete this section and rush towards the next vent fast enough, some of the enemies will not spawn in. If they do, you can easily take them out. Remember, you have passed several med kits already that you can backtrack to collect if you need to. After opening the second vent, continue down the hallway. If you want, you can go into the closed door on the right. It has a few enemies but also has two med kits. The enemies inside aren't hard to kill if you go around the bunk beds rather than through the middle of them. Continue down the hallway, noting the room on the left with the med kit inside. Make your way to the cafeteria and open the third vent, killing the enemies in there along the way. The room across the side hall has two swordsmen and a med kit, and the room across from the side hall has some sushi and a med kit. Make your way through the rest of the hall to the room with the fourth vent, open it, and continue forward.
+
+Before going downstairs, you can open the door at the top of the steps to reveal a save spot and a field surgeon pack. Make your way down the stairs, killing the enemies, and into the large room with the fuel tanks. Go left and make your way across the catwalk; there will be two enemies here. The best thing to do is just rush them and then take a right off the catwalk to collect the med kit sitting there. Continue forward to clear out the rooms on the right side. Both had a vent to open and a control box to destroy. The room on the left also has a med kit. Make your way to the other set of rooms on the other side, breaking the four fuel values on the way. Clear out the last two rooms and grab the med kit in the right room. Approach the broken fuel valves until Bromley starts to come in and set up the explosives. When he starts talking, make your way to the gold room. You want to be well in front of him; otherwise, the three enemies with the T-99s will give you a rough time. If you are well in front of Bromley, you can catch the enemies as they enter the room and melee them one by one. There is a med kit at the end of the walkway before the gold room that you can pick. I recommend having full health before entering the gold room, so backtrack to get health. You can't take damage in the gold room, so enter when ready and get captured.
+
+Get ready for the hard part. You're tied up, and Shima is now interrogating you and Bromley. At the end of the scene (RIP Tanaka), melee the two guards that rush into the room. If you follow Bromley into the next room, there will be two field surgeon packs in there, but you have full life already, like I told you to be, so don't grab these. The game does create an autosave point here, so if you die, it's not that big of a deal; the achievement will still be active. Anyways, make your way up to the first hangar and run forward towards the two enemies by the explosive barrels. Melee them both and then break the box next to the right explosive barrel for a med kit. Turn around and go towards the two enemies in the corner; you should have enough health to melee at least one of them. You are probably pretty low on health at this point, though, so make your way back to the starting room and pick up one of the field surgeon packs. Make your way back to the hangar and take out the rest of the enemies; be careful of the T-99 enemies that come in from the outside path. Proceed outside and melee the first two enemies you see; as long as you have 1/3 health, you will be fine. On the elevated section where the second enemy was, there are multiple boxes. Two of them have med kits, and one has a field surgeon pack; make sure you pick up one of them and then continue down the other side. Rush the three enemies and melee them. As long as you are quick enough, the two T-99 gunners won't have much time to even shoot at you. Watch out for the T-99 gunner on the next level up; you can't reach him yet, but he can certainly shoot you.
+
+The next hangar is even bigger, but there are several health drops and not too many enemies to deal with. Enter in from the first door, head towards the left side of the hangar, and melee any enemies that are close by. At the very end of the hangar by the large door is a set of boxes with a med kit. On the opposite side of the control room is another set of boxes with a field surgeon pack and a net that can be cut to reveal two more field surgeon packs. Make your way around the hangar and kill the rest of the enemies, and then take out the two enemies in the control room; both of them will drop. Open the hangar doors and approach the next hangar section. The set of boxes to the left of the now-opened door has a med kit. Go into the next room and kill the three enemies in there and then proceed up the stairs. This next outside section can be tough as well, but you should have several health pickups in the previous rooms that you can backtrack to pick up when necessary. Outside the door is one enemy that will very likely hit you; take the hit and kill him. Up the stairs are two more enemies that you will probably take another hit on, but they aren't too bad to take out. The next lower section has three enemies, with the far one being a T-99 gunner. If you don't have at least 3/4 health, then go backtrack to pick some up. Make your way down the steps and prioritize the T-99 gunner, taking one of the other enemies out along the way. Before making your way up the next set of stairs, make sure you have nearly full health; you don't want to get this far and then die. Proceed up the stairs towards the enemies and take out the first two. The third enemies will be near the two large boxes, both of which have canteens in them that you can pick up. The last enemies are near the next set of large boxes. Take all of them out and make your way towards the entrance back into the carrier. Two more enemies will come out the door and hide behind the boxes in the way, but they are easy to take out. Make your way back inside the carrier. Congrats, you've gotten past the hardest part, but you're not out of the woods yet.
+
+Make your way up the stairs and immediately turn left and make your way around the hallway. Take out the enemies in your way and continue forward; note the field surgeon pack in the small dining room. Make your way upstairs again and take caution as you enter the operations room. Down the hall are two T-99 enemies that will immediately start shooting at you and can easily kill you if you are not careful. Run into the bathroom on the right to take cover; note the field surgeon pack in here. Pop out and rush the two enemies; if you can take them both out, great; if you are taking too much damage, retreat back into the bathroom and collect the health. Continue through the rest of this floor with caution; there are three more T-99 enemies hiding around the corners. Afterwards, make your way upstairs and into the room with the radio equipment, killing the swordsman in here. The next several enemies are all swordsmen, who will all drop canteens, so be careful not to get caught off guard by any running around the column. Take them all out and continue forward through the mission. There are only four more enemies left, two steering the carrier and two outside before you get to the plane. No real danger with them; take them all out and escape with Bromley to complete the mission and unlock this achievement.
 
 https://www.youtube.com/watch?v=6eq6385ifPA
 
@@ -1426,9 +1352,9 @@ https://www.youtube.com/watch?v=6eq6385ifPA
 _Receive the Navy Cross medal for receiving all other medals._
 </pre></big>
 
-Not much to say with this one. The final Navy Cross Service Medal is awarded after all other 9 Service Medals have been collected.
+Not much to say with this one. The final Navy Cross Service Medal is awarded after all other 9 Service Medals have been collected. Go to the medals option on the main menu to view all your Service Medals.
 
-<img align="center" width="400" src="https://github.com/user-attachments/assets/4ebb687f-1eaf-4a95-ad89-7fe475e2234f">
+<img align="center" width="600" src="https://github.com/user-attachments/assets/4ebb687f-1eaf-4a95-ad89-7fe475e2234f">
 
 ---
 
