@@ -87,9 +87,18 @@ The unexpected attack by more than 300 Japanese naval aircraft devastated the US
 
 This introductory mission is as easy as it gets. Make your way through the USS California, helping any survivors and collecting any items. Get topside and defend the ship from the Japanese attack.
 
+#### Key Video Times
+
 https://www.youtube.com/watch?v=zC-0_JLly50
 
-\* Time references in this section refer to this video.
+| Key Moments                        | Time                                       |
+|:---------------------------------- |:------------------------------------------ |
+| Bonus Objective 1: Assist Engineer | [1:05](https://youtu.be/zC-0_JLly50?t=65)  |
+| Bonus Objective 2: Save Crewman    | [1:35](https://youtu.be/zC-0_JLly50?t=95)  |
+| Valor In History Film Canister     | [0:32](https://youtu.be/zC-0_JLly50?t=32)  |
+| Storyboard Film Canister           | [1:45](https://youtu.be/zC-0_JLly50?t=105) |
+| Cheat: Unlimited Ammo              | [0:48](https://youtu.be/zC-0_JLly50?t=48)  |
+| Multiplayer Skin: Navy Engineer    | [0:25](https://youtu.be/zC-0_JLly50?t=25)  |
 
 #### American Defense Service Medal
 
@@ -105,15 +114,11 @@ The American Defense Service Medal and Skeleton Key is unlocked by completing th
 
 **Bonus Objective 1: Assist Engineer**
 
-_1:05 in the above video_
-
 After ducking under the pipes, locate an engineer struggling to close a large red hatch. Approach the hatch and press action to assist with closing it and complete the objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ea01e80f-be35-4ed9-9f39-88c70a7dad1c">
 
 **Bonus Objective 2: Save Crewman**
-
-_1:35 in the above video_
 
 After obtaining the fire extinguisher and putting out the initial flames, you'll notice a door to the left engulfed in flames. Inside, a crewman screams for help. Use the extinguisher to clear the flames at the doorway and inside the room to save the crewman and complete the objective.
 
@@ -128,8 +133,6 @@ After obtaining the fire extinguisher and putting out the initial flames, you'll
 _Find the Film Canister to unlock the Valor In History for Day of Infamy._  
 </pre></big>
 
-_0:32 in the above video_
-
 Follow the guide through the barber room into the post office. Inside, locate the black netting that can be cut with the machete. Behind it, you'll find the Film Canister.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/5a94ef5d-77ab-48d0-a99e-b39a47806959"> <img align="center" width="400" src="https://github.com/user-attachments/assets/a5f3f4e6-c379-421f-9847-0cd4d0c2083b">
@@ -142,8 +145,6 @@ Follow the guide through the barber room into the post office. Inside, locate th
 [Mail Time (3)](https://retroachievements.org/achievement/253034)  
 _Find the Film Canister to unlock the Storyboard for Day of Infamy._  
 </pre></big>
-
-_1:45 in the above video_
 
 In the room where you save the crewman from the flames, find the Film Canister around the corner on the floor.
 
@@ -158,8 +159,6 @@ In the room where you save the crewman from the flames, find the Film Canister a
 _Use the Entrenching Tool to unlock the Unlimited Ammo cheat code in Day of Infamy._  
 </pre></big>
 
-_0:48 in the above video_
-
 After meeting the guide, take a left down the hallway instead of following him into the barber room. Alternatively, if you follow the guide, turn left down the hall after leaving the Post Office to reach the same location. In front of the crewman who gets blasted by steam, locate a vent on the wall. Use the Entrenching Tool on the vent to unlock the Unlimited Ammo cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a0e3fd6e-8ac0-44c4-b0b8-c3dc2193f9ab">
@@ -172,8 +171,6 @@ After meeting the guide, take a left down the hallway instead of following him i
 [Navy Engineer (5)](https://retroachievements.org/achievement/253042)  
 _Use the Skeleton Key to unlock the Navy Engineer multiplayer skin in Day of Infamy._  
 </pre></big>
-
-_0:25 in the above video_
 
 Follow the guide into the barber room. Inside, locate a chest containing the Navy Engineer multiplayer skin. Use the Skeleton Key to open it.
 
