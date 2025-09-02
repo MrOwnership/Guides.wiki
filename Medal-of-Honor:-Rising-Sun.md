@@ -3,67 +3,10 @@
 Guide and Set Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a>
 </p>
 
-- [[#Single Player|Single Player]]
-	- [[#Single Player#Mission 1: Day of Infamy|Mission 1: Day of Infamy]]
-		- [[#Mission 1: Day of Infamy#American Defense Service Medal|American Defense Service Medal]]
-		- [[#Mission 1: Day of Infamy#Film Canisters|Film Canisters]]
-		- [[#Mission 1: Day of Infamy#Cheat: Unlimited Ammo|Cheat: Unlimited Ammo]]
-		- [[#Mission 1: Day of Infamy#Multiplayer Skin: Navy Engineer|Multiplayer Skin: Navy Engineer]]
-	- [[#Single Player#Mission 2: Pearl Harbor|Mission 2: Pearl Harbor]]
-		- [[#Mission 2: Pearl Harbor#Navy Distinguished Service Medal|Navy Distinguished Service Medal]]
-	- [[#Single Player#Mission 3: Fall of the Philippines|Mission 3: Fall of the Philippines]]
-		- [[#Mission 3: Fall of the Philippines#Philippine Defense Medal|Philippine Defense Medal]]
-		- [[#Mission 3: Fall of the Philippines#Film Canisters|Film Canisters]]
-		- [[#Mission 3: Fall of the Philippines#Cheat: Silver Bullets|Cheat: Silver Bullets]]
-		- [[#Mission 3: Fall of the Philippines#Multiplayer Skin: "Gunnie" Lauton|Multiplayer Skin: "Gunnie" Lauton]]
-		- [[#Mission 3: Fall of the Philippines#Ammo Saver|Ammo Saver]]
-	- [[#Single Player#Mission 4: Midnight Raid on Guadalcanal|Mission 4: Midnight Raid on Guadalcanal]]
-		- [[#Mission 4: Midnight Raid on Guadalcanal#Guadalcanal Patch Medal|Guadalcanal Patch Medal]]
-		- [[#Mission 4: Midnight Raid on Guadalcanal#Film Canisters|Film Canisters]]
-		- [[#Mission 4: Midnight Raid on Guadalcanal#Cheat: Bullet Shield|Cheat: Bullet Shield]]
-		- [[#Mission 4: Midnight Raid on Guadalcanal#Multiplayer Skin: Guad Native|Multiplayer Skin: Guad Native]]
-		- [[#Mission 4: Midnight Raid on Guadalcanal#Ammo Saver|Ammo Saver]]
-	- [[#Single Player#Mission 5: Pistol Pete Showdown|Mission 5: Pistol Pete Showdown]]
-		- [[#Mission 5: Pistol Pete Showdown#Machete|Machete]]
-		- [[#Mission 5: Pistol Pete Showdown#American Campaign Medal|American Campaign Medal]]
-		- [[#Mission 5: Pistol Pete Showdown#Film Canisters|Film Canisters]]
-		- [[#Mission 5: Pistol Pete Showdown#Cheat: Men With Hats|Cheat: Men With Hats]]
-		- [[#Mission 5: Pistol Pete Showdown#Multiplayer Skin: Lt. Harrison|Multiplayer Skin: Lt. Harrison]]
-		- [[#Mission 5: Pistol Pete Showdown#Ammo Saver|Ammo Saver]]
-	- [[#Single Player#Mission 6: Singapore Sling|Mission 6: Singapore Sling]]
-		- [[#Mission 6: Singapore Sling#Marine Corps Expeditionary Medal|Marine Corps Expeditionary Medal]]
-		- [[#Mission 6: Singapore Sling#Film Canisters|Film Canisters]]
-		- [[#Mission 6: Singapore Sling#Cheat : Achilles Head|Cheat : Achilles Head]]
-		- [[#Mission 6: Singapore Sling#Multiplayer Skin: Colonel Kandler|Multiplayer Skin: Colonel Kandler]]
-		- [[#Mission 6: Singapore Sling#Ammo Saver|Ammo Saver]]
-	- [[#Single Player#Mission 7: In Search of Yamashita's Gold|Mission 7: In Search of Yamashita's Gold]]
-		- [[#Mission 7: In Search of Yamashita's Gold#Entrenching Tool|Entrenching Tool]]
-		- [[#Mission 7: In Search of Yamashita's Gold#Asiatic Pacific Campaign Medal|Asiatic Pacific Campaign Medal]]
-		- [[#Mission 7: In Search of Yamashita's Gold#Film Canisters|Film Canisters]]
-		- [[#Mission 7: In Search of Yamashita's Gold#Cheat: Invisible Soldiers|Cheat: Invisible Soldiers]]
-		- [[#Mission 7: In Search of Yamashita's Gold#Multiplayer Skin: Flying Tiger Pilot|Multiplayer Skin: Flying Tiger Pilot]]
-		- [[#Mission 7: In Search of Yamashita's Gold#Ammo Saver|Ammo Saver]]
-	- [[#Single Player#Mission 8: A Bridge on the River Kwai|Mission 8: A Bridge on the River Kwai]]
-		- [[#Mission 8: A Bridge on the River Kwai#Bronze Star Service Medal|Bronze Star Service Medal]]
-		- [[#Mission 8: A Bridge on the River Kwai#Film Canisters|Film Canisters]]
-		- [[#Mission 8: A Bridge on the River Kwai#Cheat: Perfectionist Mode|Cheat: Perfectionist Mode]]
-		- [[#Mission 8: A Bridge on the River Kwai#Multiplayer Skin: Chindit|Multiplayer Skin: Chindit]]
-		- [[#Mission 8: A Bridge on the River Kwai#Ammo Saver|Ammo Saver]]
-	- [[#Single Player#Mission 9: Supercarrier Sabotage|Mission 9: Supercarrier Sabotage]]
-		- [[#Mission 9: Supercarrier Sabotage#Silver Star Service Medal|Silver Star Service Medal]]
-		- [[#Mission 9: Supercarrier Sabotage#Film Canisters|Film Canisters]]
-		- [[#Mission 9: Supercarrier Sabotage#Cheat: Immortality|Cheat: Immortality]]
-		- [[#Mission 9: Supercarrier Sabotage#Multiplayer Skin: Commander Shima|Multiplayer Skin: Commander Shima]]
-		- [[#Mission 9: Supercarrier Sabotage#Ammo Saver|Ammo Saver]]
-- [[#Multiplayer|Multiplayer]]
+| <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/062020.png"> | [Set Link](https://retroachievements.org/game/19199)<br>Developer: EA Los Angeles<br>Publisher: Electronic Arts<br>Genre: First-Person Shooter<br>Released: November 11, 2003 |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 # Introduction
-
-<img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/062020.png">
-
-https://retroachievements.org/game/19199
-
-
 
 Medal of Honor: Rising Sun is a first-person shooter developed by EA Los Angeles and released in 2003. Set during World War II, the game follows the perspective of a U.S. soldier as they fight through the Pacific Theater. Players are thrust into iconic battles, from the attack on Pearl Harbor to various island skirmishes against the Imperial Japanese Army. With a gripping single-player campaign and multiplayer options, Rising Sun immerses players in historical warfare, offering an engaging and challenging experience. The game combines tactical combat, cinematic storytelling, and intense action sequences to bring the chaos and heroism of WWII to life.
 
