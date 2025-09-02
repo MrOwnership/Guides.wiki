@@ -1514,6 +1514,7 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 [Hanger Havoc [Free For All] (5)](https://retroachievements.org/achievement/253075)
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Hanger Havoc. [Unlimited Kill Limit]_
 </pre></big>
+
 ---
 
 Thank you for reading this achievement guide. Wishing you the best of luck in mastering this awesome game.
