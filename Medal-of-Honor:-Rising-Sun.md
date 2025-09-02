@@ -1,66 +1,70 @@
 ![image](https://github.com/user-attachments/assets/b854032c-c62e-4747-8bb6-535fe3d8259e)
 <p align="center">
-Guide and Set Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a>
+Guide and <a href="https://retroachievements.org/game/19199">Set</a> Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a>
 </p>
 
-| <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/062020.png"> | [Set Link](https://retroachievements.org/game/19199)<br>Developer: EA Los Angeles<br>Publisher: Electronic Arts<br>Genre: First-Person Shooter<br>Released: November 11, 2003 |
-| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/062020.png"> | Developer: EA Los Angeles<br>Publisher: Electronic Arts<br>Genre: First-Person Shooter<br>Released: November 11, 2003 |
+| ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 
 # Introduction
 
 Medal of Honor: Rising Sun is a first-person shooter developed by EA Los Angeles and released in 2003. Set during World War II, the game follows the perspective of a U.S. soldier as they fight through the Pacific Theater. Players are thrust into iconic battles, from the attack on Pearl Harbor to various island skirmishes against the Imperial Japanese Army. With a gripping single-player campaign and multiplayer options, Rising Sun immerses players in historical warfare, offering an engaging and challenging experience. The game combines tactical combat, cinematic storytelling, and intense action sequences to bring the chaos and heroism of WWII to life.
 
-This guide will cover each mission in detail, going over the location of all collectables, the completion of bonus objectives, and the needed thresholds to unlock the mission's Service Medal. I've included numerous playthrough videos for each mission as well as several pictures to help with finding items.
+This guide will cover each mission in detail, going over the location of all collectables, the completion of bonus objectives, and the needed thresholds to unlock the mission Service Medals. I've included numerous playthrough videos for each mission, including notable times within each video, as well as several screenshots to assist with finding items. Along with these, I found it useful to get a bird's-eye view of the maps and where some items are located. This [GameFAQs ASCII Map Guide](https://gamefaqs.gamespot.com/ps2/589715-medal-of-honor-rising-sun/faqs/27309) is really helpful to visualize and simplify some of the more convoluted sections of the maps. Note that some of these maps are not completely accurate with item placement but they are more than sufficient as additional resources for this guide.
 
-A couple of things to note about the game, its missions, and its collectibles.
-- Mission 2 is unique compared to the other missions. The mission is the only full autoscroller mission; while it contains bonus objectives, it does not contain any other collectibles like the other missions. As such, this mission has several fewer achievements compared to the others.
-- In order to receive the Service Medal (and Skeleton Key) for any given mission, you must complete all bonus objectives (yellow) and complete the level with a specific threshold met for accuracy and hits taken. Missions 1 and 2 are the only exceptions; those only have bonus objective requirements. All bonus objectives and thresholds are detailed in the sections below.
-- The Skeleton Key is used to open a hidden chest in each mission. Each chest contains a multiplayer skin.
-- There are two tools that are collected in later missions that can help with completing missions easier, collecting Film Canisters, and unlocking cheat codes. These are the **Machete** and **Entrenching Tool**.  
-- Each mission contains two hidden Film Canisters that unlock a Valor In History and Storyboard extra on the main menu. Some of these Film Canisters can be collected on the first playthrough of a mission, while others may require the Machete before being able to collect.
-- Each mission contains a hidden cheat code. This can be unlocked by using the Entrenching Tool on a specific location in the mission.
+As with all guides, I strongly recommend playing through the game before seeking out guidance from this or any other guide.
 
-While I provide videos and pictures throughout this guide, I found it useful to get a bird's-eye view of the maps and where some items are located. This [GameFAQs ASCII Map Guide](https://gamefaqs.gamespot.com/ps2/589715-medal-of-honor-rising-sun/faqs/27309) is really helpful to visualize and simplify some of the more convoluted sections of the maps. Note that some of these maps are not completely accurate; I've found a few errors with where they state certain items are located.
+## Game Details
 
-General Tips:  
-- Play on hard mode; it's not all that much harder than normal mode, and you won't need to complete the missions another time to unlock the hard mode achievements.
-- Grenades can easily take out large groups of enemies.
+- There are 9 total mission in this game.
+    - Mission 2 is unique compared to the other missions. This mission is an autoscroller; while it contains bonus objectives, it does not contain any other collectibles like the other missions. As such, this mission has several fewer achievements compared to the others.
+- In order to receive the Service Medal (and Skeleton Key) for any given mission, you must complete all bonus objectives (yellow on the pause screen) and complete the level with a specific threshold met for both accuracy and hits taken. All bonus objectives and thresholds are detailed in the relevant sections throughout this guide.
+    - Missions 1 and 2 are the only exceptions; these only have bonus objective requirements.
+- The Skeleton Key is used to open a hidden chest in each mission. Each chest contains a unique multiplayer skin.
+- There are two tools that are collected in later missions that can help with completing missions easier, collecting Film Canisters, and unlocking cheat codes.
+    - These are the **Machete** and **Entrenching Tool**.  
+- Each mission contains two hidden Film Canisters that unlock a Valor In History and Storyboard extra on the main menu.
+    - Some of these Film Canisters can be collected on the first playthrough of a mission, while others may require the Machete
+- Each mission contains a hidden cheat code.
+    - This can be unlocked by using the Entrenching Tool on a specific location within the mission.
+
+## Mastery Tips
+
+- Grenades will explode on contact and can easily take out a group of enemies.
 - Your melee attacks are one-hit kills.
 - Save spots mid-mission are allowed; use them if you need to.
 - Service Medal Tips:
     - These are going to be tough; play through the mission and learn which enemies can be avoided.
-    - Oftentimes it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them. The enemy can have really good or really bad accuracy.
-    - Avoid using automatic weapons; they will destroy your accuracy.
+    - Oftentimes it's better to take a hit and melee the enemy rather than trying to avoid being hit and shooting them.
+        - Enemies can have really good or really bad accuracy, it's a bit of a coin flip.
+    - Avoid using automatic weapons if possible; they will destroy your accuracy.
     - Check your accuracy and hits taken on the pause menu.
-    - The mounted machine gunners and foxhole enemies can easily hit you 5-10 times if you are unlucky. Know where these enemies are and try to get out of sight when they first aggro to you.
+    - The mounted machine gunners and foxhole enemies can easily hit you 5-10 times within seconds.
+        - Know where these enemies are and try to get out of sight when they first aggro to you.
 - Ammo Saver Tips:
-    - Melee seems to be faster for certain weapons; switch to those weapons right away.
-    - The enemy swordsman does a ton of damage if they hit you. Be very cautious of them while going in for melee kills.  
-    - Git gud at aiming your grenades. Grenades will explode on contact and can easily take out a group of enemies.
+    - Git gud at aiming your grenades
+        - **This is the most important tip I can give for these achievements.**
+    - Melee seems to be faster for certain weapons (like the shotgun or M1); switch to those weapons right away.
+    - The enemy swordsman does a ton of damage if they hit you.
+        - Be very cautious of them while going in for melee kills.
     - Don't try to kill every enemy.
-    - There are a lot more health drops than you expect.
+        - In many cases it's better to push forward with the potential to take a hit or two then to try to kill every enemy
+    - Canteens and other health items are quite abundant.
+        - If you need to, backtrack to previous areas to refill your HP before progressing
 
-  
-TODO:  
-- Note that all videos and achievements were unlocked on hard mode, though only the [HARD] mode ones specified require it.
-    - Normal mode is much easier as you take much less damage
-    - remove tip of playing on hard mode.
-- [x] M8
-    - [x] Main writeup
-    - [x] service medal
-    - [x] Ammo saver
-- [ ] M9
-    - [ ] all
-- [ ] Multiplayer
-- [x] update 1st to first
-    - [x] and the other numbers...maybe
+## Difficulty
+
+All the videos I've recorded for this guide play through the game on Hard mode to show that each and every achievement is possible on that difficulty. The writeups are written from that difficulty perspective as well, so some of the more difficult parts mentioned may be much easier than expected if playing on Normal difficulty. The main difference between Hard and Normal difficulty is the amount of damage you take from enemies. If any achievement requires a specific difficulty, then it will be explicitly called out in the description.
+
+Let's get to it!
 
 ---
+
 # Walkthrough
 ## Single Player
 This section will cover the single player achievements, going mission by mission. Each mission's section will go over the Bonus Objectives needed to collect the Skeleton Key, the Film Canister locations, Cheat location, and the Multiplayer Skin location.
 
-Included are multiple videos for each mission showing the hard mode, Service Medal, and Ammo Saver achievements being completed. As well as several screenshots showing the location of all the collectible items. All collectable descriptions have timestamp references to the video for additional guidance.
+Included are multiple videos for each mission showing the hard mode, Service Medal, and Ammo Saver achievements being completed. As well as several screenshots showing the location of all the collectible items. I've included timestamp links to the video for all collectables at the beginning of each mission section.
 
 ### Mission 1: Day of Infamy
 
@@ -1006,7 +1010,9 @@ This next section is the first wall, and you will likely die here multiple times
 
 Continue past the plane crash with Tanaka towards the entrance of the temple. There will be three enemies on the path there. I have found that the first enemy usually drops a med kit, so kill all three, then go back for the med kit so we can enter the next area with full health. You'll need it. As you enter the area, there is one guard pacing back and forth, two machine gunners up high, and, when spotted, several enemies coming down the temple stairs. Run forward, kill the pacing guard, and then head left to take cover behind the tree along the wall. Here you are safe from the gunner and can actually toss a very well-aimed grenade to kill him. Take a small step backwards, aim at the temple spire on the left, and toss a grenade. See the video below or [5:25](https://youtu.be/LA3my4HLA0U?t=325).
 
-<img align="center" width="400" src="https://i.imgur.com/uyFVqP6.gif">
+<img align="center" width="400" src="https://i.imgur.com/uyFVqP6.gif">  
+
+https://i.imgur.com/uyFVqP6.gif
 
 Continue up the left side and turn right to see how many enemies are on the steps and in front of the gunner towers. Depending on the count, you may be able to melee some of the closer ones; just don't go too far right, or the other gunner in the tower will start to shoot at you. One thing to note here is that hiding behind the steps on either side is not as safe as you may think; the enemies can shoot through the walls along the steps. As you make your way up the steps, there will be a couple more enemies that start running down. They can usually be taken care of pretty easily. Make your way to the top of the steps and immediately take cover on either side; there will be three enemies here, one of which is on a machine gun. Toss a grenade in, make sure it takes the gunner out, then rush in and take out the rest of the enemies. The gunner should drop a med kit that you can pick up. You've now completed the second hardest part of this mission. Assuming you have 10 or so grenades, the rest shouldn't be too difficult.
 
