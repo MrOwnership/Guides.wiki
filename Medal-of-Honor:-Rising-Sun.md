@@ -3,13 +3,67 @@
 Guide and Set Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a>
 </p>
 
+- [[#Single Player|Single Player]]
+	- [[#Single Player#Mission 1: Day of Infamy|Mission 1: Day of Infamy]]
+		- [[#Mission 1: Day of Infamy#American Defense Service Medal|American Defense Service Medal]]
+		- [[#Mission 1: Day of Infamy#Film Canisters|Film Canisters]]
+		- [[#Mission 1: Day of Infamy#Cheat: Unlimited Ammo|Cheat: Unlimited Ammo]]
+		- [[#Mission 1: Day of Infamy#Multiplayer Skin: Navy Engineer|Multiplayer Skin: Navy Engineer]]
+	- [[#Single Player#Mission 2: Pearl Harbor|Mission 2: Pearl Harbor]]
+		- [[#Mission 2: Pearl Harbor#Navy Distinguished Service Medal|Navy Distinguished Service Medal]]
+	- [[#Single Player#Mission 3: Fall of the Philippines|Mission 3: Fall of the Philippines]]
+		- [[#Mission 3: Fall of the Philippines#Philippine Defense Medal|Philippine Defense Medal]]
+		- [[#Mission 3: Fall of the Philippines#Film Canisters|Film Canisters]]
+		- [[#Mission 3: Fall of the Philippines#Cheat: Silver Bullets|Cheat: Silver Bullets]]
+		- [[#Mission 3: Fall of the Philippines#Multiplayer Skin: "Gunnie" Lauton|Multiplayer Skin: "Gunnie" Lauton]]
+		- [[#Mission 3: Fall of the Philippines#Ammo Saver|Ammo Saver]]
+	- [[#Single Player#Mission 4: Midnight Raid on Guadalcanal|Mission 4: Midnight Raid on Guadalcanal]]
+		- [[#Mission 4: Midnight Raid on Guadalcanal#Guadalcanal Patch Medal|Guadalcanal Patch Medal]]
+		- [[#Mission 4: Midnight Raid on Guadalcanal#Film Canisters|Film Canisters]]
+		- [[#Mission 4: Midnight Raid on Guadalcanal#Cheat: Bullet Shield|Cheat: Bullet Shield]]
+		- [[#Mission 4: Midnight Raid on Guadalcanal#Multiplayer Skin: Guad Native|Multiplayer Skin: Guad Native]]
+		- [[#Mission 4: Midnight Raid on Guadalcanal#Ammo Saver|Ammo Saver]]
+	- [[#Single Player#Mission 5: Pistol Pete Showdown|Mission 5: Pistol Pete Showdown]]
+		- [[#Mission 5: Pistol Pete Showdown#Machete|Machete]]
+		- [[#Mission 5: Pistol Pete Showdown#American Campaign Medal|American Campaign Medal]]
+		- [[#Mission 5: Pistol Pete Showdown#Film Canisters|Film Canisters]]
+		- [[#Mission 5: Pistol Pete Showdown#Cheat: Men With Hats|Cheat: Men With Hats]]
+		- [[#Mission 5: Pistol Pete Showdown#Multiplayer Skin: Lt. Harrison|Multiplayer Skin: Lt. Harrison]]
+		- [[#Mission 5: Pistol Pete Showdown#Ammo Saver|Ammo Saver]]
+	- [[#Single Player#Mission 6: Singapore Sling|Mission 6: Singapore Sling]]
+		- [[#Mission 6: Singapore Sling#Marine Corps Expeditionary Medal|Marine Corps Expeditionary Medal]]
+		- [[#Mission 6: Singapore Sling#Film Canisters|Film Canisters]]
+		- [[#Mission 6: Singapore Sling#Cheat : Achilles Head|Cheat : Achilles Head]]
+		- [[#Mission 6: Singapore Sling#Multiplayer Skin: Colonel Kandler|Multiplayer Skin: Colonel Kandler]]
+		- [[#Mission 6: Singapore Sling#Ammo Saver|Ammo Saver]]
+	- [[#Single Player#Mission 7: In Search of Yamashita's Gold|Mission 7: In Search of Yamashita's Gold]]
+		- [[#Mission 7: In Search of Yamashita's Gold#Entrenching Tool|Entrenching Tool]]
+		- [[#Mission 7: In Search of Yamashita's Gold#Asiatic Pacific Campaign Medal|Asiatic Pacific Campaign Medal]]
+		- [[#Mission 7: In Search of Yamashita's Gold#Film Canisters|Film Canisters]]
+		- [[#Mission 7: In Search of Yamashita's Gold#Cheat: Invisible Soldiers|Cheat: Invisible Soldiers]]
+		- [[#Mission 7: In Search of Yamashita's Gold#Multiplayer Skin: Flying Tiger Pilot|Multiplayer Skin: Flying Tiger Pilot]]
+		- [[#Mission 7: In Search of Yamashita's Gold#Ammo Saver|Ammo Saver]]
+	- [[#Single Player#Mission 8: A Bridge on the River Kwai|Mission 8: A Bridge on the River Kwai]]
+		- [[#Mission 8: A Bridge on the River Kwai#Bronze Star Service Medal|Bronze Star Service Medal]]
+		- [[#Mission 8: A Bridge on the River Kwai#Film Canisters|Film Canisters]]
+		- [[#Mission 8: A Bridge on the River Kwai#Cheat: Perfectionist Mode|Cheat: Perfectionist Mode]]
+		- [[#Mission 8: A Bridge on the River Kwai#Multiplayer Skin: Chindit|Multiplayer Skin: Chindit]]
+		- [[#Mission 8: A Bridge on the River Kwai#Ammo Saver|Ammo Saver]]
+	- [[#Single Player#Mission 9: Supercarrier Sabotage|Mission 9: Supercarrier Sabotage]]
+		- [[#Mission 9: Supercarrier Sabotage#Silver Star Service Medal|Silver Star Service Medal]]
+		- [[#Mission 9: Supercarrier Sabotage#Film Canisters|Film Canisters]]
+		- [[#Mission 9: Supercarrier Sabotage#Cheat: Immortality|Cheat: Immortality]]
+		- [[#Mission 9: Supercarrier Sabotage#Multiplayer Skin: Commander Shima|Multiplayer Skin: Commander Shima]]
+		- [[#Mission 9: Supercarrier Sabotage#Ammo Saver|Ammo Saver]]
+- [[#Multiplayer|Multiplayer]]
+
 # Introduction
 
 <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/062020.png">
 
 https://retroachievements.org/game/19199
 
-<br>
+
 
 Medal of Honor: Rising Sun is a first-person shooter developed by EA Los Angeles and released in 2003. Set during World War II, the game follows the perspective of a U.S. soldier as they fight through the Pacific Theater. Players are thrust into iconic battles, from the attack on Pearl Harbor to various island skirmishes against the Imperial Japanese Army. With a gripping single-player campaign and multiplayer options, Rising Sun immerses players in historical warfare, offering an engaging and challenging experience. The game combines tactical combat, cinematic storytelling, and intense action sequences to bring the chaos and heroism of WWII to life.
 
@@ -87,9 +141,9 @@ The unexpected attack by more than 300 Japanese naval aircraft devastated the US
 
 This introductory mission is as easy as it gets. Make your way through the USS California, helping any survivors and collecting any items. Get topside and defend the ship from the Japanese attack.
 
-#### Key Video Times
+#### Video Times
 
-https://www.youtube.com/watch?v=zC-0_JLly50
+ https://www.youtube.com/watch?v=zC-0_JLly50
 
 | Key Moments                        | Time                                       |
 |:---------------------------------- |:------------------------------------------ |
@@ -200,9 +254,14 @@ While the attack on Pearl Harbor would be counted as one of history's great tact
 
 The Pearl Harbor mission is one big auto-scroller. The whole time you are gunning down attacking Japanese planes. The mission itself is pretty easy; just keep shooting down the oncoming planes, and you'll eventually escort the USS Nevada and complete the mission. The real challenge comes with the bonus objectives.
 
+#### Video Times
+
 https://www.youtube.com/watch?v=QJUMb7E3lCM
 
-\* Time references in this section refer to this video.
+| Key Moments                             | Time                                       |
+| :-------------------------------------- | :----------------------------------------- |
+| Bonus Objective 1: Shoot down 20 planes | [1:03](https://youtu.be/QJUMb7E3lCM?t=63)  |
+| Bonus Objective 2: Shoot down 75 planes | [5:05](https://youtu.be/QJUMb7E3lCM?t=305) |
 
 #### Navy Distinguished Service Medal
 
@@ -213,9 +272,7 @@ https://www.youtube.com/watch?v=QJUMb7E3lCM
 _Receive the Navy Distinguished Service medal in Pearl Harbor._  
 </pre></big>
 
-**Bonus Objective 1: Shoot down 20 planes** &  **Bonus Objective 2: Shoot down 75 planes**
-
-_1:03 and 5:05 in the above video_
+**Bonus Objective 1: Shoot down 20 planes** & **Bonus Objective 2: Shoot down 75 planes**
 
 Shooting down 20 planes is very easy; you can get that without even trying. Shooting down 75 planes is a bit more challenging and will certainly take a few attempts. My best advice is to hone in your controls and learn the patterns of the planes: what direction they come from, how many there are, and their flying formation. By the time the USS Arizona is bombed, you should have about 40 planes shot down. At the end, never stop firing after escorting the USS Nevada; you can still take the high flying planes out to get to the 75 count.
 
@@ -243,9 +300,20 @@ US forces in the Philippines were stranded by the Japanese victory at Pearl Harb
 
 The Fall of the Philippines is the first real typical mission in the game. You actually get to run around, complete objectives, fight off some Japanese, and die trying. Overall, this mission is pretty straightforward with the objectives and where to go next. There are a couple of sections that have split paths that you can choose from. The ending of this level is pretty cool as you are making your way back with the explosives truck. Ultimately, your main objective is to locate the explosives truck and use it to destroy the bridge that you start on before Japanese forces can cross it.
 
+#### Video Times
+
 https://www.youtube.com/watch?v=1gGw7CqWBsI
 
-\* Time references in this section refer to this video.
+| Key Moments                                           | Time                                         |
+| :---------------------------------------------------- | :------------------------------------------- |
+| Bonus Objective 1: Found Commander Shima's Photograph | [10:26](https://youtu.be/1gGw7CqWBsI?t=626)  |
+| Bonus Objective 2: Found Golden Buddha                | [14:35](https://youtu.be/1gGw7CqWBsI?t=875)  |
+| Valor In History Film Canister                        | [1:48](https://youtu.be/1gGw7CqWBsI?t=108)   |
+| Storyboard Film Canister                              | [16:50](https://youtu.be/1gGw7CqWBsI?t=1010) |
+| Cheat: Silver Bullets                                 | [13:08](https://youtu.be/1gGw7CqWBsI?t=788)  |
+| Multiplayer Skin: "Gunnie" Lauton                     | [15:20](https://youtu.be/1gGw7CqWBsI?t=920)  |
+
+Ammo Saver Achievement: https://www.youtube.com/watch?v=sGcJ-1x1IoA
 
 #### Philippine Defense Medal
 
@@ -265,15 +333,11 @@ With a 99 or fewer hit requirement, this Service Medal is pretty straightforward
 
 **Bonus Objective 1: Found Commander Shima's Photograph**
 
-_10:26 in the above video_
-
 After reaching Shima field, make your way to the room alongside the third base line where you disable to radio post. In this room is a small box in the corner; break the box to reveal and collect Commander Shima's photograph.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/4ba9f686-a53f-41e7-b0b5-f6d55424ea8e">
 
 **Bonus Objective 2: Found Golden Buddha**
-
-_14:35 in the above video_
 
 Exit the Shima field through the grate in right field. Follow it through until you emerge in a rubbled building. Near the building exit, there is a large box that can be broken three times, revealing the Golden Buddha.
 
@@ -288,8 +352,6 @@ Exit the Shima field through the grate in right field. Follow it through until y
 _Find the Film Canister to unlock the Valor In History for Fall of the Philippines._  
 </pre></big>
 
-_1:48 in the above video_
-
 After fixing the tank at the start of the mission and breaking through the first barricade, enter the first building on the left side of the road. Inside will be a small box that you can jump on to get onto the second floor. Behind the large box in the corner is the first Film Canister.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/dd6054a1-d0fc-4b38-ba7d-015af7847e2f">
@@ -302,8 +364,6 @@ After fixing the tank at the start of the mission and breaking through the first
 [A Walk Around the Church (3)](https://retroachievements.org/achievement/253035)  
 _Find the Film Canister to unlock the Storyboard for Fall of the Philippines._  
 </pre></big>
-
-_16:50 in the above video_
 
 After reaching the church, you'll find the second Film Canister behind it on the side where the explosives truck is located.
 
@@ -318,8 +378,6 @@ After reaching the church, you'll find the second Film Canister behind it on the
 _Use the Entrenching Tool to unlock the Silver Bullets cheat code in Fall of the Philippines._  
 </pre></big>
 
-_13:08 in the above video_
-
 In Shima Field, at the far end of right field, there is a dark pile of dirt. Use the Entrenching Tool on the dirt pile to unlock the Silver Bullets cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/3463c500-157d-4657-91dd-c51655fe63a7">
@@ -332,8 +390,6 @@ In Shima Field, at the far end of right field, there is a dark pile of dirt. Use
 ["Gunnie" Lauton (5)](https://retroachievements.org/achievement/253043)  
 _Use the Skeleton Key to unlock the "Gunnie" Lauton multiplayer skin in Fall of the Philippines._  
 </pre></big>
-
-_15:20 in the above video_
 
 After leaving Shima Field, enter the building that has the locked gate to the church courtyard. Take the left door and go upstairs in the next room. Turn around to locate the chest containing the "Gunnie" Lauton multiplayer skin. Use the Skeleton Key to open it.
 
@@ -360,8 +416,6 @@ Exit the sewer and kill the enemy immediately to your left. Exit the rubbled bui
 
 Ideally at this point you have full health and 20 grenades. In this section you are a sitting duck in the back of the truck. You cannot hide behind and cover; you can crouch in hope of avoiding any shots. Right off the bat, you need to ricochet a grenade off the wall to blow up the gunner at the start; otherwise, he will destroy you. After this, the most important thing is to destroy the tank that will be following you, its machine gun, and really take your health down fast. Keep throwing grenades behind you towards the tank until it has exploded; the second explosion will completely disable the tank. After this it's a matter of choosing where to throw your remaining grenades. There is a machine gunner after the second turn that you can ricochet a grenade to kill. Prioritize the machine gunners first and then aim for the explosive barrels to help with taking the enemies out. As you progress through this section, you will automatically pick up some health. If you are low on health and have no grenades, you can alternate crouching and standing up in hopes of avoiding being killed.
 
-https://www.youtube.com/watch?v=sGcJ-1x1IoA
-
 ---
 
 ### Mission 4: Midnight Raid on Guadalcanal
@@ -386,9 +440,21 @@ Guadalcanal, a small island in the Solomon chain, became a critical battlefield 
 
 This is my least favorite mission. It's super dark, enemies pop out of their foxholes all over the place, the bonus objective is easy to miss, and there are multiple branching paths with dense jungle making it easy to get lost. Have no fear; we'll get through it. This mission starts you off in a boat riding upstream along the canal. There are two drop-off points, with the first being optional. Always take the first drop-off; it gives you access to one of the bonus objective documents, and you can eliminate enemies on land, which is much easier. Throughout this mission you are ambushed by enemies hidden in the ground as well as machine gunners in camouflaged bunkers. Most of these you can just go around the side and eliminate the enemies. All the split paths lead to the ending; however, if you are going for the optional objectives, you will have to do some backtracking, as this is the first mission that involves collecting multiple items to satisfy a bonus objective. Certain paths are much easier than others, but your goal remains the same: infiltrate the Japanese and destroy their supplies.
 
+#### Video Times
+
 https://www.youtube.com/watch?v=winL0qlkNgs
 
-\* Time references in this section refer to this video.
+| Key Moments                                         | Time                                                                                                                                                                                                                                                       |
+| :-------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bonus Objective 1: Generator Destroyed              | [12:10](https://youtu.be/winL0qlkNgs?t=730)                                                                                                                                                                                                                |
+| Bonus Objective 2: Intelligence Documents Collected | [1:50](https://youtu.be/winL0qlkNgs?t=110) (1/5), [3:17](https://youtu.be/winL0qlkNgs?t=197) (2/5), [7:30](https://youtu.be/winL0qlkNgs?t=450) (3/5), [11:12](https://youtu.be/winL0qlkNgs?t=672) (4/5), [14:05](https://youtu.be/winL0qlkNgs?t=845) (5/5) |
+| Valor In History Film Canister                      | [7:12](https://youtu.be/winL0qlkNgs?t=432)                                                                                                                                                                                                                 |
+| Storyboard Film Canister                            | [8:50](https://youtu.be/winL0qlkNgs?t=530)                                                                                                                                                                                                                 |
+| Cheat: Bullet Shield                                | [9:00](https://youtu.be/winL0qlkNgs?t=540)                                                                                                                                                                                                                 |
+| Multiplayer Skin: Guad Native                       | [13:30](https://youtu.be/winL0qlkNgs?t=810)                                                                                                                                                                                                                |
+
+Guadalcanal Patch Achievement: https://www.youtube.com/watch?v=F5oa8bz1wJY
+Ammo Saver Achievement: https://www.youtube.com/watch?v=CnGtbUH-S1g
 
 #### Guadalcanal Patch Medal
 
@@ -406,11 +472,7 @@ The Guadalcanal Patch medal and Skeleton Key is unlocked by completing the missi
 
 This is where the Service Medals become more challenging to get. The combination of the accuracy and hits taken is particularly hard on this level because of the backtracking and hidden enemies that pop out of the ground. The Springfield is also terrible, with really slow shot speed, and it doesn't one-shot unless it's a headshot. Not ideal when you need to have high accuracy and low hits. I've included another video here specifically for this achievement to show how I completed it. Not much different from the video above, just playing it a bit safer to avoid being hit too many times.
 
-https://www.youtube.com/watch?v=F5oa8bz1wJY
-
 **Bonus Objective 1: Generator Destroyed**
-
-_12:10 in the above video_
 
 The generator is located in the area just after exiting the last tunnel. The music in this area changes to a more combat-themed tune. The generator can be destroyed by using the mounted gun in the truck or by destroying nearby explosive barrels.
 
@@ -421,24 +483,19 @@ The generator is located in the area just after exiting the last tunnel. The mus
 **Bonus Objective 2: Intelligence Documents Collected**
 
 Throughout the mission there are five intelligence documents that need to all be collected. The first document can be missed, but the others can be collected in any order. The order listed below is my recommended order and flows best with the rest of the guides and videos for this mission:
-- Documents 1  
-    - _1:50 in the above video_  
+- Documents 1
     - At the beginning of the mission, get off the boat at the first chance you get. Follow the path to the end, where you reach the bunker, killing all enemies in your way. Inside the bunker is the first set of documents.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/43f6b12d-1773-41b0-ac98-ac36762a7a43">  
-- Documents 2  
-    - _3:17 in the above video_  
+- Documents 2
     - After everyone gets off the boat and navigates up the path, you will be ambushed by the enemy. Make your way around the ambush into the bunker to find the second set of documents.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/d0996760-4588-4eb5-a838-2b7261acd919">  
-- Documents 3  
-    - _7:30 in the above video_  
+- Documents 3
     - After taking the path between the two guard towers, the next area contains a crane and two buildings. Go inside the larger of the two buildings to find the third set of documents lying on one of the beds.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/6cf064b1-4f60-4773-9833-7b1968dc3bcc">  
-- Documents 4  
-    - _11:12 in the above video_  
+- Documents 4
     - Before the entrance to the last tunnel, there is yet another bunker. Inside this bunker is the fourth set of documents.  
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/da055db2-1221-43c7-8096-47bc0dfefabe">  
-- Documents 5  
-    - _14:05 in the above video_  
+- Documents 5
     - After the areas with the generator, you'll run into the final building that you have to enter. Upstairs in the northmost room, lying on the bed, is the last set of documents.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/996f08dd-8252-4659-b44c-dfa55315c9e3">
 
@@ -450,8 +507,6 @@ Throughout the mission there are five intelligence documents that need to all be
 [Great View From Up Here (3)](https://retroachievements.org/achievement/253028)  
 _Find the Film Canister to unlock the Valor In History for Midnight Raid on Guadalcanal._  
 </pre></big>
-
-_7:12 in the above video_
 
 Take the path between the two guard towers to the area with the crane. Jump up on the back of the crane and walk up the arm. At the end of the arm, you'll find the first Film Canister.
 
@@ -466,8 +521,6 @@ Take the path between the two guard towers to the area with the crane. Jump up o
 _Find the Film Canister to unlock the Storyboard for Midnight Raid on Guadalcanal._  
 </pre></big>
 
-_8:50 in the above video_
-
 Take the path across from the two guard towers to the area with the Bullet Shield cheat. Go behind all the boxes on the first floor of the building and jump on them until you reveal the path to the second Film Canister on the second floor.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/e3da9008-24d1-4d4a-8f7b-90dc08d399c4"> <img align="center" width="400" src="https://github.com/user-attachments/assets/1fb9fcdf-9501-4f2e-baac-234bea0189fb">
@@ -480,8 +533,6 @@ Take the path across from the two guard towers to the area with the Bullet Shiel
 [Bullet Shield (5)](https://retroachievements.org/achievement/253052)  
 _Use the Entrenching Tool to unlock the Bullet Shield cheat code in Midnight Raid on Guadalcanal._  
 </pre></big>
-
-_9:00 in the above video_
 
 Take the path across from the two guard towers to the area with the second Film Canister. On the side of the building there is a pile of dirt that leads underneath to the tunnel. Use the Entrenching Tool on the dirt pile to unlock the Bullet Shield cheat.
 
@@ -496,8 +547,6 @@ Take the path across from the two guard towers to the area with the second Film 
 [Guad Native (5)](https://retroachievements.org/achievement/253044)  
 _Use the Skeleton Key to unlock the Guad Native multiplayer skin in Midnight Raid on Guadalcanal._  
 </pre></big>
-
-_13:30 in the above video_
 
 After the areas with the generator, you'll run into the final building that you have to enter. Downstairs, in one of the northernmost rooms, you locate the chest containing the Guad Native multiplayer skin. Use the Skeleton Key to open it.
 
@@ -521,8 +570,6 @@ Make your way through the tunnel and take the right path when exiting; there are
 Continue down this path and keep left; this is not the path we took in the videos above, but it has many fewer enemies. You'll eventually make your way to an open area with a bunker in the distance. Guess what? It's another ambush. Keep to the right side and make your way around to the back entrance to the bunker, taking out the couple of enemies in the way. Gun down any remaining enemies from the bunker, collect any needed health, and make your way into the tunnel right behind the bunker. From here your path to the end of the game is fully linear. Exit the tunnel and turn into the first garage and melee the two enemies in there. Jump onto the truck and mow down any Japanese enemies that start running towards you. Some of these enemies spawn in regardless of if you use the gun, so it's better to use it to take them all out. Afterwards, make your way to the final building and section of the mission.
 
 Before entering the last building, 3-4 enemies will spawn in. If you have grenades, toss them towards the two explosive barrels and run up to melee any remaining enemies. Make your way into the house and upstairs, taking out the enemies in your way. You don't need to kill all the enemies downstairs. There are multiple health drops in the upstairs section if you need them. Make your way downstairs and out into the ammo depot. With full life, it's pretty safe to just make a run to the big machine gun, using it to take out the ammo depot, all the approaching enemies, and the tank. Afterwards, run around to refill on missing health and make your way to the final section. Hop in the trench, take hold of the machine gun, and get ready for the final assault. Prioritize taking out the swordsman as they approach you. If they get by, get off the gun and melee them. They can kill you very fast without you realizing it. You have a safety health pack in the trench if you need it and you cannot get out once you jump in. Other than that, take out the rest of the enemies and collect your achievement.
-
-https://www.youtube.com/watch?v=CnGtbUH-S1g
 
 ---
 
@@ -548,9 +595,21 @@ The capture of the airfield did not end the fighting on Guadalcanal. The Japanes
 
 This mission is fairly straightforward with very little deviation off of a main path through it. You start off in the jungle with the goal of meeting up with local resistance forces in order to find and rescue lost Allied patrols. After freeing the prisoners, one of them being Harrison, you must escort Harrison to Pistol Pete so he can blow up a couple of artillery guns in order to protect Henderson Field. Throughout this escort, you'll travel through dense jungle with foxholes and tunnels filled with enemies with the goal to destroy all three artillery guns. Afterwards you and Harrison will make your way to the final bridge to blow that up as well. 
 
+#### Video Times
+
 https://www.youtube.com/watch?v=XC5_rwMPDrs
 
-\* Time references in this section refer to this video.
+| Key Moments                                        | Time                                                                      |
+| :------------------------------------------------- | :------------------------------------------------------------------------ |
+| Machete                                            | [2:35](https://youtu.be/XC5_rwMPDrs?t=155)                                |
+| Bonus Objective 1: Storm Pack Howitzer Emplacement | [3:55](https://youtu.be/XC5_rwMPDrs?t=235)                                |
+| Bonus Objective 2: Harrison Saved                  | [20:35](https://youtu.be/a3jKsMdNYS4?t=1235)<br>(American Campaign video) |
+| Valor In History Film Canister                     | [4:45](https://youtu.be/XC5_rwMPDrs?t=285)                                |
+| Storyboard Film Canister                           | [12:20](https://youtu.be/XC5_rwMPDrs?t=740)                               |
+| Cheat: Men With Hats                               | [6:10](https://youtu.be/XC5_rwMPDrs?t=370)                                |
+| Multiplayer Skin: Lt. Harrison                     | [2:30](https://youtu.be/XC5_rwMPDrs?t=150)                                |
+
+American Campaign Achievement: https://www.youtube.com/watch?v=a3jKsMdNYS4
 
 #### Machete
 
@@ -560,8 +619,6 @@ https://www.youtube.com/watch?v=XC5_rwMPDrs
 [It's Chopping Time (5)](https://retroachievements.org/achievement/253014)  
 _Find the Machete in Pistol Pete Showdown._  
 </pre></big>
-
-_2:35 in the above video_
 
 The machete can finally be collected and used throughout the other missions. After clearing out all the enemies in the area with the three tied-up prisoners, make your way to the back of the largest building. Crouch down and go under the building to collect the machete.
 
@@ -581,21 +638,15 @@ The American Campaign medal and Skeleton Key is unlocked by completing the missi
 - 75% or greater accuracy.  
 - 49 or fewer hits taken.
 
-This one can be a little tricky in some places. As long as you have relatively good aim, you won't have much of an issue getting 75% accuracy. Use the M1 Garand throughout the entire mission for the best results. The real challenge here is taking less than 50 hits. There are multiple areas in this mission that are stuffed with enemies; you can easily tack on 5-10 hits if you are not careful. Knowing where to take cover and carefully aiming your grenades is key to unlocking the Service Medal for this mission. The bonus objectives are very easy to get along the way, so they aren't adding any additional difficulty to the run. I will note that it is possible to despawn Harrison after the final artillery gun has been blown up. Not sure how it happens, but it happened in my video playthrough above. The video below shows my run unlocking this achievement.
-
-https://www.youtube.com/watch?v=a3jKsMdNYS4
+This one can be a little tricky in some places. As long as you have relatively good aim, you won't have much of an issue getting 75% accuracy. Use the M1 Garand throughout the entire mission for the best results. The real challenge here is taking less than 50 hits. There are multiple areas in this mission that are stuffed with enemies; you can easily tack on 5-10 hits if you are not careful. Knowing where to take cover and carefully aiming your grenades is key to unlocking the Service Medal for this mission. The bonus objectives are very easy to get along the way, so they aren't adding any additional difficulty to the run. I will note that it is possible to despawn Harrison after the final artillery gun has been blown up. Not sure how it happens, but it happened in my video playthrough above. The video mentioned above shows my run unlocking this achievement.
 
 **Bonus Objective 1: Storm Pack Howitzer Emplacement**
-
-_3:55 in the above video_
 
 Make your way to the howitzer after freeing the prisoners; keep to the left and take this hidden path to avoid additional enemies. Eliminate all the enemies operating the howitzer to complete this objective.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/49ffd0be-71aa-4155-b452-afa450c8da4d">
 
 **Bonus Objective 2: Harrison Saved**
-
-_20:35 in the American Campaign Medal video above_
 
 At the very end of the mission, Harrison will be wounded while planting explosives on the bridge. Walk up to him and press action to save him and complete this objective.
 
@@ -610,8 +661,6 @@ At the very end of the mission, Harrison will be wounded while planting explosiv
 _Find the Film Canister to unlock the Valor In History for Pistol Pete Showdown._  
 </pre></big>
 
-_4:45 in the above video_
-
 Make your way to the howitzer after freeing the prisoners. Use it to destroy the large black rock in the middle of the area. The first Film Canister will be left in place of the exploded rock.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ff5b83a5-dffe-4182-8c7e-a862227bdded">
@@ -624,8 +673,6 @@ Make your way to the howitzer after freeing the prisoners. Use it to destroy the
 [Secret Within the Caves (3)](https://retroachievements.org/achievement/253037)  
 _Find the Film Canister to unlock the Storyboard for Pistol Pete Showdown._  
 </pre></big>
-
-_12:20 in the above video_
 
 After you blow up the second artillery gun, follow the tunnel forward until the very end before it starts going up to the second level. At the base of these ramps is the second Film Canister.
 
@@ -640,8 +687,6 @@ After you blow up the second artillery gun, follow the tunnel forward until the 
 _Use the Entrenching Tool to unlock the Men With Hats cheat code in Pistol Pete Showdown._  
 </pre></big>
 
-_6:10 in the above video_
-
 After securing the howitzer and continuing on with the mission, you will come across a small stream with machine gunners on both sides. Just after this, on the right side, is a path that leads to a save point. On the ground next to the save point is a pile of dirt. Use the Entrenching Tool on the dirt pile to unlock the Men With Hats cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/3f2e613a-0751-40dc-8dd0-a49bdce26d89">
@@ -654,8 +699,6 @@ After securing the howitzer and continuing on with the mission, you will come ac
 [Lt. Harrison (5)](https://retroachievements.org/achievement/253045)  
 _Use the Skeleton Key to unlock the Lt. Harrison multiplayer skin in Pistol Pete Showdown._  
 </pre></big>
-
-_2:30 in the above video_
 
 In the area with the three tied-up prisoners, make your way into the largest building. The chest containing the Lt. Harrison multiplayer skin will be in there. Use the Skeleton Key to open it.
 
@@ -710,9 +753,20 @@ Despite being viewed as the Impregnable Fortress of Malaya, Singapore quickly fe
 
 This mission is one of my favorites. It's the only mission that allows you to play in a stealthy way for the beginning half of the mission. While you won't get grenades, you will get the Welrod. The Welrod is a single-clip, one-shot kill pistol, though I've seen some hard mode enemies take two shots to kill for some reason. The enemies in this mission appear to be more blind than in other missions; not knowing where you are after shooting them plays into the overall stealth aspect. Anyway, your goal here is to meet up with Tanaka and Bromley in order to infiltrate the Axis Summit. After being discovered at the Summit, the action will pick up as you run and gun your way through the hotel and escape with the stolen slide reel.
 
+#### Video Times
+
 https://www.youtube.com/watch?v=OPiZreBI7QA
 
-\* Time references in this section refer to this video.
+| Key Moments                                      | Time                                                                                                                                                       |
+| :----------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bonus Objective 1: POW Rescued                   | [8:40](https://youtu.be/OPiZreBI7QA?t=520) (1/3), [16:25](https://youtu.be/OPiZreBI7QA?t=1005) (2/3), [17:55](https://youtu.be/OPiZreBI7QA?t=1075) (3/3)   |
+| Bonus Objective 2: Additional Evidence Collected | [21:00](https://youtu.be/OPiZreBI7QA?t=1260) (1/3), [21:30](https://youtu.be/OPiZreBI7QA?t=1290) (2/3), [22:05](https://youtu.be/OPiZreBI7QA?t=1325) (3/3) |
+| Valor In History Film Canister                   | [12:05](https://youtu.be/OPiZreBI7QA?t=725)                                                                                                                |
+| Storyboard Film Canister                         | [13:50](https://youtu.be/OPiZreBI7QA?t=830)                                                                                                                |
+| Cheat: Achilles Head                             | [7:55](https://youtu.be/OPiZreBI7QA?t=475)                                                                                                                 |
+| Multiplayer Skin: Colonel Kandler                | [21:50](https://youtu.be/OPiZreBI7QA?t=1310)                                                                                                               |
+
+Ammo Saver Achievement: https://www.youtube.com/watch?v=gXlWBnkjAhM
 
 #### Marine Corps Expeditionary Medal
 
@@ -735,16 +789,13 @@ The Service Medal achievement is completed in the first video of this mission se
 **Bonus Objective 1: POW Rescued**
 
 Throughout the first section of the mission, there are three POWs that need to be saved. The first one can easily be missed if you don't explore enough, while the last two you will naturally save as you progress in the mission. Below are the three POW locations in the order that you will come across them:
-- POW 1  
-    - _8:40 in the above video_  
+- POW 1
     - After your rickshaw crashes, you make your way to the large town square. Assuming you enter the square from the south, on the top floor of the building on the far west will be a small room where the first POW is being held captive. Enter the room to save the POW.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/3bdc8665-b72b-4b78-add1-7507dd20250b">  
-- POW 2  
-    - _16:45 in the above video_  
+- POW 2
     - After the following Bromley and taking Colonel Kandler's uniform, you will take to the rooftops. The fourth rooftop that you move to will have the second POW that you can save. You can't miss this POW as you progress through the mission.  
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/f18e4f32-57a2-4092-8148-95f67e6fa94a">  
-- POW 3  
-    - _17:55 in the above video_  
+- POW 3
     - At the end of the rooftop section, you will enter a small building. In the first room are two enemies, and in the following hallway on the right is the third and final POW. Rescue him to complete the bonus objective.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/cf5335db-0535-485c-b1b1-8f11402113e3">
 
@@ -752,15 +803,12 @@ Throughout the first section of the mission, there are three POWs that need to b
 
 Throughout the second section of the mission, there are three pieces of additional evidence that need to be collected. They can very easily be missed if you are not careful when looking for them. You can backtrack to get them all if any are missed when you reach the end of the mission. Below are the three additional evidence locations in the order that you will come across them:
 - Additional Evidence 1
-    - _21:00 in the above video_  
     - After reaching the hotel and being caught as an imposter, you must escape through the downstairs kitchen. Sitting on the left side of the first table in the kitchen is the first set of additional evidence.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/b343d35b-83a1-4944-bba6-298674d74ec1">  
 - Additional Evidence 2
-    - _21:30 in the above video_  
     - After making your way through the kitchen, you will proceed upstairs to a bar area. In the middle of the bar top is the second set of additional evidence.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/d9df9831-3701-4cba-adfb-b7ef52e994c8">  
 - Additional Evidence 3
-    - _22:05 in the above video_  
     - After exiting the bar down the hallway, there is a room that opens to the left and right. The room on the right leads to the end of the mission. Just before leaving the room to go onto the balcony is a footrest with the final set of additional evidence.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/5f06bc78-c325-4934-af29-0d44cf514402">
 
@@ -772,8 +820,6 @@ Throughout the second section of the mission, there are three pieces of addition
 [A Hidden Path Leads to Riches (3)](https://retroachievements.org/achievement/253030)  
 _Find the Film Canister to unlock the Valor In History for Singapore Sling._  
 </pre></big>
-
-_12:05 in the above video_
 
 Upon entering the main city square, if you continue to move forward, you will see an open garage on the right side. In here you can take the small path underground to a storage room with a few enemies in it. In this room there is a small ramp to an upper section. The first Film Canister is located in this section on the ground.
 
@@ -788,8 +834,6 @@ Upon entering the main city square, if you continue to move forward, you will se
 _Find the Film Canister to unlock the Storyboard for Singapore Sling._  
 </pre></big>
 
-_13:50 in the above video_
-
 After meeting up with Bromley, he will take you to an underground section. In the room with all the enemies, go down the stairs and turn around. The second Film Canister will be sitting on the table.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ba2bb827-8f39-4302-9f10-a10d25440719">
@@ -800,8 +844,7 @@ After meeting up with Bromley, he will take you to an underground section. In th
 <big><pre>
 [Achilles Head (5)](https://retroachievements.org/achievement/253054)  
 _Use the Entrenching Tool to unlock the Achilles Head cheat code in Singapore Sling._  
-</pre></big>  
-_7:55 in the above video_
+</pre></big>
 
 After your rickshaw crashes, you make your way to the large town square. Assuming you enter the square from the south, make your way to the south-westernmost building. After entering the building on the ground floor, at the base of the stairs is a broken air vent. Use the Entrenching Tool on the air vent to unlock the Achilles Head cheat.
 
@@ -814,8 +857,6 @@ After your rickshaw crashes, you make your way to the large town square. Assumin
 [Colonel Kandler (5)](https://retroachievements.org/achievement/253046)  
 _Use the Skeleton Key to unlock the Colonel Kandler multiplayer skin in Singapore Sling._  
 </pre></big>
-
-_21:50 in the above video_
 
 Towards the end of the mission, after exiting the bar area. Continue down the hallway and take the third door on the left. The chest containing the Colonel Kandler multiplayer skin will be in there. Use the Skeleton Key to open it.
 
@@ -838,11 +879,9 @@ Listen to Bromley's speech and pick up the medical kit from the small closet, th
 
 The first roof has three enemies and two greenhouses that the enemies can shoot through. I take the right side and kill the swordsman; you will get noticed and immediately shot at afterwards. Ignore the enemies on the left and continue towards the enemies straight ahead. Kill him and cross over to the next root section. There will be three enemies all aligned with each other. Depending on your health, you can go back and kill the enemy we left and search for health pickups. Drop down onto the next roof section and kill these two enemies, then make your way towards the next section with the POW. Kill the two enemies next to the POW and pick up the medical kit. Four enemies left on the roofs, two on the lower section, then another two on the upper section. Pick up the medical kit on the lower section as you make your way through. Make your way into the building, taking out the two unaware guards, and then make your way downstairs to meet up with Tanaka again.
 
-Tanaka will drive "Colonel Kandler" (you in Kandler's uniform) to the hotel so you can infiltrate the Axis Summit. There are several medical kits just lying around in the hotel; pick up any that you need and note the location of any that you might need when you are escaping in a little bit. Arrive at the hotel and make your way to the designated room upstairs and wait until you are discovered. After Bromley breaks in and tosses you a gun, two enemies will barge into the room that you can easily take care of. After grabbing the slide reel, two more enemies will come in; they can easily be taken out as well. Continue out the door; here will be three immediate enemies shooting at you with M1 Garands. Take them out one at a time and pick up the field surgeon pack on the chairs behind the last one to recover full health and continue your way towards the stairs. At the top of the stairs will be three more enemies, one being a swordsman. Take out the gunner first, as he will be closest to you, then focus on the swordsman; remember they do a lot of damage if they slice you. Take either staircase down to the first floor; both sides will have a swordsman with their pistol out, so they aren't much of a threat. Continue behind the stairs towards the two double doors. As you approach them, they will open, and an enemy will be running out of each one; you can ignore them. Go through the doors and immediately turn right and kill the enemy there. Continue through the door to make your way into the kitchen.
+Tanaka will drive "Colonel Kandler" to the hotel so you can infiltrate the Axis Summit. There are several medical kits just lying around in the hotel; pick up any that you need and note the location of any that you might need when you are escaping in a little bit. Arrive at the hotel and make your way to the designated room upstairs and wait until you are discovered. After Bromley breaks in and tosses you a gun, two enemies will barge into the room that you can easily take care of. After grabbing the slide reel, two more enemies will come in; they can easily be taken out as well. Continue out the door; here will be three immediate enemies shooting at you with M1 Garands. Take them out one at a time and pick up the field surgeon pack on the chairs behind the last one to recover full health and continue your way towards the stairs. At the top of the stairs will be three more enemies, one being a swordsman. Take out the gunner first, as he will be closest to you, then focus on the swordsman; remember they do a lot of damage if they slice you. Take either staircase down to the first floor; both sides will have a swordsman with their pistol out, so they aren't much of a threat. Continue behind the stairs towards the two double doors. As you approach them, they will open, and an enemy will be running out of each one; you can ignore them. Go through the doors and immediately turn right and kill the enemy there. Continue through the door to make your way into the kitchen.
 
 Upon entering the kitchen, you can immediately turn left and exit towards the bar, ignoring the three enemies in there. The bar and the final hallway have a lot of enemies, but your good pal Bromley is here to help. If you are feeling daring, you can rush through the bar killing the enemies one by one as you approach them, or you can let Bromley take them out. This goes for the hallway enemies as well; four of them will start running towards the bar as you progress. With Bromley's help, take out these enemies and make your way down the hallway. The door on the left will have two enemies and a field surgeon pack; I recommend going in there for that. The door on the right will also have two enemies you can take out. Poke your head out to the balcony and then go back into the room to initiate the final sequence of the mission. You don't want to stay on the balcony with all those enemies. Wait a few seconds for the mission end to trigger and reap your reward.
-
-https://www.youtube.com/watch?v=gXlWBnkjAhM
 
 ---
 
@@ -870,9 +909,21 @@ This mission is pretty fun, though it can be enemy-heavy in certain areas, makin
 
 Getting into the temple requires you to go through a way of several enemies that can easily catch you off guard. Your goal in the temple is to find the captured pilot and get out of there in time. Don't worry; there is no actual time limit here. The Temple rooms are pretty similar, open rooms with 3-6 enemies in each one, not too tricky. One room in particular, the large outside room with the rocks, can catch you off guard, as there are several swordsmen that can sneak up on you. As usual, make your way through the template, following the mostly linear path to the end of the mission. At the end, take control of the machine gun, take out the explosive barrels, and incoming enemies to complete the mission.
 
+#### Video Times
+
 https://www.youtube.com/watch?v=2BY-TIAjgwY
 
-\* Time references in this section refer to this video.
+| Key Moments                                         | Time                                                                                                                                                                                                                                                             |
+| :-------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Entrenching Tool                                    | [16:05](https://youtu.be/2BY-TIAjgwY?t=515) (Lotus Flower)<br>[23:20](https://youtu.be/2BY-TIAjgwY?t=515) (Entrenching Tool)                                                                                                                                     |
+| Bonus Objective 1: Destroy Japanese Radio Equipment | [8:35](https://youtu.be/2BY-TIAjgwY?t=515)                                                                                                                                                                                                                       |
+| Bonus Objective 1: Destroy Officers' Sake Supply    | [14:05](https://youtu.be/2BY-TIAjgwY?t=845) (1/5), [15:55](https://youtu.be/2BY-TIAjgwY?t=955) (2/5), [19:30](https://youtu.be/2BY-TIAjgwY?t=1170) (3/5), [20:30](https://youtu.be/2BY-TIAjgwY?t=1230) (4/5), [20:55](https://youtu.be/2BY-TIAjgwY?t=1255) (5/5) |
+| Valor In History Film Canister                      | [19:40](https://youtu.be/2BY-TIAjgwY?t=1180)                                                                                                                                                                                                                     |
+| Storyboard Film Canister                            | [8:20](https://youtu.be/2BY-TIAjgwY?t=500)                                                                                                                                                                                                                       |
+| Cheat: Invisible Soldiers                           | [9:05](https://youtu.be/2BY-TIAjgwY?t=545)                                                                                                                                                                                                                       |
+| Multiplayer Skin: Flying Tiger Pilot                | [12:50](https://youtu.be/LA3my4HLA0U?t=770)<br>(Ammo Saver Video)                                                                                                                                                                                                |
+
+Ammo Saver Achievement: https://www.youtube.com/watch?v=LA3my4HLA0U
 
 #### Entrenching Tool
 
@@ -881,9 +932,7 @@ https://www.youtube.com/watch?v=2BY-TIAjgwY
 <big><pre>
 [Digging Up Some Cheats (5)](https://retroachievements.org/achievement/253015)  
 _Find the Entrenching Tool in In Search of Yamashita's Gold._  
-</pre></big>  
-_16:05 in the above video_  
-_23:20 in the above video_
+</pre></big>
 
 Collecting the Entrenching Tool requires two parts: collecting the Lotus Flower and using the flower to open the door containing the Entrenching Tool.
 
@@ -912,13 +961,11 @@ The Asiatic Pacific Campaign medal and Skeleton Key is unlocked by completing th
 
 This mission requires you to get at least 85% accuracy, rather than the typical 75%, which alone isn't that bad using the Springfield for head shots. The real struggle here comes with the hits taken requirement, as there are multiple sections of this map where you are bombarded with enemies and machine gunners. It can be rough at times. There are two main spots in the jungle that can hurt your hit count: the open area with the ramp up to the ledge on the right and the area right after with the four machine gunners. In the first area, take the high ground on the right and snipe as many enemies as you can. The second area is annoying; you can easily take out the first machine gunner, but the second one is a pain. That and the constant stream of enemies running can easily catch you off guard and cause you to take several hits. Be sure to spam grenades here.
 
-The area entering the temple has a bunch of enemies, but they are pretty easy to take out from afar with the Springfield. Be aware of the two machine gunners on either side of the stairs leading to the temple, as well as the three enemies that spawn as you reach the top. Inside the temple are several rooms and hallways with a bunch of enemies, but for the most part they can be taken care of fairly easily either with grenades or poking out from cover to kill them. The room with the Lotus Flower, in particular, can be rough if you don't have any grenades going in. There are 4-5 enemies waiting directly in front of you as you enter, so be sure to toss a grenade or two in there before rushing in to kill the rest of the enemies. Other than that, take it slow, hide behind cover, chuck grenades, and keep your accuracy high. This one is one of the more challenging Service Medal achievements, but ultimately not that bad.
+The area entering the temple has a bunch of enemies, but they are pretty easy to take out from afar with the Springfield. Be aware of the two machine gunners on either side of the stairs leading to the temple, as well as the three enemies that spawn as you reach the top. Inside the temple are several rooms and hallways with a bunch of enemies, but for the most part they can be taken care of fairly easily either with grenades or poking out from cover to kill them. The room with the Lotus Flower, in particular, can be rough if you don't have any grenades going in. There are 4-5 enemies waiting directly in front of you as you enter, so be sure to toss a grenade or two in there before rushing in to kill the rest of the enemies. Other than that, take it slow, hide behind cover, chuck grenades, and keep your accuracy high. This is one of the more challenging Service Medal achievements, but ultimately not that bad.
 
-The video above shows my run to get this achievement, which ended in 49 hits and 86% accuracy. I took the end extra cautiously to avoid taking that last hit.
+The video above shows my run to get this achievement, which ended in 49 hits and 86% accuracy. I took the end extra cautiously to avoid taking that last hit and later realized that the ending sequence starts after blowing up all the explosive barrels.
 
 **Bonus Objective 1: Destroy Japanese Radio Equipment**
-
-_8:35 in the above video_
 
 In the area with the four machine gunners, within the structure where the third gunner is located, are a couple of boxes alongside the wall. Toss a grenade on top to destroy the Japanese radio equipment and complete this objective.
 
@@ -929,29 +976,23 @@ In the area with the four machine gunners, within the structure where the third 
 **Bonus Objective 1: Destroy Officers' Sake Supply**
 
 Throughout the mission there are five sake barrels that you need to destroy. All barrels can be found in the temple before finding Yamashita's gold. The order listed below is the order that you will come across them as you progress through the temple:  
-- Barrel 1  
-    - _14:05 in the above video_  
+- Barrel 1
     - Enter the temple and go right into the first room filled with enemies. The first sake barrel will be on the right side just as you enter the door.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/6a720fb0-f547-4819-a4e0-e92068c0fa97">  
-- Barrel 2  
-    - _15:55 in the above video_  
+- Barrel 2
     - The second sake barrel is in the room with the Lotus Flower behind some roots on the left side just after entering the room.  
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/24288b16-6674-4156-b00b-3f7fdafe7e47">  
-- Barrel 3  
-    - _19:30 in the above video_  
+- Barrel 3
     - In the hallway right after the outside area with the large rocks and swordsman, there is a closed door on the left side. Open the door to find the third sake barrel.  
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/ae54d188-fef1-4291-82cd-5714bbf34764">  
-- Barrel 4  
-    - _20:30 in the above video_  
+- Barrel 4
     - The first room after sake barrel three contains several enemies sitting at tables. The fourth sake barrel is on the right just as you enter behind the tables with tablecloths on them.  
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/986ac117-a6fb-48bb-86ee-326a57144b1f">  
-- Barrel 5  
-    - _20:55 in the above video_  
+- Barrel 5
     - After exiting the previous room, the path splits. Take the right path to the kitchen to find the last sake barrel inside on the left.
     - If you take the left side and discover Yamashita's gold, you will be blocked from going back to collect any missed items.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/abef3ce3-b139-4822-b3c9-da3f47c4d181">
 
-  
 #### Film Canisters
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280562.png">
@@ -960,8 +1001,6 @@ Throughout the mission there are five sake barrels that you need to destroy. All
 [No Sake For You (3)](https://retroachievements.org/achievement/253031)  
 _Find the Film Canister to unlock the Valor In History for In Search of Yamashita's Gold._  
 </pre></big>
-
-_19:40 in the above video_
 
 In the hallway right after the outside area with the large rocks and swordsman, there is a closed door on the left side. Open the door to find the Film Canister behind the sake barrel on the right side.
 
@@ -976,8 +1015,6 @@ In the hallway right after the outside area with the large rocks and swordsman, 
 _Find the Film Canister to unlock the Storyboard for In Search of Yamashita's Gold._  
 </pre></big>
 
-_8:20 in the above video_
-
 In the area with the four machine gunners, walk around the outside of the structure where the third gunner is. Behind it will be a set of crates with the Film Canister sitting on top.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/cf1e2d49-1be0-4367-a833-cd3f4f69a28e">
@@ -991,8 +1028,6 @@ In the area with the four machine gunners, walk around the outside of the struct
 _Use the Entrenching Tool to unlock the Invisible Soldiers cheat code in In Search of Yamashita's Gold._  
 </pre></big>
 
-_9:05 in the above video_
-
 After the area with the four machine gunners, you'll discover the Flying Tiger's crash site. On the right-hand side is a small path with a pile of dirt. Use the Entrenching Tool on the dirt pile to unlock the Invisible Soldiers cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/b10dbecf-4462-4695-9daf-574b36f6057b">
@@ -1004,8 +1039,6 @@ After the area with the four machine gunners, you'll discover the Flying Tiger's
 [Flying Tiger Pilot (5)](https://retroachievements.org/achievement/253047)  
 _Use the Skeleton Key to unlock the Flying Tiger Pilot multiplayer skin in In Search of Yamashita's Gold._  
 </pre></big>
-
-_12:50 in the Ammo Saver video below_
 
 After Bromley blows the first antiaircraft gun and you find Yamashita's gold, you need to go downstairs into the detention center to rescue the pilot in the first room on the right. Just after that room is a sealed doorway. Use the Skeleton Key to open the door and collect the Flying Tiger Pilot skin on the ground.
 
@@ -1028,7 +1061,7 @@ The next section is a fairly large area with a handful of enemies that you can s
 
 This next section is the first wall, and you will likely die here multiple times in your attempts. The good thing is it only takes 2-3 minutes to get here. Definitely recommend practicing this area and taking note of the gunner locations, enemy spawns, and health pickups. Chuck a grenade at the first gunner before you are spotted. Approach cautiously and start chucking grenades all over the place as the enemies start running in, focusing on the second gunner on the left first. I don't recommend taking control of the first gunner's gun; you'll get wiped out pretty fast if you try that. If you are below 15 grenades and didn't pick up the ones by the save point, go do so. Proceed into the area and towards the gunner station on the left. In front of the broken pillar will be a med kit to help. There will likely still be enemies in the middle of the area that you can toss grenades at, and the gunner in the building will be shooting at you now. After taking some cover near the second gunner, jump over the pillar on the left side and continue forward. Again, don't get on the gunner and try to take out the rest of the enemies; I've found that to be very unsuccessful. Make your way towards the fourth gunner with ideally at least half health. This gunner usually doesn't shoot at you, so you can rush him and melee him. Do not get on this gun either; this will cause about a dozen new enemies to spawn in. Instead, go towards the building gunner and take out the 2-3 enemies in your path. In the building, there are four breakable boxes, two of which have grenades and a med kit. Be sure to pick those up before continuing to the plane crash site. You've gotten past the hardest part, but you're not out of the woods yet.
 
-Continue past the plane crash with Tanaka towards the entrance of the temple. There will be three enemies on the path there. I have found that the first enemy usually drops a med kit, so kill all three, then go back for the med kit so we can enter the next area with full health. You'll need it. As you enter the area, there is one guard pacing back and forth, two machine gunners up high, and, when spotted, several enemies coming down the temple stairs. Run forward, kill the pacing guard, and then head left to take cover behind the tree along the wall. Here you are safe from the gunner and can actually toss a well-aimed grenade to kill him. Take a small step backwards, aim at the temple spire on the left, and toss a grenade. See the video below.
+Continue past the plane crash with Tanaka towards the entrance of the temple. There will be three enemies on the path there. I have found that the first enemy usually drops a med kit, so kill all three, then go back for the med kit so we can enter the next area with full health. You'll need it. As you enter the area, there is one guard pacing back and forth, two machine gunners up high, and, when spotted, several enemies coming down the temple stairs. Run forward, kill the pacing guard, and then head left to take cover behind the tree along the wall. Here you are safe from the gunner and can actually toss a very well-aimed grenade to kill him. Take a small step backwards, aim at the temple spire on the left, and toss a grenade. See the video below or [5:25](https://youtu.be/LA3my4HLA0U?t=325).
 
 <img align="center" width="400" src="https://i.imgur.com/uyFVqP6.gif">
 
@@ -1043,8 +1076,6 @@ Follow the walkway towards the detention center, taking out the two shovel enemi
 Continue through the hallway towards the room with the large statue that breaks. Surprisingly, you can be killed pretty quickly in this room if you are not careful. Toss a couple of grenades towards the enemies in the middle, as well as over the broken head, to kill any on the other side and make your way through the room. You're in the home stretch. Make your way down the next couple of hallways, taking cover when you need to and using up the rest of your grenades as you go. The room at the end has three enemies that are easy to take out. After all the enemies are cleared out, take control of either mounted machine gun. Aim for the explosive barrels on the ground and in the towers, then aim for all the enemies running around. Shortly after, the mission will be completed, and you'll have this achievement unlocked.
 
 On hard mode, this achievement took about an hour and a half, with most of the deaths coming from either the jungle section with all the gunners or the entrance to the temple.
-
-https://www.youtube.com/watch?v=LA3my4HLA0U
 
 ---
 
@@ -1070,9 +1101,20 @@ The Japanese Army used massive amounts of POW labor to construct critical supply
 
 This mission is pretty fun and relatively easy. The most difficult part is the elephant ride towards the end of the mission. You start off by parachuting into the Burmese jungle near the River Kwai with the ultimate goal of obtaining proof of Commander Shima's plan and discovering the final destination of the gold. As you progress through the jungle, you'll be bombarded by enemy forces, both up high on the rocks and down low in the foxholes. As you make your way through the jungle, you'll rendezvous with Chindits and continue along the rail line. Shortly after, you get to take a ride on an elephant while arming a machine gun to take out enemy troops. All leading up to the bridge over the River Kwai. As Shima's train is crossing, it's your job to stop it and complete the mission. Make your way through the train car chaos to meet with Bromley, find Shima's proof, and escape by jumping off the bridge.
 
+#### Video Times
+
 https://www.youtube.com/watch?v=tUmpDqbzK4U
 
-\* Time references in this section refer to this video
+| Key Moments                                            | Time                                                                            |
+| :----------------------------------------------------- | :------------------------------------------------------------------------------ |
+| Bonus Objective 1: Eliminate 10 Guards at the Blockade | [6:25](https://youtu.be/xE1IKq4lRcI?t=385)<br>(Bronze Star Achievement Video)   |
+| Bonus Objective 2: Disable Barge Dock                  | [9:00](https://youtu.be/xE1IKq4lRcI?t=540)<br>(Bronze Star Achievement Video)   |
+| Valor In History Film Canister                         | [14:05](https://youtu.be/tUmpDqbzK4U?t=845)                                     |
+| Storyboard Film Canister                               | [1:00](https://youtu.be/tUmpDqbzK4U?t=60)                                       |
+| Cheat: Perfectionist Mode                              | [8:10](https://youtu.be/xE1IKq4lRcI?t=490)<br>(Bronze Star Achievement Video)   |
+| Multiplayer Skin: Chindit                              | [0:00](https://www.youtube.com/watch?v=f0wpJOw5zfo)<br>(Multiplayer Skin Video) |
+
+Bronze Star Achievement: https://www.youtube.com/watch?v=xE1IKq4lRcI
 
 #### Bronze Star Service Medal
 
@@ -1090,13 +1132,7 @@ The Bronze Star Medal and Skeleton Key is unlocked by completing the mission wit
 
 This Service Medal achievement is not that difficult. While the threshold for accuracy rises to at least 85%, the threshold for hits taken also rises to at most 90 hits taken. So there is a bit of a tradeoff, but hits taken is always the more difficult threshold to make, so the tradeoff is in your favor. You can use well-aimed Springfield shots from a distance to keep your accuracy high throughout the mission. There are a couple of sections where you get ambushed by several enemies that can do some real damage on the hit count, but some grenades tossed at a distance can make these sections much easier. When you get to the rail line, you want to make sure you take the path up the rock foundation; it's much easier to take out the enemies up top that way. After meeting up with Chindits and continuing along the rail line, you will come across alternating rock cover formations that will spawn several enemies each. As long as you chuck some grenades behind each one and blow up the explosive barrels, you will have less enemies to deal with. Complete the blockade and barge bonus objectives and then make your way to where the elephant is. This section can be tricky because of how jittery the elephant's movement is and the couple of enemies in the tree that are very difficult to spot. Recommend practicing this section a few times to learn the enemy spawn locations before trying out a full run for this achievement. The rest of the mission is a cakewalk: derail the train, find Bromley, and jump off the exploding bridge. Just be sure to keep track of your accuracy and hit counts throughout the mission.
 
-The video below shows my run unlocking this achievement.
-
-https://www.youtube.com/watch?v=xE1IKq4lRcI
-
 **Bonus Objective 1: Eliminate 10 Guards at the Blockade**
-
-_6:25-8:05 in the above video_
 
 After meeting up with Chindit, follow the tracks to the blockade with the two watch towers. Eliminate 10 enemies at the blockade to complete this objective.
 
@@ -1105,8 +1141,6 @@ After meeting up with Chindit, follow the tracks to the blockade with the two wa
 <br><br>
 
 **Bonus Objective 2: Disable Barge Dock**
-
-_9:00 in the above video_
 
 After reaching the blockade, continue down the path to the left until you reach a small bridge. In the water below on the right side is a barge with multiple enemies and explosive barrels. Shoot the the barrels to complete this objective.
 
@@ -1120,7 +1154,6 @@ After reaching the blockade, continue down the path to the left until you reach 
 [One Last Pickup Before the Final Jump (3)](https://retroachievements.org/achievement/253040)
 _Find the Film Canister to unlock the Storyboard for A Bridge on the River Kwai._
 </pre></big>
-_14:05 in the above video_
 
 After the mission start, instead of moving ahead,  turn around. Use the machete to open a secret passage. Kill some enemies and use action to swing into a secret cave where inside you can find the first canister and a T-11 LMG.
 
@@ -1134,8 +1167,6 @@ After the mission start, instead of moving ahead,  turn around. Use the machete
 _Find the Film Canister to unlock the Valor In History for A Bridge on the River Kwai._
 </pre></big>
 
-_1:00 in the above video_
-
 At the very start of the mission, turn around and use the machete to reveal a secret path. Follow that path to the cliff and swing across into the secret cave. Inside the cave you can find the Film Canister on the ground behind the enemies.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/7fd1a0b5-5efc-4b4c-a917-03c8cf2b9362">
@@ -1148,8 +1179,6 @@ At the very start of the mission, turn around and use the machete to reveal a se
 [Perfectionist Mode (5)](https://retroachievements.org/achievement/253056)
 _Use the Entrenching Tool to unlock the Perfectionist Mode cheat code in A Bridge on the River Kwai._
 </pre></big>
-
-_8:10 in the Service Medal video_
 
 After meeting up with Chindit, follow the tracks to the blockade with the two watch towers. Eliminate 10 enemies at the blockade to complete the bonus objective and open the door to the right of the blockade. Enter the door and continue into the next area. Use the Entrenching Tool on the dirt pile in the middle to unlock the Perfectionist Mode cheat.
 
@@ -1165,8 +1194,6 @@ _Use the Skeleton Key to unlock the Chindit multiplayer skin in A Bridge on the 
 </pre></big>
 
 After meeting up with Chindit, follow the tracks until you reach the large cliffs on either side of the track. Take the left path off the track before the cliffs. The chest containing the Chindit multiplayer skin will be in the hut on top of the hill. Use the Skeleton Key to open it.
-
-https://www.youtube.com/watch?v=f0wpJOw5zfo
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/ec6397e0-ff51-49bd-9418-8e427e12a063">
 
@@ -1211,13 +1238,22 @@ _Complete Supercarrier Sabotage on hard difficulty._
 
 Japan was quick to grasp that aircraft carriers, not battleships, were the key to domination of the Pacific. However, combat losses were high, especially in pivotal battles like Midway, where four carriers were lost. In response, Japan started a program of supercarriers with armored decks, theoretically able to withstand external damage far better than normal carriers.
 
-{desc}
+The final mission of the game. You goal here is to sabotage the carrier by opening all the circulations vents below deck and then opening the fuel valves on the engineering deck. We tag up with our good pal Bromley for a final mission and unfortunately say goodbye to a good friend as well during this mission. This mission is split into pre and post capture sections, with the latter being the more difficult because of the larger rooms and higher enemy counts. Overall, this mission isn't not too difficult. Enjoy playing and taking down the Supercarrier.
 
-sabotage the carrier by opening all the circulations vents below decks, and then opening the fuel valves on the engineering deck. make sure to disable the fuel monitoring stations so the sabotage will go undetected.
+#### Video Times
 
 https://www.youtube.com/watch?v=SNsS0zGIPVM
 
-\* Time references in this section refer to this video
+| Key Moments                                      | Time                                                                                                                                                      |
+| :----------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bonus Objective 1: Send False Radio Transmission | [18:00](https://youtu.be/SNsS0zGIPVM?t=1080)                                                                                                              |
+| Bonus Objective 2: Imperial Orders Found         | [12:30](https://youtu.be/SNsS0zGIPVM?t=750) (1/3), [16:50](https://youtu.be/SNsS0zGIPVM?t=1010) (2/3), [18:30](https://youtu.be/SNsS0zGIPVM?t=1110) (3/3) |
+| Valor In History Film Canister                   | [18:33](https://youtu.be/SNsS0zGIPVM?t=1113)                                                                                                              |
+| Storyboard Film Canister                         | [3:10](https://youtu.be/SNsS0zGIPVM?t=190)                                                                                                                |
+| Cheat: Immortality                               | [3:20](https://youtu.be/SNsS0zGIPVM?t=200)                                                                                                                |
+| Multiplayer Skin: Commander Shima                | [16:55](https://youtu.be/SNsS0zGIPVM?t=1015)                                                                                                              |
+
+Ammo Saver Achievement: https://www.youtube.com/watch?v=6eq6385ifPA
 
 #### Silver Star Service Medal
 
@@ -1233,13 +1269,9 @@ The Silver Star Medal and Skeleton Key is unlocked by completing the mission wit
 - 50% or greater accuracy.  
 - 149 or fewer hits taken.
 
-Surprisingly, for being the last mission in the game, this is one of the easier Service Medal achievements. You are given a lot of room for error with a required accuracy of only 50% and no more than 149 hits taken. You are only given machine guns in this mission, so be careful not to go crazy when shooting; otherwise, your accuracy could take a hit. On top of that, you are not given any grenades, so melee and shooting are your only options to take out enemies. The only real enemies of concern are the ones wearing full blue clothes with the T-99. They can tack on a bunch of hits and do a lot of damage if you are not careful around them; prioritize taking them out first when possible. If you are concerned about your accuracy, you can cheese one of the enemies in the gold room, allowing you to shoot at him indefinitely, raising your accuracy without doing any damage to the enemy. You can see this briefly in my video. The second half of the mission, after being captured, is by far the harder section. The large open hangars, crowded walkways, and jam-packed enemies can be hard to take out without sacrificing taking several. But realistically, as long as you play somewhat carefully, you should be fine on the hit count. The end of the mission involves you and Bromley escaping the carrier by plane. You can still take hits during this escape sequence, about 5-7, so shoot the planes around you if you are too close to 150 total hits.
-
-The video above shows my run to get this achievement.
+Surprisingly, for being the last mission in the game, this is one of the easier Service Medal achievements. You are given a lot of room for error with a required accuracy of only 50% and no more than 149 hits taken. You are only given machine guns in this mission, so be careful not to go crazy when shooting; otherwise, your accuracy could take a hit. On top of that, you are not given any grenades, so melee and shooting are your only options to take out enemies. The only real enemies of concern are wearing full blue uniforms carrying a T-99. They can tack on a bunch of hits and do a lot of damage if you are not careful around them; prioritize taking them out first when possible. If you are concerned about your accuracy, you can cheese one of the enemies in the gold room, allowing you to shoot at him indefinitely, raising your accuracy without doing any damage to the enemy. You can see this briefly in my video. The second half of the mission, after being captured, is by far the harder section. The large open hangars, crowded walkways, and jam-packed enemies can be hard to take out without sacrificing taking several. But realistically, as long as you play somewhat carefully, you should be fine on the hit count. The end of the mission involves you and Bromley escaping the carrier by plane. You can still take hits during this escape sequence, about 5-7, so shoot the planes around you if you are too close to 150 total hits.
 
 **Bonus Objective 1: Send False Radio Transmission**
-
-_18:00 in the above video_
 
 After collecting the second Imperial Orders from the operations room, make your way upstairs to the next floor. The first room on the left will contain radio equipment. Press action on the equipment to complete this objective.
 
@@ -1247,25 +1279,21 @@ After collecting the second Imperial Orders from the operations room, make your 
 
 <br><br>
 
-**Bonus Objective 1: Imperial Orders Found**
+**Bonus Objective 2: Imperial Orders Found**
 
 Throughout the mission there are three Imperial Orders that you need to collect. The order listed below is the order that you will come across them as you progress through the carrier:
 
 - Imperial Order 1
-    - _12:30 in the above video_  
     - After entering the second large hanger, make your way to the control room in the center that contains the hanger door controls. In this room on the table is the first set of Imperial Orders.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/ba94abfe-13bf-4172-a170-58af8f9e0237">
 - Imperial Order 2
-    - _16:50 in the above video_  
     - After reentering the carrier after completing the two large hangers, after going up the second set of steps you will come across the operations room. In this room is a large table with a map of the battlegrounds and little yellow ships. On the corner of the table is the second set of Imperial Orders.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/403779ba-0f57-414f-89fc-1fe8478f615b">
 - Imperial Order 3
-    - _18:30 in the above video_  
     - After collecting the second Imperial Orders from the operations room, make your way upstairs to the next floor. At the end of this floor is a table with the final set of Imperial Orders.
     - <img align="center" width="400" src="https://github.com/user-attachments/assets/ae6a599d-3aac-42c2-b6d9-ebd124bcf968">
 
 #### Film Canisters
-
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280564.png">
 
@@ -1273,8 +1301,6 @@ Throughout the mission there are three Imperial Orders that you need to collect.
 [Important Planning Material (3)](https://retroachievements.org/achievement/253033)
 _Find the Film Canister to unlock the Valor In History for Supercarrier Sabotage._
 </pre></big>
-
-_18:30 in the above video_
 
 Collect the final set of Imperial orders and walk around the table to find the Film Canister sitting on the ground.
 
@@ -1289,8 +1315,6 @@ Collect the final set of Imperial orders and walk around the table to find the F
 _Find the Film Canister to unlock the Storyboard for Supercarrier Sabotage._
 </pre></big>
 
-_3:10 in the above video_
-
 Open the third vent and make your way through the hallways to the fourth vent. In the curved hallway just before the room with the fourth vent is a closed door. Inside this room is five enemies, the Immortality cheat, and the Film Canister. The Film Canister is sitting on the ground at the back of the room.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/a2807de1-3bbb-4989-9222-5bc8c1d09168">
@@ -1304,8 +1328,6 @@ Open the third vent and make your way through the hallways to the fourth vent. I
 _Use the Entrenching Tool to unlock the Immortality cheat code in Supercarrier Sabotage._
 </pre></big>
 
-_3:20 in the above video_
-
 Open the third vent and make your way through the hallways to the fourth vent. In the curved hallway just before the room with the fourth vent is a closed door. Inside this room is five enemies, the Immortality cheat, and a Film Canister. Use the Entrenching Tool on the dark locker door to the left after entering the room to unlock the Immortality cheat.
 
 <img align="center" width="400" src="https://github.com/user-attachments/assets/1e5ce7da-867e-441c-9913-c88b54f8ba74">
@@ -1318,8 +1340,6 @@ Open the third vent and make your way through the hallways to the fourth vent. I
 [Commander Shima (5)](https://retroachievements.org/achievement/253049)
 _Use the Skeleton Key to unlock the Commander Shima multiplayer skin in Supercarrier Sabotage._
 </pre></big>
-
-_16:55 in the above video_
 
 After reentering the carrier after completing the two large hangers, after going up the second set of steps you will come across the operations room. In this room is a large table with a map of the battlegrounds and little yellow ships. On the corner of the table is the second set of Imperial Orders. In the corner of the room is the chest containing the Commander Shima multiplayer skin. Use the Skeleton Key to open it.
 
@@ -1340,15 +1360,15 @@ Start the mission and make your way downstairs; note the med kit at the top of t
 
 Before going downstairs, you can open the door at the top of the steps to reveal a save spot and a field surgeon pack. Make your way down the stairs, killing the enemies, and into the large room with the fuel tanks. Go left and make your way across the catwalk; there will be two enemies here. The best thing to do is just rush them and then take a right off the catwalk to collect the med kit sitting there. Continue forward to clear out the rooms on the right side. Both had a vent to open and a control box to destroy. The room on the left also has a med kit. Make your way to the other set of rooms on the other side, breaking the four fuel values on the way. Clear out the last two rooms and grab the med kit in the right room. Approach the broken fuel valves until Bromley starts to come in and set up the explosives. When he starts talking, make your way to the gold room. You want to be well in front of him; otherwise, the three enemies with the T-99s will give you a rough time. If you are well in front of Bromley, you can catch the enemies as they enter the room and melee them one by one. There is a med kit at the end of the walkway before the gold room that you can pick. I recommend having full health before entering the gold room, so backtrack to get health. You can't take damage in the gold room, so enter when ready and get captured.
 
-Get ready for the hard part. You're tied up, and Shima is now interrogating you and Bromley. At the end of the scene (RIP Tanaka), melee the two guards that rush into the room. If you follow Bromley into the next room, there will be two field surgeon packs in there, but you have full life already, like I told you to be, so don't grab these. The game does create an autosave point here, so if you die, it's not that big of a deal; the achievement will still be active. Anyways, make your way up to the first hangar and run forward towards the two enemies by the explosive barrels. Melee them both and then break the box next to the right explosive barrel for a med kit. Turn around and go towards the two enemies in the corner; you should have enough health to melee at least one of them. You are probably pretty low on health at this point, though, so make your way back to the starting room and pick up one of the field surgeon packs. Make your way back to the hangar and take out the rest of the enemies; be careful of the T-99 enemies that come in from the outside path. Proceed outside and melee the first two enemies you see; as long as you have 1/3 health, you will be fine. On the elevated section where the second enemy was, there are multiple boxes. Two of them have med kits, and one has a field surgeon pack; make sure you pick up one of them and then continue down the other side. Rush the three enemies and melee them. As long as you are quick enough, the two T-99 gunners won't have much time to even shoot at you. Watch out for the T-99 gunner on the next level up; you can't reach him yet, but he can certainly shoot you.
+Get ready for the hard part. You're tied up, and Shima is now interrogating you and Bromley. At the end of the scene (fare thee well Private Tanaka, you were one of the good ones), melee the two guards that rush into the room. If you follow Bromley into the next room, there will be two field surgeon packs in there, but you have full life already, like I told you to be, so don't grab these. The game does create an autosave point here, so if you die, it's not that big of a deal; the achievement will still be active. Anyways, make your way up to the first hangar and run forward towards the two enemies by the explosive barrels. Melee them both and then break the box next to the right explosive barrel for a med kit. Turn around and go towards the two enemies in the corner; you should have enough health to melee at least one of them. You are probably pretty low on health at this point, though, so make your way back to the starting room and pick up one of the field surgeon packs. Make your way back to the hangar and take out the rest of the enemies; be careful of the T-99 enemies that come in from the outside path. Proceed outside and melee the first two enemies you see; as long as you have 1/3 health, you will be fine. On the elevated section where the second enemy was, there are multiple boxes. Two of them have med kits, and one has a field surgeon pack; make sure you pick up one of them and then continue down the other side. Rush the three enemies and melee them. As long as you are quick enough, the two T-99 gunners won't have much time to even shoot at you. Watch out for the T-99 gunner on the next level up; you can't reach him yet, but he can certainly shoot you.
 
 The next hangar is even bigger, but there are several health drops and not too many enemies to deal with. Enter in from the first door, head towards the left side of the hangar, and melee any enemies that are close by. At the very end of the hangar by the large door is a set of boxes with a med kit. On the opposite side of the control room is another set of boxes with a field surgeon pack and a net that can be cut to reveal two more field surgeon packs. Make your way around the hangar and kill the rest of the enemies, and then take out the two enemies in the control room; both of them will drop. Open the hangar doors and approach the next hangar section. The set of boxes to the left of the now-opened door has a med kit. Go into the next room and kill the three enemies in there and then proceed up the stairs. This next outside section can be tough as well, but you should have several health pickups in the previous rooms that you can backtrack to pick up when necessary. Outside the door is one enemy that will very likely hit you; take the hit and kill him. Up the stairs are two more enemies that you will probably take another hit on, but they aren't too bad to take out. The next lower section has three enemies, with the far one being a T-99 gunner. If you don't have at least 3/4 health, then go backtrack to pick some up. Make your way down the steps and prioritize the T-99 gunner, taking one of the other enemies out along the way. Before making your way up the next set of stairs, make sure you have nearly full health; you don't want to get this far and then die. Proceed up the stairs towards the enemies and take out the first two. The third enemies will be near the two large boxes, both of which have canteens in them that you can pick up. The last enemies are near the next set of large boxes. Take all of them out and make your way towards the entrance back into the carrier. Two more enemies will come out the door and hide behind the boxes in the way, but they are easy to take out. Make your way back inside the carrier. Congrats, you've gotten past the hardest part, but you're not out of the woods yet.
 
 Make your way up the stairs and immediately turn left and make your way around the hallway. Take out the enemies in your way and continue forward; note the field surgeon pack in the small dining room. Make your way upstairs again and take caution as you enter the operations room. Down the hall are two T-99 enemies that will immediately start shooting at you and can easily kill you if you are not careful. Run into the bathroom on the right to take cover; note the field surgeon pack in here. Pop out and rush the two enemies; if you can take them both out, great; if you are taking too much damage, retreat back into the bathroom and collect the health. Continue through the rest of this floor with caution; there are three more T-99 enemies hiding around the corners. Afterwards, make your way upstairs and into the room with the radio equipment, killing the swordsman in here. The next several enemies are all swordsmen, who will all drop canteens, so be careful not to get caught off guard by any running around the column. Take them all out and continue forward through the mission. There are only four more enemies left, two steering the carrier and two outside before you get to the plane. No real danger with them; take them all out and escape with Bromley to complete the mission and unlock this achievement.
 
-https://www.youtube.com/watch?v=6eq6385ifPA
-
 ---
+
+### Navy Cross Achievement
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280556.png">
 
@@ -1365,13 +1385,9 @@ Not much to say with this one. The final Navy Cross Service Medal is awarded aft
 
 ## Multiplayer
 
-Collateral Damage is the easiest Weapon Set to win with.
+For all the multiplayer achievements, you are forced to play against the best CPUs and be paired up with the worst. I'm not going into detail on best strategies for each map on each gamemode in this section, because it's really not needed. It you want the easy way to unlock these achievement then play with "Collateral Damage" as the weapon set. The CPUs are very dumb, even the 4 stars, they will often kill themselves or their team members with this weapon set. Making coming in first in both Free For All and Team Deathmatch fairly easy with the achievement restrictions.
 
-Dogan is the best character.
-<img src="https://github.com/user-attachments/assets/b0b70b29-7dba-4c8a-9e37-6568b9b6d47d">
-
-
-I grew up playing this game on the GameCube and while I enjoyed the single player campaign I always found myself playing multiplayer with friends and family. The multiplayer in this game allows you to play various game modes with up to seven other bot players. As a result I felt the set needed achievements for playing the great multiplayer modes.
+Each map has two achievements, one for Free For All and one for Team Deathmatch, for a total of 18 achievements. at 10 minutes a match (minimum), unlocking all of these multiplayer achievements will take at least 3 hours. There is a bit of repetition here, but as someone who has put hundreds of hours into multiplayer over the years with friends and family, I think it deserve to be enjoyed by everyone. Plus the multiplayer in this Medal of Honor game is actually very good.
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/280589.png">
 
@@ -1498,3 +1514,6 @@ _With a team of three 1 star bots, win a 10+ minute Team Deathmatch round agains
 [Hanger Havoc [Free For All] (5)](https://retroachievements.org/achievement/253075)
 _Playing against seven 3-4 star bots, win a 10+ minute Free For All round on Hanger Havoc. [Unlimited Kill Limit]_
 </pre></big>
+---
+
+Thank you for reading this achievement guide. Wishing you the best of luck in mastering this awesome game.
