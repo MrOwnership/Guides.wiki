@@ -453,7 +453,7 @@ https://www.youtube.com/watch?v=winL0qlkNgs
 | Cheat: Bullet Shield                                | [9:00](https://youtu.be/winL0qlkNgs?t=540)                                                                                                                                                                                                                 |
 | Multiplayer Skin: Guad Native                       | [13:30](https://youtu.be/winL0qlkNgs?t=810)                                                                                                                                                                                                                |
 
-Guadalcanal Patch Achievement: https://www.youtube.com/watch?v=F5oa8bz1wJY
+Guadalcanal Patch Achievement: https://www.youtube.com/watch?v=F5oa8bz1wJY  
 Ammo Saver Achievement: https://www.youtube.com/watch?v=CnGtbUH-S1g
 
 #### Guadalcanal Patch Medal
