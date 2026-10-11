@@ -1,99 +1,55 @@
-<html>
-<body>
-<!--StartFragment--><!-- obsidian --><p><span class="internal-embed" src="dragonyhm_banner.png" alt="dragonyhm_banner.png">dragonyhm_banner.png</span></p>
-<p align="center">
-Guide and <a href="https://retroachievements.org/game/19199">Set</a> Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a>
-</p>
-<hr>
-<p>NO SPOILERS</p>
-<hr>
-<h1 data-heading="Introduction">Introduction</h1>
-<h2 data-heading="Game Tips">Game Tips</h2>
-<hr>
-<p>SPOILERS</p>
-<hr>
-<h1 data-heading="Quick Reference">Quick Reference</h1>
-<h2 data-heading="Overworld Map">Overworld Map</h2>
-<p><span class="internal-embed" src="map.png" alt="map.png" width="440">440</span></p>
-<h2 data-heading="Items">Items</h2>
-
-# | Icon | Item | Effect | Cost
--- | -- | -- | -- | --
-1 | 32 | HP Potion | Replenishes 1/3 total HP. |  
-2 | 32 | Large HP Potion | Replenishes 2/3 total HP. |  
-3 | 32 | Super HP Potion | Replenishes all HP. |  
-4 | 32 | Strength Potion | Replenishes all SP. |  
-5 | 32 | Mana Potion | Replenishes all MP. |  
-6 | 32 | Offensive Herbs | Increases attack by 1 stage. |  
-7 | 32 | Protective Balm | Increases defense by 1 stage. |  
-8 | 32 | Swift Berries | Increases agility in battles |  
-9 | 32 | Magic Powder | Prevents ailments in battle. |  
-10 | 32 | Curia Shroom | Cures any ailment. |  
-11 | 32 | Hartshorn Salt | Cures paralysis. |  
-12 | 32 | Activ. Charcoal | Cures poison. |  
-13 | 32 | Hot Tea | Cures freeze. |  
-14 | 32 | Anti-Burn Spray | Prevents burn. |  
-
-
-<h1 data-heading="Walkthrough">Walkthrough</h1>
-<h2 data-heading="Boneshackle Basin">Boneshackle Basin</h2>
-<p><span class="internal-embed" src="2026-10-11T20-10-41Z.png" alt="2026-10-11T20-10-41Z.png">2026-10-11T20-10-41Z.png</span></p>
-<h2 data-heading="Laboratory 9">Laboratory 9</h2>
-<p><span class="internal-embed" src="2026-10-11T20-11-06Z.png" alt="2026-10-11T20-11-06Z.png">2026-10-11T20-11-06Z.png</span></p>
-<h2 data-heading="Ragan&#x27;s Forge">Ragan's Forge</h2>
-<p><span class="internal-embed" src="2026-10-11T20-10-22Z.png" alt="2026-10-11T20-10-22Z.png">2026-10-11T20-10-22Z.png</span></p>
-<h2 data-heading="Ancient Factory">Ancient Factory</h2>
-<p><span class="internal-embed" src="2026-10-11T20-11-47Z.png" alt="2026-10-11T20-11-47Z.png">2026-10-11T20-11-47Z.png</span></p>
-<h2 data-heading="Shrine of Eldra">Shrine of Eldra</h2>
-<p><span class="internal-embed" src="2026-10-11T20-08-40Z.png" alt="2026-10-11T20-08-40Z.png">2026-10-11T20-08-40Z.png</span></p><!--EndFragment-->
-</body>
-</html>![[dragonyhm_banner.png]]
+<img alt="dragonyhm_banner" src="https://github.com/user-attachments/assets/9e2ecb4c-8055-4334-af0a-4a821f8b27e6" />
 
 <p align="center">
-Guide and <a href="https://retroachievements.org/game/19199">[Set](https://retroachievements.org/game/19199)</a> Created by <a href="https://retroachievements.org/user/[MrOwnership](https://retroachievements.org/user/MrOwnership)">MrOwnership</a>
+Guide and <a href="https://retroachievements.org/game/32855">Set</a> Created by <a href="https://retroachievements.org/user/MrOwnership">MrOwnership</a>
 </p>
 
----
+| <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/000000.png"> | Developer: XXX<br>Publisher: XXX<br>Genre: XXX<br>Released: XXX |
+| ----------- | -------- |
 
-NO SPOILERS
-
----
 
 # Introduction
 
 ## Game Tips
 
----
-
-SPOILERS
-
----
-
 # Quick Reference
 
 ## Overworld Map
 
-![[map.png|440]]
+<img width="272" height="230" alt="map" src="https://github.com/user-attachments/assets/ebad1802-5637-4541-a832-025d9c128e39" />
 
 
 ## Items
 
-| #   | Icon                         | Item            | Effect                        | Cost |
-| --- | ---------------------------- | --------------- | ----------------------------- | ---- |
-| 1   | ![[HP-Potion.png\|32]]       | HP Potion       | Replenishes 1/3 total HP.     |      |
-| 2   | ![[Large-HP-Potion.png\|32]] | Large HP Potion | Replenishes 2/3 total HP.     |      |
-| 3   | ![[Super-HP-Potion.png\|32]] | Super HP Potion | Replenishes all HP.           |      |
-| 4   | ![[Strength-Potion.png\|32]] | Strength Potion | Replenishes all SP.           |      |
-| 5   | ![[Mana-Potion.png\|32]]     | Mana Potion     | Replenishes all MP.           |      |
-| 6   | ![[Offensive-Herbs.png\|32]] | Offensive Herbs | Increases attack by 1 stage.  |      |
-| 7   | ![[Protective-Balm.png\|32]] | Protective Balm | Increases defense by 1 stage. |      |
-| 8   | ![[Swift-Berries.png\|32]]   | Swift Berries   | Increases agility in battles  |      |
-| 9   | ![[Magic-Powder.png\|32]]    | Magic Powder    | Prevents ailments in battle.  |      |
-| 10  | ![[Curia-Shroom.png\|32]]    | Curia Shroom    | Cures any ailment.            |      |
-| 11  | ![[Hartshorn-Salt.png\|32]]  | Hartshorn Salt  | Cures paralysis.              |      |
-| 12  | ![[Activ-Charcoal.png\|32]]  | Activ. Charcoal | Cures poison.                 |      |
-| 13  | ![[Hot-Tea.png\|32]]         | Hot Tea         | Cures freeze.                 |      |
-| 14  | ![[Anti-Burn-Spray.png\|32]] | Anti-Burn Spray | Prevents burn.                |      |
+| #   | Icon                                                                                                                                       | Item            | Effect                        | Cost |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------- | ----------------------------- | ---- |
+| 1   | <img width="14" height="16" alt="HP-Potion" src="https://github.com/user-attachments/assets/f361d064-2660-4d7a-86b6-885ca9f8bc65" />       | HP Potion       | Replenishes 1/3 total HP.     |      |
+| 2   | <img width="18" height="22" alt="Large-HP-Potion" src="https://github.com/user-attachments/assets/a7cca7e3-4b9d-46bb-bf38-f70fc1703836" /> | Large HP Potion | Replenishes 2/3 total HP.     |      |
+| 3   | <img width="22" height="24" alt="Super-HP-Potion" src="https://github.com/user-attachments/assets/0372711c-fa2e-410b-a9c3-5b2f94b31e17" /> | Super HP Potion | Replenishes all HP.           |      |
+| 4   | <img width="10" height="18" alt="Strength-Potion" src="https://github.com/user-attachments/assets/80199113-998c-4a77-88ac-6b3573c4022e" /> | Strength Potion | Replenishes all SP.           |      |
+| 5   | <img width="14" height="16" alt="Mana-Potion" src="https://github.com/user-attachments/assets/b70af631-d1fd-4ca2-a227-84f2d7423701" />     | Mana Potion     | Replenishes all MP.           |      |
+| 6   | <img width="16" height="16" alt="Offensive-Herbs" src="https://github.com/user-attachments/assets/49a6411f-4408-4b68-ba7d-2b46b5333d91" /> | Offensive Herbs | Increases attack by 1 stage.  |      |
+| 7   | <img width="16" height="16" alt="Protective-Balm" src="https://github.com/user-attachments/assets/6735d488-a1e2-484e-b4b0-aaa12fa43d53" /> | Protective Balm | Increases defense by 1 stage. |      |
+| 8   | <img width="15" height="16" alt="Swift-Berries" src="https://github.com/user-attachments/assets/5cf19eb0-3ce2-4f21-b1dd-1b477852675b" />   | Swift Berries   | Increases agility in battles  |      |
+| 9   | <img width="22" height="12" alt="Magic-Powder" src="https://github.com/user-attachments/assets/0a3ed871-bca0-44bb-af28-9ea91f2ddd19" />    | Magic Powder    | Prevents ailments in battle.  |      |
+| 10  | <img width="12" height="13" alt="Curia-Shroom" src="https://github.com/user-attachments/assets/9687aecc-b68a-4fe7-bbd2-28f3f29ca2d4" />    | Curia Shroom    | Cures any ailment.            |      |
+| 11  | <img width="16" height="14" alt="Hartshorn-Salt" src="https://github.com/user-attachments/assets/e70d05b2-ad7f-49c0-8f35-35dcdbe49bec" />  | Hartshorn Salt  | Cures paralysis.              |      |
+| 12  | <img width="16" height="15" alt="Activ-Charcoal" src="https://github.com/user-attachments/assets/44f80fed-467b-4315-91b5-256146a64a40" />  | Activ. Charcoal | Cures poison.                 |      |
+| 13  | <img width="19" height="16" alt="Hot-Tea" src="https://github.com/user-attachments/assets/8d1d403a-e842-4461-939b-4a3774969212" />         | Hot Tea         | Cures freeze.                 |      |
+| 14  | <img width="16" height="22" alt="Anti-Burn-Spray" src="https://github.com/user-attachments/assets/f9a81b1e-ab22-428b-afe6-09ecd58f379a" /> | Anti-Burn Spray | Prevents burn.                |      |
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Weapon and Armor Locations
