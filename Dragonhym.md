@@ -1,16 +1,1 @@
-<img width="160" height="144" alt="2026-12-19T21-58-43Z" src="https://github.com/user-attachments/assets/9edb65f1-9865-4bbc-b940-8db5354b2193" />
-<img width="160" height="144" alt="2026-12-19T21-59-05Z" src="https://github.com/user-attachments/assets/27c5f354-b56d-4a57-8e82-55befac5923d" />
-<img width="160" height="144" alt="2026-12-19T22-00-51Z" src="https://github.com/user-attachments/assets/32d1d6d6-6840-469f-8d22-672fdb22adaa" />
-<img width="160" height="144" alt="2026-12-19T22-01-10Z" src="https://github.com/user-attachments/assets/661d1a55-e79e-45d2-8fb2-d78ba7b79ec8" />
-<img width="160" height="144" alt="2026-12-19T23-28-10Z" src="https://github.com/user-attachments/assets/ae4c4e34-9401-4d2e-bd9f-65fc968c4737" />
-<img width="160" height="144" alt="2026-12-19T23-28-15Z" src="https://github.com/user-attachments/assets/fb11d4f6-3fb2-4cac-bf82-17f1f301b77b" />
-<img width="160" height="144" alt="2026-12-19T23-36-04Z" src="https://github.com/user-attachments/assets/c27e2a02-649b-486f-b4c2-1210fb42c445" />
-<img width="160" height="144" alt="2026-12-19T23-36-09Z" src="https://github.com/user-attachments/assets/7d395630-da12-4ff9-8112-4951f77e4d28" />
-<img width="160" height="144" alt="2026-12-19T23-39-11Z" src="https://github.com/user-attachments/assets/4a1b711a-f8b0-44b7-9864-7d2dde293758" />
-<img width="160" height="144" alt="2026-12-19T23-39-14Z" src="https://github.com/user-attachments/assets/f38200ef-c054-4e77-bc8d-f38a5191ad51" />
-<img width="160" height="144" alt="2026-12-19T23-39-28Z" src="https://github.com/user-attachments/assets/f84d2bff-9901-4009-b2b0-a22ef7082862" />
-<img width="160" height="144" alt="2026-12-19T23-39-31Z" src="https://github.com/user-attachments/assets/1fe5f76b-37af-4c60-be39-dcdfa740d6d7" />
-<img width="160" height="144" alt="2026-12-19T23-42-03Z" src="https://github.com/user-attachments/assets/184dbd74-8a40-4058-93d0-b55888044a0b" />
-<img width="160" height="144" alt="2026-12-19T23-43-42Z" src="https://github.com/user-attachments/assets/a0d28072-9971-44bb-bae0-66569ab51b60" />
-<img width="160" height="144" alt="2026-12-19T23-43-14Z" src="https://github.com/user-attachments/assets/d6c1f7d3-3f40-4278-bfad-6aa507921a53" />
-<img width="160" height="144" alt="2026-12-19T23-43-42Z" src="https://github.com/user-attachments/assets/9d2027fe-7e0d-45b0-92f8-eedbbeec0134" />
+<img width="640" height="440" alt="Lab9" src="https://github.com/user-attachments/assets/02727dca-1158-409f-b3f7-38e3dfda8252" />
